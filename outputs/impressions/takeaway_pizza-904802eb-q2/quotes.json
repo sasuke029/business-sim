@@ -1,0 +1,74 @@
+{
+  "it was closed at the time they wanted to eat": [
+    {
+      "agent_id": 1262,
+      "name": "Duncan",
+      "quote": "Aye, I wanted to get a pizza from Slice of Heaven on a Friday evening, but they were closed by the time we got there - only open till 10 past six, an hour before I was hoping to grab something to eat."
+    },
+    {
+      "agent_id": 229,
+      "name": "Denise",
+      "quote": "I couldn't get takeaway from Slice of Heaven on a Monday 'cause it was closed after 4 pm mate."
+    }
+  ],
+  "does not like that cuisine": [
+    {
+      "agent_id": 977,
+      "name": "Trang",
+      "quote": "To be honest, I've just never been a fan of pizza, you know? There's something about the texture and taste that just doesn't agree with me."
+    },
+    {
+      "agent_id": 856,
+      "name": "Tracey",
+      "quote": "Fair dinkum, I'm just not a fan of pizza food, mate. Can't stand the taste of it after a long day's work in the warehouse."
+    }
+  ],
+  "expected better food elsewhere": [
+    {
+      "agent_id": 1394,
+      "name": "Hannah",
+      "quote": "I was really looking forward to trying Slice of Heaven on a Friday, I'd heard good things about it and thought their wood-fired pizzas sounded better than what we usually get from the Japanese takeaway."
+    },
+    {
+      "agent_id": 586,
+      "name": "Stuart",
+      "quote": "To be fair, we were expecting something a bit more special from Slice of Heaven, but the Thai takeaway was still pretty good, especially considering they've got all them family deals and vegetarian options on the apps."
+    }
+  ],
+  "another place was better value for them": [
+    {
+      "agent_id": 1149,
+      "name": "Jamie",
+      "quote": "We opted for the independent fish and chips takeaway because they offered better value for our budget, so we could enjoy a decent feed without breaking the bank."
+    },
+    {
+      "agent_id": 515,
+      "name": "Todd",
+      "quote": "For me, the decision to choose Slice of Heaven over the cheaper option was based solely on their exceptional value proposition for our budget, as I found the quality and variety of options offered by them to be well worth the investment."
+    }
+  ],
+  "stuck with their regular place": [
+    {
+      "agent_id": 315,
+      "name": "Salote",
+      "quote": "I like goin' back to our usual spot 'cause the kids know what to expect, yia pita!"
+    },
+    {
+      "agent_id": 754,
+      "name": "Jodie",
+      "quote": "We just love the food so much at our usual takeaway place, I'm not sure it's worth trying somewhere new when we've got a family deal that works for us."
+    }
+  ],
+  "prefers places they already know": [
+    {
+      "agent_id": 1859,
+      "name": "Melissa",
+      "quote": "I stick to the place I know 'cause it's cheaper and easier, and we already have the order in on the delivery apps, so why bother trying something new?"
+    },
+    {
+      "agent_id": 1476,
+      "name": "Domenico",
+      "quote": "I've tried Slice of Heaven, but it's just not the same as knowing the owners, seeing how they prepare their pizzas just like my Nonna used to, you know? I'd rather stick with what I know and love."
+    }
+  ]
+}

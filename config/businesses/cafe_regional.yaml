@@ -1,0 +1,25 @@
+name: The Corner Grind
+category: cafe
+cuisine: cafe
+location: rest_of_nsw
+average_spend_per_person: 11
+menu:
+  flat white: 5.20
+  bacon and egg roll: 12
+  banana bread: 6
+opening_hours:
+  default: "06:00-14:30"
+  sat: "07:00-13:00"
+  sun: closed
+features: [vegetarian_options, gluten_free_options, dine_in_seating, loyalty_program]
+channels: [walk_in, online_order]
+quality: excellent
+description: Specialty coffee and simple breakfasts on the main street.
+marketing:
+  launch_weeks: 2
+  flyers: 1500
+  social_media_weekly: 50
+fixed_costs_weekly:
+  rent: 650
+  wages: 2600
+  other: 300

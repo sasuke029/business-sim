@@ -1,0 +1,21 @@
+name: Baan Noodle
+category: restaurant
+cuisine: thai
+location: greater_sydney
+average_spend_per_person: 38
+opening_hours:
+  default: "17:00-21:30"
+  mon: closed
+  fri: "12:00-22:00"
+  sat: "12:00-22:00"
+features: [vegetarian_options, vegan_options, dine_in_seating, family_deals]
+channels: [walk_in, phone, delivery_apps]
+quality: good
+description: Casual Thai street food, BYO, share plates.
+marketing:
+  launch_weeks: 4
+  social_media_weekly: 200
+fixed_costs_weekly:
+  rent: 2200
+  wages: 7000
+  other: 900

@@ -1,0 +1,17 @@
+{
+  "agents": 80,
+  "chose_real_business_pct": 38.8,
+  "chose_stand_in_pct": 17.5,
+  "chose_none_pct": 0.0,
+  "concept_appeal": 1.071,
+  "concept_appeal_low": 0.713,
+  "concept_appeal_high": 1.504,
+  "changed_answer_pct": 31.2,
+  "stand_in_chosen_by_position_pct": {
+    "A": 5.3,
+    "B": 20.0,
+    "C": 24.0,
+    "D": 19.0
+  },
+  "note": "concept_appeal is added to the business's utility in the rules engine. 0 means the description and menu add nothing beyond price, hours and features; +0.5 is a clear pull, -0.5 a clear push."
+}

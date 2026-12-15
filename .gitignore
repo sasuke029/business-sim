@@ -1,0 +1,46 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.pytest_cache/
+# raw census downloads are large and can be re-downloaded
+data/raw/*
+!data/raw/.gitkeep
+
+# Word/Excel lock files
+~$*
+
+# simulation outputs (re-create with python -m src.engine.run)
+outputs/runs/
+
+# scratch and private files, kept locally only
+_to_delete/
+data/processed/personas.dropped.jsonl
+docs/Project_Notes_Handwritten.pdf
+
+# private: the early project plan and notes
+docs/Project_Plan.docx
+docs/~$*
+
+# local instructions for AI coding tools
+CLAUDE.md
+.ux-profile.md
+
+# secrets: only the example settings file is shared
+.env.*
+!.env.example
+
+# local databases, logs and scratch
+*.db
+*.sqlite
+*.sqlite3
+*.log
+outputs/.tmp-review/
+
+# editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

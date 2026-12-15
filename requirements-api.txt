@@ -1,0 +1,22 @@
+# What the API and worker need at run time (the Docker image installs only this).
+# Everything for building the population, notebooks and tests is in requirements.txt.
+numpy>=1.24
+pandas>=2.0
+pyyaml>=6.0
+holidays>=0.40
+requests>=2.31
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+alembic>=1.13
+rq>=1.16
+redis>=5.0
+pydantic-settings>=2.3
+argon2-cffi>=23.1         # password hashing (Argon2id)
+pyotp>=2.9                # two-factor codes
+cryptography>=42          # encrypting two-factor secrets
+zxcvbn>=4.4               # password strength
+email-validator>=2.1
+segno>=1.6                # QR codes for two-factor set-up
+anthropic>=0.40           # only used when BIZSIM_LLM_PROVIDER=anthropic

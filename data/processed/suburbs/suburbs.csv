@@ -1,0 +1,4171 @@
+code,name,adults,people,area_sqkm,region
+SAL10001,Aarons Pass,18,33,82.76,rest_of_nsw
+SAL10002,Abbotsbury,3544,4200,4.98,greater_sydney
+SAL10003,Abbotsford,4647,5431,1.02,greater_sydney
+SAL10004,Abercrombie,889,1127,2.98,rest_of_nsw
+SAL10005,Abercrombie River,12,21,127.17,rest_of_nsw
+SAL10006,Aberdare,2001,2542,3.3,rest_of_nsw
+SAL10007,Aberdeen,1677,2051,41.63,rest_of_nsw
+SAL10008,Aberfoyle,91,121,340.48,rest_of_nsw
+SAL10009,Aberglasslyn,4889,6552,6.22,rest_of_nsw
+SAL10010,Abermain,1963,2544,15.38,rest_of_nsw
+SAL10011,Abernethy,268,317,8.4,rest_of_nsw
+SAL10012,Abington,11,29,174.31,rest_of_nsw
+SAL10013,Acacia Creek,10,30,6.26,rest_of_nsw
+SAL10014,Acacia Gardens,2866,3668,1.0,greater_sydney
+SAL10015,Adaminaby,280,339,356.5,rest_of_nsw
+SAL10016,Adamstown,5279,6335,3.05,rest_of_nsw
+SAL10017,Adamstown Heights,4394,5621,2.39,rest_of_nsw
+SAL10018,Adelong,808,938,20.27,rest_of_nsw
+SAL10019,Adjungbilly,69,101,438.1,rest_of_nsw
+SAL10020,Afterlee,15,32,34.78,rest_of_nsw
+SAL10021,Agnes Banks,789,996,15.48,greater_sydney
+SAL10022,Airds,2391,3265,2.38,greater_sydney
+SAL10023,Akolele,133,165,5.95,rest_of_nsw
+SAL10024,Albert,78,77,690.58,rest_of_nsw
+SAL10025,Albion Park,10963,13826,9.1,rest_of_nsw
+SAL10026,Albion Park Rail,5714,6920,7.16,rest_of_nsw
+SAL10027,Albury,4233,4955,5.68,rest_of_nsw
+SAL10028,Aldavilla,1334,1443,15.08,rest_of_nsw
+SAL10029,Alectown,129,151,277.14,rest_of_nsw
+SAL10030,Alexandria,8582,9649,3.54,greater_sydney
+SAL10031,Alfords Point,2583,3131,2.57,greater_sydney
+SAL10032,Alfredtown,68,80,75.08,rest_of_nsw
+SAL10034,Alison (Central Coast - NSW),70,85,1.4,greater_sydney
+SAL10035,Alison (Dungog - NSW),78,99,19.27,rest_of_nsw
+SAL10036,Allambie Heights,5743,7317,6.67,greater_sydney
+SAL10037,Allandale,43,68,10.48,rest_of_nsw
+SAL10038,Allawah,4624,5351,0.58,greater_sydney
+SAL10039,Alleena,40,60,269.63,rest_of_nsw
+SAL10040,Allgomera,124,139,120.39,rest_of_nsw
+SAL10041,Allworth,166,190,18.25,rest_of_nsw
+SAL10042,Allynbrook,40,54,34.18,rest_of_nsw
+SAL10043,Alma Park,33,58,87.68,rest_of_nsw
+SAL10044,Alpine,130,141,23.03,rest_of_nsw
+SAL10045,Alstonvale,364,431,10.26,rest_of_nsw
+SAL10046,Alstonville,4974,5912,28.82,rest_of_nsw
+SAL10047,Alumy Creek,50,86,9.05,rest_of_nsw
+SAL10048,Amaroo,24,44,16.78,rest_of_nsw
+SAL10049,Ambarvale,5604,7254,2.85,greater_sydney
+SAL10050,Amosfield,24,40,58.08,rest_of_nsw
+SAL10051,Anabranch North,5,6,1661.39,rest_of_nsw
+SAL10052,Anabranch South,24,41,2279.46,rest_of_nsw
+SAL10053,Anambah,40,64,11.59,rest_of_nsw
+SAL10054,Ando,26,49,112.16,rest_of_nsw
+SAL10055,Anembo,58,72,171.82,rest_of_nsw
+SAL10056,Angledale,140,167,26.81,rest_of_nsw
+SAL10057,Angledool,29,34,689.31,rest_of_nsw
+SAL10058,Anglers Reach,59,78,11.13,rest_of_nsw
+SAL10059,Angourie,178,192,3.54,rest_of_nsw
+SAL10060,Angus,313,384,6.09,greater_sydney
+SAL10061,Anna Bay,3584,4221,22.25,rest_of_nsw
+SAL10062,Annandale,7960,9487,1.49,greater_sydney
+SAL10063,Annangrove,1240,1472,10.25,greater_sydney
+SAL10064,Appin,2300,3213,102.06,greater_sydney
+SAL10065,Apple Tree Flat,36,46,17.02,rest_of_nsw
+SAL10066,Appleby,26,35,18.15,rest_of_nsw
+SAL10067,Appletree Flat,3,16,28.53,rest_of_nsw
+SAL10068,Apsley,93,116,28.23,rest_of_nsw
+SAL10069,Arable,4,21,116.33,rest_of_nsw
+SAL10070,Arakoon,406,445,24.79,rest_of_nsw
+SAL10071,Araluen,179,209,121.27,rest_of_nsw
+SAL10073,Arcadia,1244,1475,22.41,greater_sydney
+SAL10074,Arcadia Vale,1186,1431,1.35,rest_of_nsw
+SAL10075,Ardglen,42,50,72.27,rest_of_nsw
+SAL10076,Arding,135,182,54.77,rest_of_nsw
+SAL10077,Ardlethan,405,472,538.87,rest_of_nsw
+SAL10078,Argalong,8,16,132.3,rest_of_nsw
+SAL10079,Argenton,1123,1352,1.52,rest_of_nsw
+SAL10080,Argents Hill,181,207,76.25,rest_of_nsw
+SAL10081,Argoon,3,16,247.12,rest_of_nsw
+SAL10082,Ariah Park,356,439,489.99,rest_of_nsw
+SAL10083,Arkell,17,36,66.86,rest_of_nsw
+SAL10084,Arkstone,7,24,79.37,rest_of_nsw
+SAL10085,Armatree,112,164,484.98,rest_of_nsw
+SAL10086,Armidale,19711,23967,274.6,rest_of_nsw
+SAL10087,Arncliffe,10127,12023,2.94,greater_sydney
+SAL10089,Arrawarra,570,591,2.82,rest_of_nsw
+SAL10090,Arrawarra Headland,511,615,2.68,rest_of_nsw
+SAL10091,Artarmon,7572,9417,2.53,greater_sydney
+SAL10092,Arthurville,24,47,72.54,rest_of_nsw
+SAL10093,Arumpo,26,40,5396.41,rest_of_nsw
+SAL10094,Ashbury,2774,3353,1.03,greater_sydney
+SAL10095,Ashby,264,316,14.03,rest_of_nsw
+SAL10096,Ashby Heights,219,292,32.35,rest_of_nsw
+SAL10097,Ashby Island,15,18,2.41,rest_of_nsw
+SAL10098,Ashcroft,2729,3634,1.15,greater_sydney
+SAL10099,Ashfield,20304,23012,3.41,greater_sydney
+SAL10100,Ashford,573,659,681.05,rest_of_nsw
+SAL10101,Ashley,291,351,332.77,rest_of_nsw
+SAL10102,Ashmont,2958,3747,2.43,rest_of_nsw
+SAL10103,Ashtonfield,3646,4589,6.83,rest_of_nsw
+SAL10104,Asquith,4855,6160,3.5,greater_sydney
+SAL10105,Atholwood,48,68,454.46,rest_of_nsw
+SAL10106,Attunga,427,542,218.72,rest_of_nsw
+SAL10107,Auburn,32451,39333,8.56,greater_sydney
+SAL10108,Auburn Vale,99,127,63.65,rest_of_nsw
+SAL10109,Austinmer,2161,2725,3.36,rest_of_nsw
+SAL10110,Austral,5095,6847,17.66,greater_sydney
+SAL10111,Austral Eden,119,145,13.62,rest_of_nsw
+SAL10112,Avalon Beach,8385,10379,5.15,greater_sydney
+SAL10113,Avisford,26,45,18.3,rest_of_nsw
+SAL10114,Avoca,184,208,24.63,rest_of_nsw
+SAL10115,Avoca Beach,3715,4708,4.44,greater_sydney
+SAL10117,Avondale,1401,1695,18.31,rest_of_nsw
+SAL10118,Avonside,123,157,57.36,rest_of_nsw
+SAL10119,Awaba,329,430,23.12,rest_of_nsw
+SAL10120,Aylmerton,174,195,2.8,rest_of_nsw
+SAL10121,Baan Baa,134,166,254.94,rest_of_nsw
+SAL10122,Babinda,5,14,476.24,rest_of_nsw
+SAL10124,Back Creek (Bland - NSW),22,54,449.8,rest_of_nsw
+SAL10125,Back Creek (Gwydir - NSW),4,20,119.95,rest_of_nsw
+SAL10126,Back Creek (Mid-Coast - NSW),7,20,31.53,rest_of_nsw
+SAL10127,Back Creek (Queanbeyan-Palerang Regional - NSW),7,7,39.27,rest_of_nsw
+SAL10129,Back Creek (Tweed - NSW),20,27,7.44,rest_of_nsw
+SAL10130,Back Forest,77,91,5.98,rest_of_nsw
+SAL10131,Backmede,143,153,29.49,rest_of_nsw
+SAL10132,Backwater,7,19,126.35,rest_of_nsw
+SAL10133,Badgerys Creek,121,168,26.98,greater_sydney
+SAL10135,Baerami,74,93,151.23,rest_of_nsw
+SAL10136,Baerami Creek,13,27,367.24,rest_of_nsw
+SAL10137,Bagnoo,35,43,37.8,rest_of_nsw
+SAL10138,Bago,24,45,63.04,rest_of_nsw
+SAL10139,Bagotville,50,60,9.92,rest_of_nsw
+SAL10140,Bakers Creek (Mid-Coast - NSW),25,41,40.47,rest_of_nsw
+SAL10141,Bakers Creek (Nambucca Valley - NSW),12,24,57.22,rest_of_nsw
+SAL10142,Bakers Creek (Uralla - NSW),7,13,161.59,rest_of_nsw
+SAL10143,Bakers Swamp,43,60,136.49,rest_of_nsw
+SAL10144,Balaclava,447,574,2.38,rest_of_nsw
+SAL10145,Balala,100,122,357.16,rest_of_nsw
+SAL10146,Balcolyn,818,1002,0.74,rest_of_nsw
+SAL10147,Bald Blair,23,53,101.23,rest_of_nsw
+SAL10148,Bald Hills,241,321,10.71,rest_of_nsw
+SAL10149,Bald Nob,6,20,77.49,rest_of_nsw
+SAL10150,Bald Ridge,12,17,135.8,rest_of_nsw
+SAL10151,Baldersleigh,36,55,164.36,rest_of_nsw
+SAL10152,Baldry,45,67,473.53,rest_of_nsw
+SAL10153,Balfours Peak,22,45,170.93,rest_of_nsw
+SAL10154,Balgowlah,6469,8068,1.96,greater_sydney
+SAL10155,Balgowlah Heights,2689,3546,1.68,greater_sydney
+SAL10156,Balgownie,4668,5722,3.72,rest_of_nsw
+SAL10157,Balickera,12,18,27.47,rest_of_nsw
+SAL10158,Balladoran,121,140,243.13,rest_of_nsw
+SAL10159,Ballalaba,3,29,43.77,rest_of_nsw
+SAL10160,Balldale,116,168,191.29,rest_of_nsw
+SAL10161,Ballengarra,86,97,23.36,rest_of_nsw
+SAL10162,Ballimore,205,240,229.31,rest_of_nsw
+SAL10163,Ballina,8564,9735,20.47,rest_of_nsw
+SAL10165,Balmain,8655,10454,1.54,greater_sydney
+SAL10166,Balmain East,1643,1900,0.34,greater_sydney
+SAL10167,Balmoral (Lake Macquarie - NSW),631,730,0.86,rest_of_nsw
+SAL10168,Balmoral (Wingecarribee - NSW),388,469,26.32,rest_of_nsw
+SAL10169,Balranald,996,1240,5203.55,rest_of_nsw
+SAL10170,Bamarang,19,35,11.81,rest_of_nsw
+SAL10172,Bandon Grove,100,135,50.45,rest_of_nsw
+SAL10174,Bangalee,682,818,6.56,rest_of_nsw
+SAL10175,Bangalow,2141,2752,24.4,rest_of_nsw
+SAL10176,Bangheet,22,37,183.8,rest_of_nsw
+SAL10177,Bango,99,122,108.41,rest_of_nsw
+SAL10178,Bangor,4467,5536,3.92,greater_sydney
+SAL10179,Banksia,2727,3277,0.96,greater_sydney
+SAL10180,Banksmeadow,434,508,4.16,greater_sydney
+SAL10181,Bankstown,27841,34933,6.35,greater_sydney
+SAL10183,Bannaby,54,47,242.33,rest_of_nsw
+SAL10184,Bannister,129,141,109.92,rest_of_nsw
+SAL10185,Banoon,7,19,122.98,rest_of_nsw
+SAL10186,Banora Point,13972,16460,9.26,rest_of_nsw
+SAL10187,Banyabba,12,31,206.62,rest_of_nsw
+SAL10188,Bar Beach,1126,1292,0.51,rest_of_nsw
+SAL10189,Bar Point,109,122,10.04,greater_sydney
+SAL10191,Baradine,652,783,1199.83,rest_of_nsw
+SAL10192,Barangaroo,195,220,0.22,greater_sydney
+SAL10194,Barden Ridge,3386,4129,5.6,greater_sydney
+SAL10195,Bardia,3971,5747,2.11,greater_sydney
+SAL10196,Bardwell Park,1937,2320,0.96,greater_sydney
+SAL10197,Bardwell Valley,1930,2344,0.63,greater_sydney
+SAL10198,Barellan,386,459,986.53,rest_of_nsw
+SAL10199,Bargo,3603,4516,49.09,greater_sydney
+SAL10200,Barham,1354,1569,472.8,rest_of_nsw
+SAL10202,Barkers Vale,165,196,26.01,rest_of_nsw
+SAL10203,Barmedman,324,404,708.11,rest_of_nsw
+SAL10205,Barnsley,1421,1735,3.53,rest_of_nsw
+SAL10206,Barooga,1592,1888,98.12,rest_of_nsw
+SAL10207,Barraba,1160,1329,523.54,rest_of_nsw
+SAL10208,Barrack Heights,4921,6003,2.42,rest_of_nsw
+SAL10209,Barrack Point,593,725,0.43,rest_of_nsw
+SAL10210,Barraganyatti,119,150,50.6,rest_of_nsw
+SAL10211,Barragga Bay,75,91,2.5,rest_of_nsw
+SAL10212,Barratta,3,12,659.33,rest_of_nsw
+SAL10214,Barrengarry,174,214,42.39,rest_of_nsw
+SAL10215,Barretts Creek,4,12,87.21,rest_of_nsw
+SAL10216,Barringella,26,30,39.4,rest_of_nsw
+SAL10217,Barrington,355,394,63.01,rest_of_nsw
+SAL10219,Barry (Blayney - NSW),118,153,37.27,rest_of_nsw
+SAL10221,Barwang,116,139,250.2,rest_of_nsw
+SAL10222,Baryulgil,8,20,1.29,rest_of_nsw
+SAL10223,Basin View,1333,1583,7.04,rest_of_nsw
+SAL10224,Bass Hill,7803,10230,2.96,greater_sydney
+SAL10226,Batar Creek,72,93,25.78,rest_of_nsw
+SAL10227,Bateau Bay,10120,12516,6.94,greater_sydney
+SAL10228,Batehaven,1673,1911,2.56,rest_of_nsw
+SAL10229,Batemans Bay,1418,1573,33.23,rest_of_nsw
+SAL10230,Bathampton,25,40,22.69,rest_of_nsw
+SAL10231,Bathurst,6111,7001,5.89,rest_of_nsw
+SAL10232,Batlow,1068,1270,167.0,rest_of_nsw
+SAL10233,Baulkham Hills,29315,37415,13.65,greater_sydney
+SAL10234,Baw Baw,220,271,55.08,rest_of_nsw
+SAL10235,Bawley Point,728,844,20.49,rest_of_nsw
+SAL10237,Bayview,3347,3807,3.76,greater_sydney
+SAL10238,Beacon Hill,6224,7814,2.89,greater_sydney
+SAL10239,Beaconsfield,1019,1172,0.15,greater_sydney
+SAL10240,Bean Creek,49,56,73.97,rest_of_nsw
+SAL10241,Bearbong,38,72,294.13,rest_of_nsw
+SAL10242,Beaumont,95,117,17.06,rest_of_nsw
+SAL10243,Beaumont Hills,7022,9041,3.19,greater_sydney
+SAL10244,Beckom,90,123,351.32,rest_of_nsw
+SAL10245,Bective,169,194,133.05,rest_of_nsw
+SAL10246,Bectric,24,53,145.68,rest_of_nsw
+SAL10247,Bedgerabong,78,127,136.6,rest_of_nsw
+SAL10248,Beechwood,705,914,9.92,rest_of_nsw
+SAL10249,Beecroft,8275,10291,5.12,greater_sydney
+SAL10251,Beelbangera,268,358,21.36,rest_of_nsw
+SAL10252,Beemunnel,17,34,14.22,rest_of_nsw
+SAL10253,Bega,4052,5013,31.17,rest_of_nsw
+SAL10254,Beggan Beggan,96,128,224.63,rest_of_nsw
+SAL10255,Belanglo,8,22,61.67,rest_of_nsw
+SAL10256,Belbora,116,123,102.36,rest_of_nsw
+SAL10257,Belfield,5287,6555,1.78,greater_sydney
+SAL10258,Belford,132,176,39.8,rest_of_nsw
+SAL10259,Belfrayden,4,12,4.05,rest_of_nsw
+SAL10260,Belgravia,75,124,95.96,rest_of_nsw
+SAL10261,Belimbla Park,465,576,3.66,greater_sydney
+SAL10262,Bell,34,44,40.51,greater_sydney
+SAL10263,Bella Vista,6826,8384,4.39,greater_sydney
+SAL10264,Bellambi,3292,4039,2.34,rest_of_nsw
+SAL10265,Bellangry,92,114,83.52,rest_of_nsw
+SAL10266,Bellata,192,266,1021.64,rest_of_nsw
+SAL10267,Bellawongarah,98,116,17.92,rest_of_nsw
+SAL10268,Bellbird,1808,2338,7.66,rest_of_nsw
+SAL10269,Bellbird Heights,653,805,0.4,rest_of_nsw
+SAL10270,Bellbrook,273,339,396.11,rest_of_nsw
+SAL10271,Bellevue Hill,8784,10590,2.37,greater_sydney
+SAL10272,Bellimbopinni,67,82,15.66,rest_of_nsw
+SAL10273,Bellingen,3107,3923,44.63,rest_of_nsw
+SAL10274,Bellmount Forest,93,120,115.06,rest_of_nsw
+SAL10275,Belltrees,17,37,170.04,rest_of_nsw
+SAL10276,Belmont,6243,7289,10.55,rest_of_nsw
+SAL10277,Belmont North,5125,6291,3.63,rest_of_nsw
+SAL10278,Belmont South,915,1053,2.54,rest_of_nsw
+SAL10279,Belmore,11573,13781,2.73,greater_sydney
+SAL10280,Belmore River,191,268,70.3,rest_of_nsw
+SAL10281,Beloka,4,20,67.01,rest_of_nsw
+SAL10283,Belrose,7148,8726,13.53,greater_sydney
+SAL10284,Bemboka,482,589,334.37,rest_of_nsw
+SAL10285,Ben Bullen,37,71,85.14,rest_of_nsw
+SAL10286,Ben Lomond,99,135,277.97,rest_of_nsw
+SAL10287,Benandarah,161,165,128.86,rest_of_nsw
+SAL10288,Bendalong,113,135,14.26,rest_of_nsw
+SAL10289,Bendemeer,423,486,541.45,rest_of_nsw
+SAL10290,Bendick Murrell,126,143,101.87,rest_of_nsw
+SAL10291,Bendolba,207,253,23.75,rest_of_nsw
+SAL10292,Bendoura,67,108,46.87,rest_of_nsw
+SAL10293,Benerembah,102,140,385.8,rest_of_nsw
+SAL10294,Bengalla,3,16,20.58,rest_of_nsw
+SAL10296,Benolong,51,76,189.17,rest_of_nsw
+SAL10297,Bensville,1966,2500,4.93,greater_sydney
+SAL10298,Bentley,187,225,56.94,rest_of_nsw
+SAL10299,Berala,7397,8757,2.13,greater_sydney
+SAL10300,Berambing,93,104,4.1,greater_sydney
+SAL10301,Beresfield,2708,3267,6.29,rest_of_nsw
+SAL10302,Bergalia,147,180,24.52,rest_of_nsw
+SAL10303,Berkeley,6315,7798,7.32,rest_of_nsw
+SAL10304,Berkeley Vale,7068,8951,6.14,greater_sydney
+SAL10305,Berkshire Park,1960,2149,19.27,greater_sydney
+SAL10307,Bermagui,1603,1865,44.25,rest_of_nsw
+SAL10308,Berowra,3757,4762,8.3,greater_sydney
+SAL10309,Berowra Heights,4142,5286,8.0,greater_sydney
+SAL10310,Berowra Waters,144,169,1.68,greater_sydney
+SAL10311,Berrambool,410,486,0.64,rest_of_nsw
+SAL10312,Berrara,291,333,0.73,rest_of_nsw
+SAL10313,Berremangra,72,87,277.01,rest_of_nsw
+SAL10314,Berrico,27,33,82.88,rest_of_nsw
+SAL10315,Berridale,1080,1300,233.58,rest_of_nsw
+SAL10316,Berrigal,24,39,306.24,rest_of_nsw
+SAL10317,Berrigan,1098,1264,720.01,rest_of_nsw
+SAL10318,Berrilee,160,212,12.07,greater_sydney
+SAL10319,Berrima,707,813,54.43,rest_of_nsw
+SAL10320,Berringer Lake,13,30,0.93,rest_of_nsw
+SAL10321,Berry,2651,3098,51.66,rest_of_nsw
+SAL10322,Berry Jerry,56,82,185.59,rest_of_nsw
+SAL10323,Berry Mountain,22,29,6.56,rest_of_nsw
+SAL10324,Berry Park,165,182,8.81,rest_of_nsw
+SAL10325,Berthong,38,65,167.22,rest_of_nsw
+SAL10326,Beryl,79,117,71.55,rest_of_nsw
+SAL10327,Bethungra,122,137,301.05,rest_of_nsw
+SAL10328,Bevendale,10,45,229.95,rest_of_nsw
+SAL10329,Beverley Park,2164,2646,1.01,greater_sydney
+SAL10330,Beverly Hills,8742,10483,3.02,greater_sydney
+SAL10331,Bewong,52,80,4.18,rest_of_nsw
+SAL10332,Bexhill,424,528,19.78,rest_of_nsw
+SAL10333,Bexley,16109,19646,4.38,greater_sydney
+SAL10334,Bexley North,3527,4281,1.23,greater_sydney
+SAL10335,Biala,54,84,190.75,rest_of_nsw
+SAL10336,Bibbenluke,61,82,53.8,rest_of_nsw
+SAL10337,Biddon,87,123,293.82,rest_of_nsw
+SAL10338,Bidgeemia,6,32,232.04,rest_of_nsw
+SAL10339,Bidwill,3053,4202,1.51,greater_sydney
+SAL10340,Bielsdown Hills,74,104,28.69,rest_of_nsw
+SAL10341,Big Hill,66,78,186.07,rest_of_nsw
+SAL10342,Big Jacks Creek,32,61,90.84,rest_of_nsw
+SAL10344,Big Springs,131,135,207.88,rest_of_nsw
+SAL10345,Bigga,229,268,602.81,rest_of_nsw
+SAL10346,Bilambil,358,441,9.53,rest_of_nsw
+SAL10347,Bilambil Heights,2901,3491,8.51,rest_of_nsw
+SAL10348,Bilbul,476,586,78.62,rest_of_nsw
+SAL10349,Bilgola Beach,212,251,0.33,greater_sydney
+SAL10350,Bilgola Plateau,2929,3650,1.39,greater_sydney
+SAL10351,Billeroy,9,31,405.94,rest_of_nsw
+SAL10352,Billilingra,3,7,64.82,rest_of_nsw
+SAL10353,Billimari,102,117,64.39,rest_of_nsw
+SAL10354,Billinudgel,204,261,8.55,rest_of_nsw
+SAL10355,Billys Creek,53,79,80.05,rest_of_nsw
+SAL10356,Billywillinga,165,196,51.56,rest_of_nsw
+SAL10357,Bilpin,549,653,179.91,greater_sydney
+SAL10359,Bimbi,60,71,197.35,rest_of_nsw
+SAL10360,Bimbimbie,89,113,9.08,rest_of_nsw
+SAL10361,Binalong,437,550,281.31,rest_of_nsw
+SAL10362,Binda,207,291,377.93,rest_of_nsw
+SAL10363,Bindera,23,32,44.85,rest_of_nsw
+SAL10364,Bingara,1181,1318,269.39,rest_of_nsw
+SAL10365,Bingeebeebra Creek,31,39,24.5,rest_of_nsw
+SAL10366,Bingie,203,205,10.45,rest_of_nsw
+SAL10367,Bingleburra,24,36,68.73,rest_of_nsw
+SAL10368,Biniguy,99,159,308.8,rest_of_nsw
+SAL10369,Binjura,275,339,23.65,rest_of_nsw
+SAL10370,Binna Burra,165,223,11.4,rest_of_nsw
+SAL10371,Binnaway,587,658,890.73,rest_of_nsw
+SAL10372,Binya,83,122,694.87,rest_of_nsw
+SAL10373,Birchgrove,2645,3228,0.59,greater_sydney
+SAL10374,Birdwood,21,34,80.84,rest_of_nsw
+SAL10375,Birganbigil,38,59,92.71,rest_of_nsw
+SAL10376,Birmingham Gardens,2258,2598,0.79,rest_of_nsw
+SAL10377,Birriwa,29,45,77.18,rest_of_nsw
+SAL10378,Birrong,2706,3331,1.2,greater_sydney
+SAL10379,Bishops Bridge,165,218,14.57,rest_of_nsw
+SAL10380,Bithramere,142,163,70.0,rest_of_nsw
+SAL10381,Black Creek (Port Macquarie-Hastings - NSW),40,47,55.39,rest_of_nsw
+SAL10382,Black Creek (Snowy Valleys - NSW),3,16,10.98,rest_of_nsw
+SAL10383,Black Head,878,972,3.06,rest_of_nsw
+SAL10384,Black Hill,418,516,45.71,rest_of_nsw
+SAL10385,Black Hollow,3,11,145.49,rest_of_nsw
+SAL10386,Black Mountain,266,291,222.53,rest_of_nsw
+SAL10387,Black Range,175,230,13.3,rest_of_nsw
+SAL10388,Black Springs,173,227,173.64,rest_of_nsw
+SAL10389,Blackalls Park,2343,2812,3.04,rest_of_nsw
+SAL10390,Blackbutt,2762,3291,2.58,rest_of_nsw
+SAL10391,Blackett,2671,3586,1.06,greater_sydney
+SAL10392,Blackheath,4035,4672,32.58,greater_sydney
+SAL10393,Blackmans Flat,14,22,32.97,rest_of_nsw
+SAL10394,Blackmans Point,158,178,12.18,rest_of_nsw
+SAL10395,Blacksmiths,1627,1881,1.95,rest_of_nsw
+SAL10396,Blacktown,41132,50961,16.06,greater_sydney
+SAL10397,Blackville,99,128,278.82,rest_of_nsw
+SAL10398,Blackwall,1617,1941,1.14,greater_sydney
+SAL10399,Blair Athol,2248,2725,0.9,greater_sydney
+SAL10400,Blairmount,315,409,2.93,greater_sydney
+SAL10401,Blakebrook,118,132,15.64,rest_of_nsw
+SAL10402,Blakehurst,5493,6652,2.3,greater_sydney
+SAL10403,Blakney Creek,75,92,181.68,rest_of_nsw
+SAL10404,Bland,42,61,306.77,rest_of_nsw
+SAL10405,Blandford,190,205,94.94,rest_of_nsw
+SAL10406,Blaxland,5918,7434,9.68,greater_sydney
+SAL10407,Blaxlands Creek,81,113,107.11,rest_of_nsw
+SAL10408,Blaxlands Ridge,462,589,42.01,greater_sydney
+SAL10409,Blayney,2726,3448,184.11,rest_of_nsw
+SAL10410,Bligh Park,4775,6220,2.12,greater_sydney
+SAL10411,Blighty,144,192,222.13,rest_of_nsw
+SAL10413,Blue Bay,929,1060,0.47,greater_sydney
+SAL10414,Blue Haven,5028,6563,2.52,greater_sydney
+SAL10415,Blue Knob,190,210,19.84,rest_of_nsw
+SAL10417,Blue Nobby,9,25,199.84,rest_of_nsw
+SAL10418,Blue Vale,61,81,204.37,rest_of_nsw
+SAL10419,Blueys Beach,218,242,2.81,rest_of_nsw
+SAL10420,Boambee,1460,1770,12.93,rest_of_nsw
+SAL10421,Boambee East,4275,5304,3.66,rest_of_nsw
+SAL10422,Boambolo,47,79,89.82,rest_of_nsw
+SAL10423,Boat Harbour (Lismore - NSW),3,19,1.61,rest_of_nsw
+SAL10424,Boat Harbour (Port Stephens - NSW),825,993,2.16,rest_of_nsw
+SAL10425,Bobadah,23,30,1365.13,rest_of_nsw
+SAL10426,Bobin,121,141,52.27,rest_of_nsw
+SAL10427,Bobs Creek,92,119,11.1,rest_of_nsw
+SAL10428,Bobs Farm,564,662,37.95,rest_of_nsw
+SAL10429,Bobundara,18,27,128.92,rest_of_nsw
+SAL10431,Bocoble,114,132,26.95,rest_of_nsw
+SAL10432,Bocobra,33,60,101.1,rest_of_nsw
+SAL10433,Bodalla,714,808,253.75,rest_of_nsw
+SAL10434,Bodangora,67,74,155.57,rest_of_nsw
+SAL10435,Boeill Creek,73,89,21.78,rest_of_nsw
+SAL10436,Bogan,19,44,476.51,rest_of_nsw
+SAL10437,Bogan Gate,201,269,445.63,rest_of_nsw
+SAL10438,Bogangar,2609,3313,6.74,rest_of_nsw
+SAL10439,Bogee,83,82,109.84,rest_of_nsw
+SAL10440,Boggabilla,796,1022,1340.87,rest_of_nsw
+SAL10441,Boggabri,976,1203,858.49,rest_of_nsw
+SAL10443,Bohena Creek,178,214,197.29,rest_of_nsw
+SAL10444,Bohnock,55,83,1.12,rest_of_nsw
+SAL10445,Bolaro,28,31,127.86,rest_of_nsw
+SAL10446,Bolivia,62,74,290.06,rest_of_nsw
+SAL10447,Bolong,71,94,16.41,rest_of_nsw
+SAL10448,Bolton Point,1751,2124,1.68,rest_of_nsw
+SAL10449,Bolwarra,1076,1350,4.47,rest_of_nsw
+SAL10450,Bolwarra Heights,2572,3436,7.23,rest_of_nsw
+SAL10452,Bomaderry,5619,6738,7.45,rest_of_nsw
+SAL10453,Bombah Point,13,24,54.35,rest_of_nsw
+SAL10454,Bombala,1117,1372,119.71,rest_of_nsw
+SAL10455,Bombay,116,142,159.65,rest_of_nsw
+SAL10456,Bombira,380,504,7.05,rest_of_nsw
+SAL10457,Bombo,146,175,1.8,rest_of_nsw
+SAL10458,Bombowlee,250,291,27.92,rest_of_nsw
+SAL10459,Bombowlee Creek,48,52,21.37,rest_of_nsw
+SAL10460,Bomen,31,40,27.37,rest_of_nsw
+SAL10461,Bonalbo,297,338,85.86,rest_of_nsw
+SAL10462,Bondi,9060,10411,0.86,greater_sydney
+SAL10463,Bondi Beach,10280,11513,1.22,greater_sydney
+SAL10465,Bondi Junction,9111,10361,1.08,greater_sydney
+SAL10466,Bonnells Bay,3329,4066,3.28,rest_of_nsw
+SAL10467,Bonnet Bay,1814,2238,1.13,greater_sydney
+SAL10468,Bonny Hills,2590,3045,20.75,rest_of_nsw
+SAL10469,Bonnyrigg,7903,9785,3.04,greater_sydney
+SAL10470,Bonnyrigg Heights,6081,7369,2.15,greater_sydney
+SAL10471,Bonshaw,105,133,431.51,rest_of_nsw
+SAL10472,Bonville,2386,2939,68.89,rest_of_nsw
+SAL10473,Booerie Creek,102,130,12.73,rest_of_nsw
+SAL10474,Book Book,117,130,158.82,rest_of_nsw
+SAL10475,Booker Bay,1225,1442,0.49,greater_sydney
+SAL10476,Bookham,109,127,210.29,rest_of_nsw
+SAL10479,Boolambayte,61,85,89.89,rest_of_nsw
+SAL10480,Boolaroo,1356,1636,2.71,rest_of_nsw
+SAL10481,Boolcarroll,8,25,141.65,rest_of_nsw
+SAL10482,Booligal,56,98,4519.35,rest_of_nsw
+SAL10484,Boomanoomana,86,116,246.5,rest_of_nsw
+SAL10485,Boomerang Beach,342,423,1.95,rest_of_nsw
+SAL10486,Boomey,45,88,92.54,rest_of_nsw
+SAL10487,Boomi,164,207,1083.95,rest_of_nsw
+SAL10488,Boomi Creek,10,14,80.66,rest_of_nsw
+SAL10489,Boona Mount,25,46,394.69,rest_of_nsw
+SAL10490,Boonal,33,51,266.3,rest_of_nsw
+SAL10491,Boonoo Boonoo,5,19,269.2,rest_of_nsw
+SAL10492,Boorabee Park,112,146,42.75,rest_of_nsw
+SAL10493,Booragul,1377,1623,1.24,rest_of_nsw
+SAL10494,Booral,375,457,140.65,rest_of_nsw
+SAL10495,Boorga,4,27,253.18,rest_of_nsw
+SAL10496,Boorganna,8,24,51.96,rest_of_nsw
+SAL10497,Boorolong,47,71,271.14,rest_of_nsw
+SAL10498,Boorook,10,20,433.96,rest_of_nsw
+SAL10499,Boorooma,1286,1741,1.5,rest_of_nsw
+SAL10500,Booroorban,21,36,1294.41,rest_of_nsw
+SAL10501,Boorowa,1553,1888,754.78,rest_of_nsw
+SAL10502,Bootawa,153,174,27.2,rest_of_nsw
+SAL10504,Booyong,57,84,9.3,rest_of_nsw
+SAL10505,Bora Ridge,78,107,56.97,rest_of_nsw
+SAL10506,Borah Creek,26,22,135.91,rest_of_nsw
+SAL10507,Borambola,90,117,147.23,rest_of_nsw
+SAL10509,Boree,80,93,47.51,rest_of_nsw
+SAL10510,Boree Creek,159,204,752.99,rest_of_nsw
+SAL10511,Borenore,381,476,88.16,rest_of_nsw
+SAL10512,Boro,74,97,60.7,rest_of_nsw
+SAL10513,Bossley Park,12757,15492,4.54,greater_sydney
+SAL10514,Bostobrick,111,132,66.03,rest_of_nsw
+SAL10515,Botany,10475,12960,3.21,greater_sydney
+SAL10516,Botobolar,78,131,96.61,rest_of_nsw
+SAL10517,Bottle Creek,17,42,25.76,rest_of_nsw
+SAL10519,Bourbah,26,42,436.7,rest_of_nsw
+SAL10520,Bourke,1305,1699,3882.79,rest_of_nsw
+SAL10521,Bourkelands,2365,3113,2.1,rest_of_nsw
+SAL10522,Bournda,91,127,82.44,rest_of_nsw
+SAL10523,Bournewood,33,60,116.04,rest_of_nsw
+SAL10524,Bow Bowing,1288,1606,0.76,greater_sydney
+SAL10525,Bowan Park,61,106,64.19,rest_of_nsw
+SAL10526,Bowen Mountain,1256,1609,20.02,greater_sydney
+SAL10527,Bowenfels,1610,2049,21.83,rest_of_nsw
+SAL10528,Bowling Alley Point,12,21,36.64,rest_of_nsw
+SAL10529,Bowman,113,139,60.45,rest_of_nsw
+SAL10530,Bowman Farm,32,41,46.56,rest_of_nsw
+SAL10531,Bowmans Creek,8,17,68.23,rest_of_nsw
+SAL10532,Bowna,93,115,116.82,rest_of_nsw
+SAL10533,Bowning,512,619,292.68,rest_of_nsw
+SAL10534,Bowral,9230,10764,37.18,rest_of_nsw
+SAL10535,Bowraville,960,1157,27.78,rest_of_nsw
+SAL10537,Box Hill,4599,6450,9.06,greater_sydney
+SAL10538,Boxers Creek,206,259,78.82,rest_of_nsw
+SAL10539,Boydtown,65,75,9.35,rest_of_nsw
+SAL10540,Bradbury,7269,9433,3.54,greater_sydney
+SAL10541,Braefield,55,64,20.39,rest_of_nsw
+SAL10542,Braemar,716,966,2.29,rest_of_nsw
+SAL10543,Braemar Bay,3,16,67.84,rest_of_nsw
+SAL10544,Braidwood,1429,1720,234.62,rest_of_nsw
+SAL10545,Brandy Hill,605,713,9.31,rest_of_nsw
+SAL10546,Branxton,1767,2255,31.89,rest_of_nsw
+SAL10547,Braunstone,251,284,48.73,rest_of_nsw
+SAL10548,Brawboy,7,18,61.22,rest_of_nsw
+SAL10549,Bray Park,645,822,0.97,rest_of_nsw
+SAL10550,Brays Creek,96,119,16.45,rest_of_nsw
+SAL10551,Brayton,176,208,91.6,rest_of_nsw
+SAL10552,Breadalbane,85,107,141.57,rest_of_nsw
+SAL10553,Breakfast Creek,49,44,37.17,rest_of_nsw
+SAL10554,Breakfast Point,4091,4678,0.52,greater_sydney
+SAL10556,Bredbo,321,392,246.45,rest_of_nsw
+SAL10557,Breelong,54,85,262.9,rest_of_nsw
+SAL10558,Breeza,84,124,314.24,rest_of_nsw
+SAL10559,Bretti,13,24,74.06,rest_of_nsw
+SAL10560,Brewarrina,735,931,3983.1,rest_of_nsw
+SAL10561,Brewongle,104,151,43.79,rest_of_nsw
+SAL10562,Briarbrook,3,19,100.08,rest_of_nsw
+SAL10563,Bribbaree,122,144,301.45,rest_of_nsw
+SAL10564,Bridgman,190,242,69.97,rest_of_nsw
+SAL10565,Brierfield,260,322,52.06,rest_of_nsw
+SAL10566,Brighton-Le-Sands,7161,8336,1.6,greater_sydney
+SAL10567,Brightwaters,738,875,1.69,rest_of_nsw
+SAL10569,Brimbin,53,75,27.79,rest_of_nsw
+SAL10570,Brindabella,22,24,510.47,rest_of_nsw
+SAL10572,Bringelly,2027,2433,40.21,greater_sydney
+SAL10573,Bringenbrong,19,48,79.75,rest_of_nsw
+SAL10574,Brisbane Grove,115,147,16.72,rest_of_nsw
+SAL10575,Broadmeadow,1440,1688,2.07,rest_of_nsw
+SAL10576,Broadwater (Bega Valley - NSW),124,148,5.31,rest_of_nsw
+SAL10577,Broadwater (Richmond Valley - NSW),551,670,57.76,rest_of_nsw
+SAL10578,Broadway,58,63,106.38,rest_of_nsw
+SAL10580,Brocklehurst,238,308,81.68,rest_of_nsw
+SAL10581,Brocklesby,179,218,198.99,rest_of_nsw
+SAL10582,Brockley,22,51,74.32,rest_of_nsw
+SAL10583,Brodies Plains,39,56,31.49,rest_of_nsw
+SAL10585,Brogers Creek,31,49,10.7,rest_of_nsw
+SAL10586,Brogo,484,581,395.8,rest_of_nsw
+SAL10587,Broke,442,557,179.65,rest_of_nsw
+SAL10588,Broken Head,332,385,26.1,rest_of_nsw
+SAL10589,Broken Hill,14699,17706,13034.07,rest_of_nsw
+SAL10590,Brombin,86,127,11.87,rest_of_nsw
+SAL10591,Bronte,5818,7166,1.33,greater_sydney
+SAL10592,Brookdale,17,50,149.56,rest_of_nsw
+SAL10593,Brookfield,192,224,37.57,rest_of_nsw
+SAL10594,Brooklana,28,42,89.8,rest_of_nsw
+SAL10595,Brooklet,211,253,13.1,rest_of_nsw
+SAL10596,Brooklyn,623,737,32.14,greater_sydney
+SAL10597,Brookong,4,21,181.88,rest_of_nsw
+SAL10598,Brookvale,2899,3389,2.2,greater_sydney
+SAL10599,Brooman,14,26,87.89,rest_of_nsw
+SAL10600,Brooms Head,237,271,58.92,rest_of_nsw
+SAL10601,Broughams Gate,19,34,6834.1,rest_of_nsw
+SAL10602,Broughton,65,85,6.98,rest_of_nsw
+SAL10603,Broughton Vale,159,180,18.55,rest_of_nsw
+SAL10604,Broughton Village,94,95,9.56,rest_of_nsw
+SAL10605,Broulee,1625,1947,18.03,rest_of_nsw
+SAL10606,Brownlow Hill,322,384,9.81,greater_sydney
+SAL10607,Browns Creek,86,120,55.51,rest_of_nsw
+SAL10608,Browns Mountain,11,20,12.55,rest_of_nsw
+SAL10609,Brownsville,430,524,0.97,rest_of_nsw
+SAL10610,Brucedale,142,184,49.2,rest_of_nsw
+SAL10611,Bruie Plains,23,28,216.61,rest_of_nsw
+SAL10612,Bruinbun,23,34,154.68,rest_of_nsw
+SAL10614,Brundee,29,49,8.42,rest_of_nsw
+SAL10615,Brungle,100,146,30.88,rest_of_nsw
+SAL10616,Brungle Creek,17,28,59.97,rest_of_nsw
+SAL10617,Brunkerville,200,216,14.36,rest_of_nsw
+SAL10618,Brunswick Heads,1682,1905,14.29,rest_of_nsw
+SAL10619,Brushgrove,175,181,2.63,rest_of_nsw
+SAL10620,Brushy Creek,25,37,90.18,rest_of_nsw
+SAL10622,Bucca,517,614,84.29,rest_of_nsw
+SAL10623,Bucca Wauka,66,80,44.27,rest_of_nsw
+SAL10624,Buccarumbi,23,30,297.51,rest_of_nsw
+SAL10625,Buchanan,148,212,30.54,rest_of_nsw
+SAL10626,Buckajo,272,322,74.69,rest_of_nsw
+SAL10627,Buckaroo,122,138,34.16,rest_of_nsw
+SAL10628,Buckenbowra,9,16,268.33,rest_of_nsw
+SAL10629,Buckenderra,14,21,84.25,rest_of_nsw
+SAL10630,Buckendoon,33,48,12.77,rest_of_nsw
+SAL10631,Bucketty,137,165,21.89,rest_of_nsw
+SAL10632,Buckra Bendinni,95,123,95.66,rest_of_nsw
+SAL10633,Budawang,34,29,198.79,rest_of_nsw
+SAL10634,Buddabadah,34,40,827.5,rest_of_nsw
+SAL10635,Budden,11,16,84.91,rest_of_nsw
+SAL10638,Budgee Budgee,202,241,30.22,rest_of_nsw
+SAL10639,Budgewoi,2939,3497,2.79,greater_sydney
+SAL10641,Budgong,61,87,42.41,rest_of_nsw
+SAL10642,Buff Point,2889,3559,2.09,greater_sydney
+SAL10643,Bugaldie,120,162,368.34,rest_of_nsw
+SAL10645,Bukkulla,114,149,274.05,rest_of_nsw
+SAL10646,Bulahdelah,1332,1538,172.14,rest_of_nsw
+SAL10648,Bulga,317,418,127.34,rest_of_nsw
+SAL10650,Bulgary,10,13,75.57,rest_of_nsw
+SAL10652,Bulla Creek,36,49,62.81,rest_of_nsw
+SAL10653,Bullaburra,1078,1300,6.14,greater_sydney
+SAL10654,Bullagreen,16,44,447.78,rest_of_nsw
+SAL10655,Bullarah,84,103,1605.01,rest_of_nsw
+SAL10656,Bullatale,16,41,533.03,rest_of_nsw
+SAL10657,Bullawa Creek,99,130,161.79,rest_of_nsw
+SAL10658,Bulldog,5,15,36.7,rest_of_nsw
+SAL10659,Bulli,5299,6798,8.66,rest_of_nsw
+SAL10660,Bulliac,34,44,58.1,rest_of_nsw
+SAL10661,Bullio,61,79,107.79,rest_of_nsw
+SAL10662,Bulyeroi,20,28,157.02,rest_of_nsw
+SAL10663,Bumbaldry,89,107,244.66,rest_of_nsw
+SAL10665,Bundabah,125,140,3.09,rest_of_nsw
+SAL10666,Bundagen,81,96,23.63,rest_of_nsw
+SAL10667,Bundanoon,2558,2869,58.88,rest_of_nsw
+SAL10668,Bundarra,535,674,971.41,rest_of_nsw
+SAL10669,Bundeena,1740,2103,1.18,greater_sydney
+SAL10670,Bundella,34,53,344.42,rest_of_nsw
+SAL10671,Bundemar,18,38,455.56,rest_of_nsw
+SAL10672,Bundewallah,24,34,5.93,rest_of_nsw
+SAL10673,Bundook,94,114,50.59,rest_of_nsw
+SAL10674,Bundure,7,17,501.37,rest_of_nsw
+SAL10675,Bungaba,82,88,121.99,rest_of_nsw
+SAL10676,Bungabbee,4,3,8.6,rest_of_nsw
+SAL10677,Bungalora,49,73,3.35,rest_of_nsw
+SAL10678,Bungarby,79,80,318.65,rest_of_nsw
+SAL10679,Bungarribee,2248,3177,2.46,greater_sydney
+SAL10680,Bungawalbin,98,138,91.7,rest_of_nsw
+SAL10681,Bungendore,3665,4745,297.46,rest_of_nsw
+SAL10682,Bungonia,402,469,325.05,rest_of_nsw
+SAL10683,Bungowannah,142,175,117.5,rest_of_nsw
+SAL10684,Bungwahl,213,249,61.3,rest_of_nsw
+SAL10685,Bunnaloo,83,107,329.37,rest_of_nsw
+SAL10686,Bunnan,59,94,203.64,rest_of_nsw
+SAL10687,Bunyah,124,130,139.24,rest_of_nsw
+SAL10688,Bunyan,169,192,74.33,rest_of_nsw
+SAL10689,Burcher,38,82,533.42,rest_of_nsw
+SAL10690,Bureen,47,70,35.01,rest_of_nsw
+SAL10691,Burnt Bridge,83,110,3.92,rest_of_nsw
+SAL10692,Burnt Yards,22,39,47.87,rest_of_nsw
+SAL10693,Buronga,994,1252,15.46,rest_of_nsw
+SAL10694,Burra (Queanbeyan-Palerang Regional - NSW),667,790,98.95,rest_of_nsw
+SAL10695,Burra (Snowy Valleys - NSW),41,47,94.78,rest_of_nsw
+SAL10696,Burra Creek,65,71,265.15,rest_of_nsw
+SAL10697,Burraboi,82,106,307.59,rest_of_nsw
+SAL10698,Burradoo,2471,2879,12.44,rest_of_nsw
+SAL10699,Burraga,68,82,113.39,rest_of_nsw
+SAL10700,Burragate,57,96,75.56,rest_of_nsw
+SAL10701,Burrandana,7,23,39.56,rest_of_nsw
+SAL10702,Burraneer,3009,3719,1.45,greater_sydney
+SAL10703,Burrangong,212,261,19.35,rest_of_nsw
+SAL10704,Burrapine,54,58,38.9,rest_of_nsw
+SAL10705,Burrawang,369,431,18.62,rest_of_nsw
+SAL10706,Burrell Creek,202,233,33.38,rest_of_nsw
+SAL10707,Burren Junction,192,225,1354.26,rest_of_nsw
+SAL10708,Burrier,37,70,12.15,rest_of_nsw
+SAL10709,Burrill Lake,1462,1782,4.3,rest_of_nsw
+SAL10710,Burringbar,708,878,25.91,rest_of_nsw
+SAL10711,Burrinjuck,29,40,116.06,rest_of_nsw
+SAL10712,Burroway,103,171,431.89,rest_of_nsw
+SAL10713,Burrumbuttock,310,421,177.86,rest_of_nsw
+SAL10714,Burrundulla,133,140,18.86,rest_of_nsw
+SAL10715,Burrungubugge,23,43,430.43,rest_of_nsw
+SAL10716,Burwood,16483,18224,2.45,greater_sydney
+SAL10717,Burwood Heights,967,1134,0.23,greater_sydney
+SAL10718,Busby,3358,4446,1.21,greater_sydney
+SAL10719,Busbys Flat,44,57,161.37,rest_of_nsw
+SAL10721,Buttaba,1001,1204,1.93,rest_of_nsw
+SAL10722,Buttai,34,52,7.08,rest_of_nsw
+SAL10723,Butterwick,152,190,12.05,rest_of_nsw
+SAL10724,Buxton,1626,2071,12.79,greater_sydney
+SAL10725,Byabarra,266,329,108.65,rest_of_nsw
+SAL10727,Byangum,121,153,9.12,rest_of_nsw
+SAL10728,Bylong,13,19,132.69,rest_of_nsw
+SAL10729,Byng,35,52,37.88,rest_of_nsw
+SAL10730,Byrock,16,26,3580.8,rest_of_nsw
+SAL10731,Byron Bay,5635,6330,19.13,rest_of_nsw
+SAL10732,Byrrill Creek,117,125,21.91,rest_of_nsw
+SAL10733,Bywong,1103,1342,94.39,rest_of_nsw
+SAL10734,Cabarita,1652,1933,0.5,greater_sydney
+SAL10735,Cabarita Beach,76,101,1.43,rest_of_nsw
+SAL10736,Cabbage Tree Island (Ballina - NSW),31,89,0.54,rest_of_nsw
+SAL10738,Cabramatta,17937,21142,5.04,greater_sydney
+SAL10739,Cabramatta West,6387,7822,1.83,greater_sydney
+SAL10740,Cabramurra,3,16,341.38,rest_of_nsw
+SAL10741,Caddens,2524,3487,0.99,greater_sydney
+SAL10742,Cadgee,21,27,22.59,rest_of_nsw
+SAL10744,Caerleon,119,184,7.19,rest_of_nsw
+SAL10745,Caffreys Flat,32,53,65.22,rest_of_nsw
+SAL10747,Calala,3502,4577,64.16,rest_of_nsw
+SAL10748,Calamia,12,24,91.81,rest_of_nsw
+SAL10749,Calderwood,2132,3013,16.84,rest_of_nsw
+SAL10750,Caldwell,19,42,370.49,rest_of_nsw
+SAL10751,Calga,103,134,17.54,greater_sydney
+SAL10752,Califat,8,12,46.51,rest_of_nsw
+SAL10753,Calimo,49,71,375.79,rest_of_nsw
+SAL10754,Callaghan,1354,1358,1.79,rest_of_nsw
+SAL10755,Callaghans Creek,9,17,64.68,rest_of_nsw
+SAL10756,Callala Bay,1913,2234,7.65,rest_of_nsw
+SAL10757,Callala Beach,698,777,4.4,rest_of_nsw
+SAL10758,Calliope,84,87,16.73,rest_of_nsw
+SAL10759,Caloola,48,62,132.36,rest_of_nsw
+SAL10761,Camberwell,75,102,25.36,rest_of_nsw
+SAL10762,Cambewarra,234,234,18.31,rest_of_nsw
+SAL10763,Cambewarra Village,961,1211,1.0,rest_of_nsw
+SAL10764,Camboon,64,58,26.22,rest_of_nsw
+SAL10765,Cambra,20,16,57.55,rest_of_nsw
+SAL10766,Cambridge Gardens,1600,2030,0.77,greater_sydney
+SAL10767,Cambridge Park,5515,7054,2.62,greater_sydney
+SAL10769,Camden,2764,3378,4.64,greater_sydney
+SAL10770,Camden Head,122,149,2.64,rest_of_nsw
+SAL10771,Camden Park,1730,2233,10.37,greater_sydney
+SAL10772,Camden South,3561,4595,4.24,greater_sydney
+SAL10774,Cameron Park,7432,9977,12.18,rest_of_nsw
+SAL10775,Camerons Creek,10,29,161.12,rest_of_nsw
+SAL10776,Camira,30,35,71.24,rest_of_nsw
+SAL10777,Cammeray,5767,7088,1.55,greater_sydney
+SAL10778,Camp Creek,39,42,394.93,rest_of_nsw
+SAL10779,Campbelltown,13358,16577,11.16,greater_sydney
+SAL10780,Camperdown,8648,9381,1.5,greater_sydney
+SAL10781,Campsie,22750,26132,3.37,greater_sydney
+SAL10783,Cams Wharf,154,182,0.83,rest_of_nsw
+SAL10784,Canada Bay,1065,1308,0.32,greater_sydney
+SAL10785,Canadian Lead,9,19,22.78,rest_of_nsw
+SAL10786,Canbelego,34,54,2849.78,rest_of_nsw
+SAL10787,Candelo,644,780,96.85,rest_of_nsw
+SAL10788,Cangai,12,17,129.54,rest_of_nsw
+SAL10789,Caniaba,640,804,30.12,rest_of_nsw
+SAL10790,Canley Heights,10096,12320,2.61,greater_sydney
+SAL10791,Canley Vale,8577,10300,2.89,greater_sydney
+SAL10792,Canobolas,398,481,71.02,rest_of_nsw
+SAL10793,Canoelands,137,177,63.45,greater_sydney
+SAL10794,Canonba,8,29,704.91,rest_of_nsw
+SAL10795,Canowindra,2015,2437,765.38,rest_of_nsw
+SAL10796,Canterbury,8047,9430,1.96,greater_sydney
+SAL10797,Canton Beach,1073,1202,0.83,greater_sydney
+SAL10798,Canyonleigh,369,455,249.77,rest_of_nsw
+SAL10799,Caparra,44,62,31.06,rest_of_nsw
+SAL10801,Capertee,92,130,214.03,rest_of_nsw
+SAL10803,Captains Flat,484,611,166.91,rest_of_nsw
+SAL10804,Carabost,43,67,205.99,rest_of_nsw
+SAL10805,Caragabal,120,174,538.87,rest_of_nsw
+SAL10806,Carcalgong,41,45,74.66,rest_of_nsw
+SAL10807,Carcoar,246,271,124.07,rest_of_nsw
+SAL10808,Cardiff,5198,6318,5.16,rest_of_nsw
+SAL10809,Cardiff Heights,1169,1384,1.25,rest_of_nsw
+SAL10810,Cardiff South,2395,2931,1.58,rest_of_nsw
+SAL10811,Carey Bay,724,865,0.49,rest_of_nsw
+SAL10812,Cargo,426,562,253.37,rest_of_nsw
+SAL10813,Carinda,126,165,3378.21,rest_of_nsw
+SAL10814,Caringbah,10271,12575,4.06,greater_sydney
+SAL10815,Caringbah South,10484,13168,4.09,greater_sydney
+SAL10816,Carlaminda,12,29,79.25,rest_of_nsw
+SAL10817,Carlingford,22177,28044,8.55,greater_sydney
+SAL10818,Carlton,8995,10631,2.04,greater_sydney
+SAL10819,Carnes Hill,2349,3332,1.32,greater_sydney
+SAL10821,Carool,191,204,7.34,rest_of_nsw
+SAL10822,Caroona,134,196,221.24,rest_of_nsw
+SAL10825,Carramar,2882,3475,1.02,greater_sydney
+SAL10826,Carrathool,159,200,2406.88,rest_of_nsw
+SAL10827,Carrick,144,164,84.46,rest_of_nsw
+SAL10828,Carrington (Mid-Coast - NSW),6,32,3.48,rest_of_nsw
+SAL10829,Carrington (Newcastle - NSW),1756,2061,2.04,rest_of_nsw
+SAL10830,Carrington Falls,9,32,14.59,rest_of_nsw
+SAL10831,Carroll,232,305,250.95,rest_of_nsw
+SAL10832,Carrowbrook,15,37,94.31,rest_of_nsw
+SAL10833,Carrs Creek,143,186,5.49,rest_of_nsw
+SAL10834,Carrs Island,4,10,1.4,rest_of_nsw
+SAL10835,Carrs Peninsula,8,17,3.12,rest_of_nsw
+SAL10836,Carss Park,1042,1265,0.63,greater_sydney
+SAL10837,Cartwright,2018,2616,0.96,greater_sydney
+SAL10838,Cartwrights Hill,140,169,2.86,rest_of_nsw
+SAL10839,Carwell,21,28,54.21,rest_of_nsw
+SAL10840,Carwoola,1335,1602,84.52,rest_of_nsw
+SAL10842,Casino,8789,10930,85.42,rest_of_nsw
+SAL10843,Cassilis,230,278,983.02,rest_of_nsw
+SAL10844,Castle Cove,2135,2643,2.34,greater_sydney
+SAL10845,Castle Doyle,109,150,90.98,rest_of_nsw
+SAL10846,Castle Hill,33195,40874,18.81,greater_sydney
+SAL10847,Castle Rock,92,131,91.15,rest_of_nsw
+SAL10848,Castlecrag,2409,2965,1.51,greater_sydney
+SAL10849,Castlereagh,970,1248,32.14,greater_sydney
+SAL10850,Casuarina,2446,3256,2.68,rest_of_nsw
+SAL10851,Casula,13090,16584,7.07,greater_sydney
+SAL10852,Catalina,2095,2522,3.84,rest_of_nsw
+SAL10854,Cathcart,72,106,188.22,rest_of_nsw
+SAL10855,Catherine Field,2053,2609,10.31,greater_sydney
+SAL10856,Catherine Hill Bay,719,943,8.64,rest_of_nsw
+SAL10857,Cathundral,19,31,224.25,rest_of_nsw
+SAL10858,Cattai,848,1077,22.7,greater_sydney
+SAL10859,Cattle Creek,19,38,217.39,rest_of_nsw
+SAL10860,Cavan,32,37,141.46,rest_of_nsw
+SAL10861,Caves Beach,3355,4016,2.43,rest_of_nsw
+SAL10862,Cawdor,376,430,28.32,greater_sydney
+SAL10863,Cawongla,173,204,35.88,rest_of_nsw
+SAL10864,Cecil Hills,5681,6906,6.22,greater_sydney
+SAL10865,Cecil Park,675,815,10.98,greater_sydney
+SAL10866,Cedar Brush Creek,75,125,40.68,greater_sydney
+SAL10867,Cedar Creek (Cessnock - NSW),10,32,107.43,rest_of_nsw
+SAL10868,Cedar Creek (Tweed - NSW),3,12,6.22,rest_of_nsw
+SAL10869,Cedar Party,317,379,38.4,rest_of_nsw
+SAL10870,Cedar Point,157,175,37.44,rest_of_nsw
+SAL10872,Centennial Park,1947,2225,2.23,greater_sydney
+SAL10873,Central Colo,20,30,11.76,greater_sydney
+SAL10874,Central Macdonald,34,49,12.93,greater_sydney
+SAL10875,Central Mangrove,216,253,23.01,greater_sydney
+SAL10876,Central Tilba,290,342,39.35,rest_of_nsw
+SAL10877,Cessnock,13522,16300,35.88,rest_of_nsw
+SAL10879,Chain Valley Bay,2465,2773,5.6,greater_sydney
+SAL10880,Chakola,64,88,120.45,rest_of_nsw
+SAL10881,Chambigne,37,48,193.98,rest_of_nsw
+SAL10882,Charbon,70,91,5.19,rest_of_nsw
+SAL10883,Charles Sturt University,433,433,3.51,rest_of_nsw
+SAL10884,Charlestown,11082,13601,7.12,rest_of_nsw
+SAL10885,Charleys Forest,44,70,89.03,rest_of_nsw
+SAL10886,Charlotte Bay,139,175,9.69,rest_of_nsw
+SAL10887,Charlton,5,17,55.62,rest_of_nsw
+SAL10888,Charmhaven,2069,2501,7.07,greater_sydney
+SAL10889,Chatham Valley,43,69,46.88,rest_of_nsw
+SAL10890,Chatsbury,60,86,99.32,rest_of_nsw
+SAL10891,Chatswood,21263,25553,5.01,greater_sydney
+SAL10892,Chatswood West,1230,1521,0.81,greater_sydney
+SAL10893,Chatsworth,161,157,13.33,rest_of_nsw
+SAL10894,Cheero Point,99,100,0.18,greater_sydney
+SAL10895,Cheltenham,1798,2166,1.65,greater_sydney
+SAL10896,Cherry Tree Hill,36,51,102.69,rest_of_nsw
+SAL10897,Cherrybrook,15575,19082,8.26,greater_sydney
+SAL10898,Chester Hill,10851,14007,3.98,greater_sydney
+SAL10899,Chichester,7,25,218.35,rest_of_nsw
+SAL10900,Chifley,2770,3490,1.06,greater_sydney
+SAL10901,Chilcotts Creek,9,16,49.12,rest_of_nsw
+SAL10902,Chilcotts Grass,205,237,2.12,rest_of_nsw
+SAL10903,Chillingham,189,228,8.37,rest_of_nsw
+SAL10904,Chinderah,1499,1639,14.88,rest_of_nsw
+SAL10905,Chinnock,6,22,13.11,rest_of_nsw
+SAL10906,Chippendale,7542,7803,0.46,greater_sydney
+SAL10907,Chipping Norton,7520,9412,7.13,greater_sydney
+SAL10908,Chisholm,3242,4577,7.42,rest_of_nsw
+SAL10909,Chiswick,2422,2909,0.51,greater_sydney
+SAL10910,Chittaway Bay,1625,1987,1.12,greater_sydney
+SAL10911,Chittaway Point,800,947,1.62,greater_sydney
+SAL10912,Chowan Creek,38,57,12.51,rest_of_nsw
+SAL10913,Chullora,3,14,1.99,greater_sydney
+SAL10914,Church Point,944,1066,0.72,greater_sydney
+SAL10915,Clandulla,167,186,71.44,rest_of_nsw
+SAL10916,Clare,13,27,1808.76,rest_of_nsw
+SAL10917,Claremont Meadows,3919,5177,3.04,greater_sydney
+SAL10918,Clarence,195,200,17.18,rest_of_nsw
+SAL10919,Clarence Town,1791,2265,91.95,rest_of_nsw
+SAL10920,Clarendon,119,147,4.72,greater_sydney
+SAL10921,Clarenza,517,602,64.69,rest_of_nsw
+SAL10922,Clareville,730,822,0.5,greater_sydney
+SAL10923,Claymore,1747,2579,1.42,greater_sydney
+SAL10924,Clear Creek,105,115,52.97,rest_of_nsw
+SAL10925,Clear Range,36,34,47.43,rest_of_nsw
+SAL10927,Clemton Park,1402,1676,0.37,greater_sydney
+SAL10928,Clergate,143,206,30.08,rest_of_nsw
+SAL10929,Cleveland,9,22,3.23,rest_of_nsw
+SAL10930,Clifden,12,27,41.77,rest_of_nsw
+SAL10931,Cliftleigh,1660,2309,4.24,rest_of_nsw
+SAL10932,Clifton,20,35,0.24,rest_of_nsw
+SAL10933,Clifton Grove,730,950,43.11,rest_of_nsw
+SAL10934,Clontarf,1442,1746,0.86,greater_sydney
+SAL10935,Clothiers Creek,243,293,9.94,rest_of_nsw
+SAL10937,Clovelly,3919,4887,0.79,greater_sydney
+SAL10938,Clunes,717,907,23.52,rest_of_nsw
+SAL10939,Clybucca,195,214,85.25,rest_of_nsw
+SAL10941,Clydesdale,88,114,6.03,rest_of_nsw
+SAL10942,Coal Point,1487,1749,1.37,rest_of_nsw
+SAL10943,Coalcliff,168,212,1.9,rest_of_nsw
+SAL10944,Coaldale,40,73,93.94,rest_of_nsw
+SAL10945,Coasters Retreat,31,30,0.12,greater_sydney
+SAL10946,Cobaki,155,203,7.62,rest_of_nsw
+SAL10947,Cobaki Lakes,48,42,9.95,rest_of_nsw
+SAL10948,Cobar,2843,3603,2186.32,rest_of_nsw
+SAL10949,Cobar Park,20,36,0.82,rest_of_nsw
+SAL10950,Cobargo,669,766,104.03,rest_of_nsw
+SAL10951,Cobark,41,47,140.37,rest_of_nsw
+SAL10952,Cobbadah,60,95,275.48,rest_of_nsw
+SAL10953,Cobbitty,3269,4206,52.16,greater_sydney
+SAL10954,Cobbora,14,25,1.82,rest_of_nsw
+SAL10955,Cobramunga,9,41,104.57,rest_of_nsw
+SAL10956,Cockwhy,6,25,41.69,rest_of_nsw
+SAL10957,Codrington,77,83,19.26,rest_of_nsw
+SAL10958,Coffee Camp,199,201,21.19,rest_of_nsw
+SAL10959,Coffs Harbour,22550,27089,46.05,rest_of_nsw
+SAL10960,Coggan,3,3,33.55,rest_of_nsw
+SAL10961,Cogra Bay,4,13,0.57,greater_sydney
+SAL10962,Coila,38,44,8.67,rest_of_nsw
+SAL10963,Coldstream,42,61,11.06,rest_of_nsw
+SAL10964,Coleambally,923,1152,1865.22,rest_of_nsw
+SAL10965,Colebee,3601,4914,3.48,greater_sydney
+SAL10966,Coledale,1102,1372,2.1,rest_of_nsw
+SAL10967,Colinroobie,20,51,296.12,rest_of_nsw
+SAL10968,Colinton,84,115,86.89,rest_of_nsw
+SAL10969,Collarenebri,526,634,5044.68,rest_of_nsw
+SAL10970,Collaroy,6758,7944,2.68,greater_sydney
+SAL10971,Collaroy Plateau,3734,4805,1.22,greater_sydney
+SAL10972,Collector,283,376,112.7,rest_of_nsw
+SAL10973,Collendina,93,109,175.42,rest_of_nsw
+SAL10975,Collie,142,177,719.17,rest_of_nsw
+SAL10976,Collingullie,189,258,147.38,rest_of_nsw
+SAL10977,Collingwood,39,51,19.76,rest_of_nsw
+SAL10978,Collins Creek,124,167,34.01,rest_of_nsw
+SAL10979,Collombatti,565,681,199.99,rest_of_nsw
+SAL10983,Colo (Hawkesbury - NSW),47,62,6.9,greater_sydney
+SAL10984,Colo Heights,276,336,524.08,greater_sydney
+SAL10985,Colo Vale,1420,1775,65.74,rest_of_nsw
+SAL10987,Colyton,6932,8770,3.36,greater_sydney
+SAL10988,Comara,13,27,456.81,rest_of_nsw
+SAL10989,Combaning,92,100,171.85,rest_of_nsw
+SAL10990,Combara,12,28,282.65,rest_of_nsw
+SAL10991,Comberton,18,31,60.86,rest_of_nsw
+SAL10992,Comboyne,348,416,100.17,rest_of_nsw
+SAL10993,Come By Chance,46,88,761.96,rest_of_nsw
+SAL10994,Comerong Island,11,19,14.03,rest_of_nsw
+SAL10995,Commissioners Creek,25,38,13.61,rest_of_nsw
+SAL10996,Como,3140,4053,1.6,greater_sydney
+SAL10997,Comobella,33,65,117.37,rest_of_nsw
+SAL10998,Conargo,92,117,850.27,rest_of_nsw
+SAL10999,Concord,12023,14551,5.06,greater_sydney
+SAL11000,Concord West,5092,6178,2.54,greater_sydney
+SAL11001,Condell Park,9995,13066,3.89,greater_sydney
+SAL11002,Condobolin,2518,3185,4966.85,rest_of_nsw
+SAL11003,Condong,242,314,3.82,rest_of_nsw
+SAL11005,Congarinni,316,365,31.21,rest_of_nsw
+SAL11006,Congarinni North,335,394,31.45,rest_of_nsw
+SAL11007,Congewai,176,206,67.18,rest_of_nsw
+SAL11008,Congo,215,253,10.12,rest_of_nsw
+SAL11009,Conimbia,15,30,583.49,rest_of_nsw
+SAL11010,Coniston,1938,2267,1.06,rest_of_nsw
+SAL11011,Conjola,101,148,42.59,rest_of_nsw
+SAL11012,Conjola Park,228,298,2.9,rest_of_nsw
+SAL11013,Connells Point,2347,2884,1.03,greater_sydney
+SAL11014,Constitution Hill,3277,4030,1.19,greater_sydney
+SAL11015,Coogee,12654,14634,1.92,greater_sydney
+SAL11016,Cookamidgera,123,151,180.97,rest_of_nsw
+SAL11017,Cookardinia,38,81,189.68,rest_of_nsw
+SAL11018,Cooks Gap,460,549,44.23,rest_of_nsw
+SAL11019,Cooks Hill,3355,3774,0.72,rest_of_nsw
+SAL11020,Cooks Myalls,21,49,171.66,rest_of_nsw
+SAL11021,Coolabah,7,32,2571.95,rest_of_nsw
+SAL11022,Coolac,203,244,334.82,rest_of_nsw
+SAL11023,Coolagolite,263,309,88.32,rest_of_nsw
+SAL11024,Coolah,1022,1262,1590.92,rest_of_nsw
+SAL11025,Coolamon,1823,2275,297.22,rest_of_nsw
+SAL11026,Coolangatta,277,324,13.52,rest_of_nsw
+SAL11028,Coolatai,75,99,507.66,rest_of_nsw
+SAL11030,Cooleys Creek,3,8,5.73,rest_of_nsw
+SAL11031,Coolgardie,107,132,6.85,rest_of_nsw
+SAL11032,Coolongolook,327,382,140.55,rest_of_nsw
+SAL11033,Coolringdon,46,73,108.33,rest_of_nsw
+SAL11036,Cooma,5623,6715,97.84,rest_of_nsw
+SAL11037,Coomba Bay,153,168,9.34,rest_of_nsw
+SAL11038,Coomba Park,644,691,10.64,rest_of_nsw
+SAL11039,Coombadjha,7,7,194.15,rest_of_nsw
+SAL11040,Coombell,9,12,62.9,rest_of_nsw
+SAL11041,Coomealla,600,748,118.35,rest_of_nsw
+SAL11042,Coomoo Coomoo,7,19,163.55,rest_of_nsw
+SAL11043,Coonabarabran,2909,3477,955.69,rest_of_nsw
+SAL11044,Coonamble,2080,2666,1514.41,rest_of_nsw
+SAL11046,Cooperabung,264,293,60.79,rest_of_nsw
+SAL11047,Coopernook,510,625,25.08,rest_of_nsw
+SAL11048,Coopers Gully,148,172,16.13,rest_of_nsw
+SAL11049,Coopers Shoot,345,409,14.11,rest_of_nsw
+SAL11050,Cooplacurripa,9,9,409.7,rest_of_nsw
+SAL11051,Coorabell,407,481,20.4,rest_of_nsw
+SAL11052,Cooranbong,5663,7077,70.49,rest_of_nsw
+SAL11053,Cootamundra,5742,6885,888.4,rest_of_nsw
+SAL11054,Cootralantra,80,107,162.07,rest_of_nsw
+SAL11055,Cooyal,122,137,52.71,rest_of_nsw
+SAL11056,Copacabana,2251,2809,2.0,greater_sydney
+SAL11057,Cope,87,113,76.47,rest_of_nsw
+SAL11058,Copeland,46,74,45.63,rest_of_nsw
+SAL11059,Copeton,42,57,186.67,rest_of_nsw
+SAL11060,Copmanhurst,269,344,21.85,rest_of_nsw
+SAL11061,Coppabella,7,12,163.57,rest_of_nsw
+SAL11062,Copperhannia,3,9,185.73,rest_of_nsw
+SAL11063,Coraki,1139,1373,32.34,rest_of_nsw
+SAL11064,Coralville,146,168,34.92,rest_of_nsw
+SAL11065,Coramba,657,817,53.89,rest_of_nsw
+SAL11067,Corangula,12,22,9.91,rest_of_nsw
+SAL11068,Corbie Hill,126,168,104.51,rest_of_nsw
+SAL11070,Cordeaux Heights,3687,4460,3.35,rest_of_nsw
+SAL11071,Coree,21,43,402.27,rest_of_nsw
+SAL11072,Coreen,90,122,349.55,rest_of_nsw
+SAL11073,Corindi Beach,1455,1802,24.25,rest_of_nsw
+SAL11074,Corinella,49,72,482.2,rest_of_nsw
+SAL11075,Corlette,4886,5699,3.06,rest_of_nsw
+SAL11076,Corndale,295,358,23.54,rest_of_nsw
+SAL11077,Corney Town,45,66,0.38,rest_of_nsw
+SAL11078,Cornwallis,28,44,7.52,greater_sydney
+SAL11079,Corobimilla,19,44,190.05,rest_of_nsw
+SAL11080,Corowa,4780,5595,77.13,rest_of_nsw
+SAL11082,Corrimal,5795,6972,5.04,rest_of_nsw
+SAL11084,Corrowong,18,23,362.66,rest_of_nsw
+SAL11085,Corunna,68,83,11.54,rest_of_nsw
+SAL11086,Cottage Point,80,96,0.4,greater_sydney
+SAL11087,Cottonvale,6,20,9.83,rest_of_nsw
+SAL11088,Cougal,19,30,35.86,rest_of_nsw
+SAL11089,Countegany,21,38,170.08,rest_of_nsw
+SAL11090,Courabyra,66,112,49.45,rest_of_nsw
+SAL11091,Couradda,13,29,162.85,rest_of_nsw
+SAL11092,Couragago,3,9,24.26,rest_of_nsw
+SAL11093,Couridjah,222,282,2.81,greater_sydney
+SAL11094,Coutts Crossing,850,1053,59.18,rest_of_nsw
+SAL11095,Cow Flat,22,58,36.7,rest_of_nsw
+SAL11096,Cowabbie,9,16,125.78,rest_of_nsw
+SAL11097,Cowan,515,631,31.9,greater_sydney
+SAL11098,Cowper,85,88,13.59,rest_of_nsw
+SAL11099,Cowra,8378,10145,885.43,rest_of_nsw
+SAL11100,Coxs Creek,47,73,123.77,rest_of_nsw
+SAL11102,Crabbes Creek,297,343,18.08,rest_of_nsw
+SAL11103,Crackenback,176,213,84.54,rest_of_nsw
+SAL11104,Craigie,21,29,97.96,rest_of_nsw
+SAL11105,Cranebrook,12175,15779,14.95,greater_sydney
+SAL11107,Craven,71,104,94.71,rest_of_nsw
+SAL11108,Craven Plateau,3,14,18.81,rest_of_nsw
+SAL11109,Crawford River,34,57,98.43,rest_of_nsw
+SAL11110,Crawney,31,48,269.1,rest_of_nsw
+SAL11112,Creewah,27,36,35.38,rest_of_nsw
+SAL11113,Cremorne,9582,11263,1.64,greater_sydney
+SAL11114,Cremorne Point,1983,2270,0.43,greater_sydney
+SAL11115,Crescent Head,1390,1633,181.87,rest_of_nsw
+SAL11116,Crestwood,4125,4936,1.96,rest_of_nsw
+SAL11117,Cringila,1769,2156,1.68,rest_of_nsw
+SAL11118,Croki,20,34,1.37,rest_of_nsw
+SAL11119,Cromer,6335,8030,6.21,greater_sydney
+SAL11120,Cronulla,15776,17899,3.87,greater_sydney
+SAL11121,Crooble,20,54,239.33,rest_of_nsw
+SAL11122,Croobyar,157,174,16.86,rest_of_nsw
+SAL11123,Crooked Corner,48,78,247.96,rest_of_nsw
+SAL11124,Crookwell,2308,2686,207.39,rest_of_nsw
+SAL11125,Croom,70,112,18.69,rest_of_nsw
+SAL11126,Croppa Creek,70,104,396.93,rest_of_nsw
+SAL11127,Cross Roads,8,19,14.68,rest_of_nsw
+SAL11128,Crosslands,460,626,3.73,rest_of_nsw
+SAL11129,Croudace Bay,485,641,0.67,rest_of_nsw
+SAL11130,Crowdy Bay,3,6,53.3,rest_of_nsw
+SAL11131,Crowdy Head,74,78,6.92,rest_of_nsw
+SAL11132,Crows Nest,4274,4974,0.76,greater_sydney
+SAL11133,Crowther,45,78,206.23,rest_of_nsw
+SAL11135,Croydon,9073,10755,2.44,greater_sydney
+SAL11136,Croydon Park,9023,10929,2.55,greater_sydney
+SAL11137,Crudine,49,68,116.81,rest_of_nsw
+SAL11138,Cryon,8,39,563.74,rest_of_nsw
+SAL11139,Crystal Creek,215,263,11.47,rest_of_nsw
+SAL11140,Cubba,3,26,2267.86,rest_of_nsw
+SAL11141,Cudal,466,586,155.03,rest_of_nsw
+SAL11142,Cudgegong,53,66,154.43,rest_of_nsw
+SAL11143,Cudgel,10,36,52.02,rest_of_nsw
+SAL11144,Cudgen,735,952,10.22,rest_of_nsw
+SAL11145,Cudgera Creek,284,339,24.5,rest_of_nsw
+SAL11146,Cudmirrah,254,284,0.6,rest_of_nsw
+SAL11147,Culburra Beach,2573,2946,13.37,rest_of_nsw
+SAL11148,Culcairn,1178,1483,321.63,rest_of_nsw
+SAL11149,Cullen Bullen,136,166,80.57,rest_of_nsw
+SAL11150,Cullenbone,21,49,2.93,rest_of_nsw
+SAL11151,Cullendore,10,10,55.95,rest_of_nsw
+SAL11152,Cullerin,32,41,121.77,rest_of_nsw
+SAL11154,Culmaran Creek,7,21,33.17,rest_of_nsw
+SAL11155,Cumbalum,1687,2211,15.05,rest_of_nsw
+SAL11156,Cumbandry,8,22,11.0,rest_of_nsw
+SAL11157,Cumberland Reach,157,208,3.43,greater_sydney
+SAL11159,Cumborah,197,198,1803.38,rest_of_nsw
+SAL11160,Cumnock,395,491,407.07,rest_of_nsw
+SAL11161,Cundle Flat,10,12,17.99,rest_of_nsw
+SAL11162,Cundletown,1658,2050,18.55,rest_of_nsw
+SAL11163,Cundumbul,24,44,74.31,rest_of_nsw
+SAL11164,Cunjurong Point,108,111,1.59,rest_of_nsw
+SAL11165,Cunningar,129,163,177.59,rest_of_nsw
+SAL11167,Curban,98,137,423.18,rest_of_nsw
+SAL11168,Curl Curl,1877,2364,1.28,greater_sydney
+SAL11169,Curlew Waters,11,21,1.51,rest_of_nsw
+SAL11170,Curlewis,611,779,570.14,rest_of_nsw
+SAL11171,Curlwaa,405,496,39.1,rest_of_nsw
+SAL11172,Curra Creek,35,43,91.38,rest_of_nsw
+SAL11173,Currabubula,266,339,265.99,rest_of_nsw
+SAL11175,Curramore,206,220,10.56,rest_of_nsw
+SAL11176,Currans Hill,4117,5541,3.61,greater_sydney
+SAL11177,Currarong,425,479,0.96,rest_of_nsw
+SAL11178,Currawang,144,167,232.82,rest_of_nsw
+SAL11179,Currawarna,159,199,186.37,rest_of_nsw
+SAL11180,Curraweela,61,67,101.01,rest_of_nsw
+SAL11181,Curricabark,4,8,98.34,rest_of_nsw
+SAL11182,Currowan,43,72,165.17,rest_of_nsw
+SAL11183,Cuttabri,13,37,296.94,rest_of_nsw
+SAL11184,Cuttagee,51,61,15.07,rest_of_nsw
+SAL11185,Dabee,24,42,91.79,rest_of_nsw
+SAL11186,Daceyville,1019,1146,0.49,greater_sydney
+SAL11187,Dairy Arm,31,43,22.24,rest_of_nsw
+SAL11188,Dairy Flat,11,22,67.97,rest_of_nsw
+SAL11189,Dairymans Plains,162,183,34.94,rest_of_nsw
+SAL11190,Daleys Point,645,705,1.33,greater_sydney
+SAL11191,Dalgety,210,252,211.82,rest_of_nsw
+SAL11192,Dalmeny,1903,2194,7.15,rest_of_nsw
+SAL11194,Dalswinton,29,57,27.15,rest_of_nsw
+SAL11195,Dalton,188,230,67.9,rest_of_nsw
+SAL11196,Dalwood (Ballina - NSW),185,218,10.88,rest_of_nsw
+SAL11197,Dalwood (Singleton - NSW),61,111,10.85,rest_of_nsw
+SAL11198,Dandaloo,19,38,507.4,rest_of_nsw
+SAL11199,Dandry,45,65,697.34,rest_of_nsw
+SAL11200,Dangar Island,280,313,0.32,greater_sydney
+SAL11201,Dangarsleigh,106,120,99.44,rest_of_nsw
+SAL11202,Dangelong,4,6,74.88,rest_of_nsw
+SAL11203,Dapto,8954,10954,7.37,rest_of_nsw
+SAL11204,Darawank,385,451,32.6,rest_of_nsw
+SAL11205,Darbalara,27,62,110.69,rest_of_nsw
+SAL11206,Darbys Falls,203,243,63.86,rest_of_nsw
+SAL11207,Dareton,382,456,2.45,rest_of_nsw
+SAL11208,Dargan,72,83,8.1,rest_of_nsw
+SAL11209,Dark Corner,27,45,104.61,rest_of_nsw
+SAL11210,Darkes Forest,63,95,25.55,rest_of_nsw
+SAL11211,Darkwood,189,237,142.72,rest_of_nsw
+SAL11212,Darling Point,3575,3977,0.67,greater_sydney
+SAL11213,Darlinghurst,10049,10615,0.86,greater_sydney
+SAL11214,Darlington (Singleton - NSW),293,378,0.29,rest_of_nsw
+SAL11215,Darlington (Sydney - NSW),2467,2597,0.38,greater_sydney
+SAL11216,Darlington Point,857,1030,725.4,rest_of_nsw
+SAL11217,Darlow,6,30,55.42,rest_of_nsw
+SAL11218,Daroobalgie,48,88,197.69,rest_of_nsw
+SAL11219,Dartbrook,93,110,57.14,rest_of_nsw
+SAL11220,Daruka,590,770,27.68,rest_of_nsw
+SAL11221,Davidson,2187,2725,2.52,greater_sydney
+SAL11222,Davis Creek,24,34,110.5,rest_of_nsw
+SAL11223,Davistown,2158,2602,1.61,greater_sydney
+SAL11224,Dawes Point,375,385,0.15,greater_sydney
+SAL11225,Daysdale,77,83,312.67,rest_of_nsw
+SAL11226,Dean Park,2523,3180,1.51,greater_sydney
+SAL11227,Deauville,16,29,2.49,rest_of_nsw
+SAL11228,Debenham,3,5,112.73,rest_of_nsw
+SAL11229,Dee Why,19842,23354,3.08,greater_sydney
+SAL11231,Deep Creek (Kempsey - NSW),75,100,32.35,rest_of_nsw
+SAL11232,Deep Creek (Kyogle - NSW),16,20,97.75,rest_of_nsw
+SAL11233,Deepwater,398,456,506.32,rest_of_nsw
+SAL11234,Deer Vale,91,128,94.41,rest_of_nsw
+SAL11235,Delegate,249,295,273.08,rest_of_nsw
+SAL11236,Delungra,504,625,664.73,rest_of_nsw
+SAL11237,Denham Court,6876,9129,13.38,greater_sydney
+SAL11238,Denhams Beach,573,650,0.52,rest_of_nsw
+SAL11239,Deniliquin,6200,7432,965.61,rest_of_nsw
+SAL11240,Denistone,3089,3726,1.51,greater_sydney
+SAL11241,Denistone East,1822,2292,0.7,greater_sydney
+SAL11242,Denistone West,750,947,0.32,greater_sydney
+SAL11243,Denman,1487,1821,116.65,rest_of_nsw
+SAL11244,Depot Beach,26,34,2.15,rest_of_nsw
+SAL11245,Derriwong,15,38,52.97,rest_of_nsw
+SAL11247,Deua River Valley,38,52,188.76,rest_of_nsw
+SAL11248,Devils Hole,7,10,11.66,rest_of_nsw
+SAL11250,Dharruk,2154,2806,0.94,greater_sydney
+SAL11251,Dhulura,28,42,39.29,rest_of_nsw
+SAL11252,Dhuragoon,17,38,163.89,rest_of_nsw
+SAL11253,Diamond Beach,814,1012,10.43,rest_of_nsw
+SAL11255,Diehard,46,62,87.9,rest_of_nsw
+SAL11256,Diggers Camp,17,13,14.94,rest_of_nsw
+SAL11257,Dignams Creek,51,82,121.39,rest_of_nsw
+SAL11258,Dilkoon,20,40,31.36,rest_of_nsw
+SAL11259,Dilpurra,20,29,153.52,rest_of_nsw
+SAL11261,Dinoga,29,51,286.38,rest_of_nsw
+SAL11262,Dirnaseer,57,89,186.49,rest_of_nsw
+SAL11263,Dirty Creek,63,106,15.61,rest_of_nsw
+SAL11264,Dobies Bight,79,117,32.9,rest_of_nsw
+SAL11265,Doctor George Mountain,40,65,7.17,rest_of_nsw
+SAL11266,Doctors Gap,13,25,1.44,rest_of_nsw
+SAL11267,Dog Rocks,4,7,49.19,rest_of_nsw
+SAL11268,Dolans Bay,562,699,0.26,greater_sydney
+SAL11269,Dolls Point,1414,1633,0.22,greater_sydney
+SAL11270,Dollys Flat,47,65,18.75,rest_of_nsw
+SAL11271,Dolphin Point,275,354,1.49,rest_of_nsw
+SAL11272,Dombarton,102,130,8.35,rest_of_nsw
+SAL11273,Donald Creek,12,39,18.44,rest_of_nsw
+SAL11274,Dondingalong,600,712,83.06,rest_of_nsw
+SAL11275,Doon Doon,79,92,41.98,rest_of_nsw
+SAL11276,Doonbah,259,298,9.12,rest_of_nsw
+SAL11277,Doonside,11001,13614,5.96,greater_sydney
+SAL11278,Dooralong,277,350,22.56,greater_sydney
+SAL11279,Dora Creek,1501,1739,10.26,rest_of_nsw
+SAL11280,Dorrigo,1035,1214,40.54,rest_of_nsw
+SAL11281,Dorrigo Mountain,78,88,41.37,rest_of_nsw
+SAL11282,Dorroughby,135,158,9.13,rest_of_nsw
+SAL11283,Double Bay,4159,4709,0.79,greater_sydney
+SAL11284,Doubtful Creek,137,162,56.13,rest_of_nsw
+SAL11285,Douglas Park,1119,1386,26.77,greater_sydney
+SAL11286,Dover Heights,3224,4044,0.95,greater_sydney
+SAL11287,Downside,98,124,79.37,rest_of_nsw
+SAL11288,Doyalson,253,299,8.28,greater_sydney
+SAL11289,Doyalson North,373,383,3.46,greater_sydney
+SAL11290,Doyles Creek,25,39,260.83,rest_of_nsw
+SAL11292,Drake,211,244,283.32,rest_of_nsw
+SAL11293,Drake Village,74,95,1.18,rest_of_nsw
+SAL11294,Drildool,5,23,256.85,rest_of_nsw
+SAL11295,Dripstone,53,68,70.32,rest_of_nsw
+SAL11296,Drummoyne,10143,12011,2.31,greater_sydney
+SAL11297,Dry Creek,36,50,31.79,rest_of_nsw
+SAL11298,Dry Plain,36,42,118.79,rest_of_nsw
+SAL11299,Dubbo,34176,43516,990.7,rest_of_nsw
+SAL11300,Duck Creek,35,50,80.39,rest_of_nsw
+SAL11301,Duckenfield,77,92,2.45,rest_of_nsw
+SAL11302,Duckmaloi,10,44,31.69,rest_of_nsw
+SAL11303,Dudley,1936,2505,5.46,rest_of_nsw
+SAL11304,Duffys Forest,417,509,4.62,greater_sydney
+SAL11305,Dulguigan,127,143,11.86,rest_of_nsw
+SAL11306,Dulwich Hill,12080,14046,2.12,greater_sydney
+SAL11307,Dum Dum,107,125,10.55,rest_of_nsw
+SAL11308,Dumaresq,47,80,127.37,rest_of_nsw
+SAL11309,Dumaresq Island,37,70,8.47,rest_of_nsw
+SAL11310,Dumaresq Valley,16,29,287.54,rest_of_nsw
+SAL11312,Dunbible,290,380,15.22,rest_of_nsw
+SAL11313,Dunbogan,934,1020,6.81,rest_of_nsw
+SAL11314,Duncans Creek,50,70,69.71,rest_of_nsw
+SAL11315,Dundas,4008,4959,1.39,greater_sydney
+SAL11316,Dundas Valley,4688,5875,1.81,greater_sydney
+SAL11317,Dundee,117,152,309.42,rest_of_nsw
+SAL11318,Dundurrabin,95,121,156.58,rest_of_nsw
+SAL11319,Dunedoo,922,1097,1495.05,rest_of_nsw
+SAL11320,Dungarubba,38,52,15.48,rest_of_nsw
+SAL11321,Dungay,175,225,16.59,rest_of_nsw
+SAL11323,Dungog,1698,1983,5.5,rest_of_nsw
+SAL11324,Dungowan,287,366,173.11,rest_of_nsw
+SAL11325,Dunkeld,31,42,9.41,rest_of_nsw
+SAL11326,Dunmore,235,318,18.52,rest_of_nsw
+SAL11327,Dunolly,130,136,1.58,rest_of_nsw
+SAL11328,Dunoon,663,840,30.33,rest_of_nsw
+SAL11329,Duns Creek,472,582,27.71,rest_of_nsw
+SAL11330,Dunville Loop,3,13,42.27,rest_of_nsw
+SAL11331,Dural (Hornsby - NSW),6521,7900,34.13,greater_sydney
+SAL11333,Duramana,186,248,130.71,rest_of_nsw
+SAL11334,Duranbah,194,226,10.87,rest_of_nsw
+SAL11335,Duri,393,463,138.83,rest_of_nsw
+SAL11336,Duroby,56,74,2.64,rest_of_nsw
+SAL11337,Durran Durra,82,114,87.56,rest_of_nsw
+SAL11338,Durras North,38,50,10.08,rest_of_nsw
+SAL11339,Durren Durren,78,96,4.37,greater_sydney
+SAL11341,Dyers Crossing,261,346,38.85,rest_of_nsw
+SAL11342,Dyraaba,82,113,66.25,rest_of_nsw
+SAL11343,Dyrring,64,102,29.57,rest_of_nsw
+SAL11344,Eagle Vale,4620,5789,2.52,greater_sydney
+SAL11345,Eagleton,141,205,15.94,rest_of_nsw
+SAL11346,Earlwood,15051,18053,5.61,greater_sydney
+SAL11347,East Albury,5144,6224,12.33,rest_of_nsw
+SAL11348,East Ballina,4976,5882,6.5,rest_of_nsw
+SAL11349,East Branxton,1393,1881,1.09,rest_of_nsw
+SAL11350,East Coraki,191,222,45.72,rest_of_nsw
+SAL11351,East Corrimal,2831,3432,1.4,rest_of_nsw
+SAL11352,East Gosford,3671,4391,2.07,greater_sydney
+SAL11353,East Gresford,255,338,31.58,rest_of_nsw
+SAL11354,East Hills,2820,3370,1.43,greater_sydney
+SAL11355,East Jindabyne,881,1067,49.3,rest_of_nsw
+SAL11356,East Kangaloon,70,80,45.71,rest_of_nsw
+SAL11357,East Kempsey,1077,1336,3.75,rest_of_nsw
+SAL11358,East Killara,2345,2895,3.19,greater_sydney
+SAL11359,East Kurrajong,1777,2203,35.62,greater_sydney
+SAL11360,East Lindfield,2938,3710,2.33,greater_sydney
+SAL11361,East Lismore,4136,4980,6.54,rest_of_nsw
+SAL11362,East Lynne,61,94,37.26,rest_of_nsw
+SAL11363,East Maitland,9812,11860,15.94,rest_of_nsw
+SAL11364,East Ryde,2022,2522,1.09,greater_sydney
+SAL11365,East Seaham,296,353,37.7,rest_of_nsw
+SAL11366,East Tamworth,4407,5417,14.78,rest_of_nsw
+SAL11367,East Wagga Wagga,173,213,10.55,rest_of_nsw
+SAL11368,East Wardell,249,312,20.29,rest_of_nsw
+SAL11369,Eastern Creek,659,874,20.43,greater_sydney
+SAL11370,Eastgardens,3455,4086,0.54,greater_sydney
+SAL11371,Eastlakes,5341,6347,2.0,greater_sydney
+SAL11372,Eastwood,15765,18695,5.19,greater_sydney
+SAL11373,Eatonsville,175,214,19.88,rest_of_nsw
+SAL11374,Ebenezer,864,1081,21.86,greater_sydney
+SAL11375,Ebor,125,149,329.67,rest_of_nsw
+SAL11376,Eccleston,15,27,54.76,rest_of_nsw
+SAL11378,Eden,2802,3350,85.46,rest_of_nsw
+SAL11379,Eden Creek,128,136,37.77,rest_of_nsw
+SAL11380,Edensor Park,8501,10279,3.1,greater_sydney
+SAL11381,Edenville,51,80,31.3,rest_of_nsw
+SAL11382,Edgecliff,2204,2499,0.32,greater_sydney
+SAL11383,Edgeroi,42,96,346.99,rest_of_nsw
+SAL11384,Edgeworth,5249,6401,6.02,rest_of_nsw
+SAL11385,Edith,114,120,62.86,rest_of_nsw
+SAL11386,Edmondson Park,8832,12080,6.95,greater_sydney
+SAL11388,Eenaweena,14,21,305.83,rest_of_nsw
+SAL11389,Eglinton,2241,3012,63.47,rest_of_nsw
+SAL11391,Elands,162,178,113.08,rest_of_nsw
+SAL11392,Elanora Heights,3563,4581,3.88,greater_sydney
+SAL11393,Elcombe,3,25,185.93,rest_of_nsw
+SAL11394,Elderslie (Camden - NSW),5944,7878,5.25,greater_sydney
+SAL11395,Elderslie (Singleton - NSW),126,131,19.85,rest_of_nsw
+SAL11396,Eleebana,5241,6460,4.91,rest_of_nsw
+SAL11397,Elermore Vale,5046,6057,4.97,rest_of_nsw
+SAL11398,Elizabeth Bay,4669,4878,0.25,greater_sydney
+SAL11399,Elizabeth Beach,215,259,1.62,rest_of_nsw
+SAL11400,Elizabeth Hills,2257,3208,1.12,greater_sydney
+SAL11401,Ellalong,1035,1351,35.41,rest_of_nsw
+SAL11402,Elland,283,331,33.61,rest_of_nsw
+SAL11403,Ellangowan,249,318,167.37,rest_of_nsw
+SAL11404,Ellenborough,129,171,134.68,rest_of_nsw
+SAL11405,Ellerslie (Snowy Valleys - NSW),28,39,104.12,rest_of_nsw
+SAL11406,Ellerslie (Wentworth - NSW),42,56,23.13,rest_of_nsw
+SAL11407,Ellerston,110,123,290.39,rest_of_nsw
+SAL11408,Ellis Lane,673,852,3.58,greater_sydney
+SAL11409,Elong Elong,131,142,221.64,rest_of_nsw
+SAL11410,Elrington,130,155,23.68,rest_of_nsw
+SAL11411,Elsmore,258,358,120.41,rest_of_nsw
+SAL11412,Eltham,289,332,16.62,rest_of_nsw
+SAL11413,Elvina Bay,57,80,0.25,greater_sydney
+SAL11414,Emerald Beach,2102,2677,15.04,rest_of_nsw
+SAL11415,Emerald Hill,100,137,190.19,rest_of_nsw
+SAL11416,Emerton,1703,2295,0.9,greater_sydney
+SAL11417,Emmaville,464,505,618.75,rest_of_nsw
+SAL11418,Empire Bay,2008,2522,3.97,greater_sydney
+SAL11419,Empire Vale,180,185,14.27,rest_of_nsw
+SAL11420,Emu Heights,2572,3205,3.43,greater_sydney
+SAL11421,Emu Plains,6626,8126,8.12,greater_sydney
+SAL11422,Emu Swamp,112,156,58.34,rest_of_nsw
+SAL11424,Enfield,2540,2992,0.73,greater_sydney
+SAL11425,Engadine,13804,17736,9.23,greater_sydney
+SAL11426,Englorie Park,268,361,0.11,greater_sydney
+SAL11427,Enmore (Armidale Regional - NSW),18,34,222.17,rest_of_nsw
+SAL11428,Enmore (Inner West - NSW),3448,3871,0.45,greater_sydney
+SAL11429,Enngonia,146,183,6038.14,rest_of_nsw
+SAL11431,Epping,23948,29551,6.84,greater_sydney
+SAL11432,Eraring,195,221,14.16,rest_of_nsw
+SAL11433,Eremerang,5,21,1813.51,rest_of_nsw
+SAL11434,Erigolia,14,29,302.44,rest_of_nsw
+SAL11435,Erin Vale,23,36,155.42,rest_of_nsw
+SAL11436,Erina,4566,5205,5.16,greater_sydney
+SAL11437,Erina Heights,352,454,1.52,greater_sydney
+SAL11438,Ermington,10208,12686,3.86,greater_sydney
+SAL11439,Erowal Bay,549,652,3.39,rest_of_nsw
+SAL11440,Errowanbang,29,52,60.89,rest_of_nsw
+SAL11441,Erskine Park,5264,6486,8.39,greater_sydney
+SAL11442,Erskineville,8600,9657,0.81,greater_sydney
+SAL11443,Erudgere,70,108,42.22,rest_of_nsw
+SAL11444,Eschol Park,2063,2607,2.73,greater_sydney
+SAL11446,Essington,61,99,141.38,rest_of_nsw
+SAL11447,Estella,2035,2541,1.99,rest_of_nsw
+SAL11448,Ettalong Beach,4470,5161,1.78,greater_sydney
+SAL11449,Ettamogah,63,92,20.5,rest_of_nsw
+SAL11451,Ettrick,100,149,44.16,rest_of_nsw
+SAL11452,Euabalong,83,125,2038.33,rest_of_nsw
+SAL11453,Euabalong West,5,20,0.6,rest_of_nsw
+SAL11454,Euberta,102,130,104.76,rest_of_nsw
+SAL11455,Euchareena,144,170,421.18,rest_of_nsw
+SAL11456,Eucumbene,39,28,3.86,rest_of_nsw
+SAL11457,Eugowra,687,862,519.7,rest_of_nsw
+SAL11458,Eulah Creek,87,84,107.33,rest_of_nsw
+SAL11459,Eumungerie,313,384,350.34,rest_of_nsw
+SAL11460,Eunanoreenya,131,165,39.07,rest_of_nsw
+SAL11461,Eungai Creek,336,397,24.11,rest_of_nsw
+SAL11462,Eungai Rail,172,208,10.09,rest_of_nsw
+SAL11463,Eungella,300,350,28.84,rest_of_nsw
+SAL11464,Eureka,299,353,21.49,rest_of_nsw
+SAL11465,Eurimbla,14,44,111.38,rest_of_nsw
+SAL11466,Eurobodalla,75,80,40.35,rest_of_nsw
+SAL11467,Euroka,265,348,9.0,rest_of_nsw
+SAL11468,Euroley,50,76,296.66,rest_of_nsw
+SAL11469,Eurongilly,57,91,153.98,rest_of_nsw
+SAL11470,Eurunderee,127,186,48.3,rest_of_nsw
+SAL11471,Euston,637,822,3345.88,rest_of_nsw
+SAL11472,Evans Head,2488,2907,22.25,rest_of_nsw
+SAL11473,Evans Plains,142,168,65.62,rest_of_nsw
+SAL11474,Eveleigh,505,606,0.53,greater_sydney
+SAL11475,Eviron,176,229,14.41,rest_of_nsw
+SAL11476,Ewingar,44,53,116.83,rest_of_nsw
+SAL11477,Ewingsdale,849,1025,18.78,rest_of_nsw
+SAL11478,Exeter,906,1087,51.54,rest_of_nsw
+SAL11479,Failford,623,748,15.64,rest_of_nsw
+SAL11480,Fairfield,15463,18596,4.43,greater_sydney
+SAL11481,Fairfield East,4177,5198,1.99,greater_sydney
+SAL11482,Fairfield Heights,6617,8269,1.47,greater_sydney
+SAL11483,Fairfield West,10365,12981,3.22,greater_sydney
+SAL11484,Fairholme,16,43,332.29,rest_of_nsw
+SAL11485,Fairlight,5095,6141,1.17,greater_sydney
+SAL11486,Fairy Hill,342,407,28.08,rest_of_nsw
+SAL11487,Fairy Meadow,6393,7512,3.42,rest_of_nsw
+SAL11488,Falbrook,13,29,16.16,rest_of_nsw
+SAL11489,Falconer,33,52,49.85,rest_of_nsw
+SAL11490,Falls Creek,774,939,29.46,rest_of_nsw
+SAL11491,Far Meadow,190,209,13.17,rest_of_nsw
+SAL11492,Fargunyah,3,22,72.5,rest_of_nsw
+SAL11493,Farley,466,605,13.21,rest_of_nsw
+SAL11494,Farmborough Heights,3342,4179,3.04,rest_of_nsw
+SAL11495,Farnham,19,21,27.57,rest_of_nsw
+SAL11496,Farrants Hill,106,131,3.57,rest_of_nsw
+SAL11497,Farringdon,4,21,67.48,rest_of_nsw
+SAL11498,Fassifern,501,586,5.34,rest_of_nsw
+SAL11499,Faulconbridge,3295,4156,14.93,greater_sydney
+SAL11500,Faulkland,86,106,37.43,rest_of_nsw
+SAL11501,Fawcetts Plain,109,155,27.27,rest_of_nsw
+SAL11502,Federal,661,784,27.59,rest_of_nsw
+SAL11503,Fennell Bay,1526,1780,2.72,rest_of_nsw
+SAL11504,Fern Bay,3254,4046,8.3,rest_of_nsw
+SAL11505,Fern Gully,33,47,3.42,rest_of_nsw
+SAL11506,Fernances,8,7,6.11,greater_sydney
+SAL11507,Fernances Crossing,25,36,14.58,rest_of_nsw
+SAL11508,Fernbank Creek,113,122,14.73,rest_of_nsw
+SAL11509,Fernbrook,108,131,42.96,rest_of_nsw
+SAL11510,Fernhill,832,987,0.36,rest_of_nsw
+SAL11511,Fernleigh,256,298,11.46,rest_of_nsw
+SAL11512,Fernmount,375,444,16.59,rest_of_nsw
+SAL11513,Fernside,39,55,14.92,rest_of_nsw
+SAL11514,Fernvale,212,261,12.95,rest_of_nsw
+SAL11515,Ferodale,90,98,82.26,rest_of_nsw
+SAL11516,Fiddletown,217,259,69.41,greater_sydney
+SAL11517,Fifield,72,128,665.04,rest_of_nsw
+SAL11518,Figtree,9917,12335,8.56,rest_of_nsw
+SAL11519,Findon Creek,24,36,67.39,rest_of_nsw
+SAL11520,Fine Flower,10,25,60.84,rest_of_nsw
+SAL11521,Fingal Bay,1453,1635,9.61,rest_of_nsw
+SAL11522,Fingal Head,515,615,4.32,rest_of_nsw
+SAL11523,Finley,2066,2455,535.9,rest_of_nsw
+SAL11524,Firefly,210,247,46.68,rest_of_nsw
+SAL11525,Fishermans Bay,66,76,1.16,rest_of_nsw
+SAL11526,Fishermans Paradise,417,491,0.99,rest_of_nsw
+SAL11527,Fishermans Reach,125,144,18.97,rest_of_nsw
+SAL11528,Fishers Hill,32,56,14.54,rest_of_nsw
+SAL11529,Fishing Point,959,1105,0.67,rest_of_nsw
+SAL11530,Fitzgeralds Mount,21,25,21.51,rest_of_nsw
+SAL11531,Fitzgeralds Valley,5,12,5.74,rest_of_nsw
+SAL11532,Fitzroy Falls,172,220,70.79,rest_of_nsw
+SAL11533,Five Dock,8075,9823,2.46,greater_sydney
+SAL11534,Five Ways,19,27,573.92,rest_of_nsw
+SAL11535,Flat Tops,17,21,18.22,rest_of_nsw
+SAL11536,Fletcher,5794,8014,6.18,rest_of_nsw
+SAL11537,Flinders,5546,7118,2.31,rest_of_nsw
+SAL11538,Floraville,1450,1814,1.36,rest_of_nsw
+SAL11539,Forbes,6557,8157,884.43,rest_of_nsw
+SAL11540,Forbes Creek,55,62,39.03,rest_of_nsw
+SAL11541,Forbes River,8,20,218.53,rest_of_nsw
+SAL11542,Forbesdale,137,170,37.55,rest_of_nsw
+SAL11543,Fords Bridge,6,30,3778.6,rest_of_nsw
+SAL11544,Fordwich,51,90,23.68,rest_of_nsw
+SAL11545,Forest Glen,15,71,5.6,greater_sydney
+SAL11546,Forest Grove,105,115,8.43,rest_of_nsw
+SAL11547,Forest Hill,2416,3081,34.62,rest_of_nsw
+SAL11549,Forest Lodge,4347,4965,0.45,greater_sydney
+SAL11550,Forest Reefs,397,537,66.07,rest_of_nsw
+SAL11551,Forestville,6844,8659,4.69,greater_sydney
+SAL11552,Forresters Beach,2709,3354,2.77,greater_sydney
+SAL11553,Forster,12351,14187,32.54,rest_of_nsw
+SAL11554,Fortis Creek,26,38,106.9,rest_of_nsw
+SAL11555,Fosters Valley,29,72,55.83,rest_of_nsw
+SAL11556,Fosterton,90,94,32.45,rest_of_nsw
+SAL11557,Fountaindale,565,726,7.77,greater_sydney
+SAL11559,Four Mile Creek,11,16,29.27,rest_of_nsw
+SAL11560,Fowlers Gap,13,26,4164.83,rest_of_nsw
+SAL11561,Foxground,150,164,20.06,rest_of_nsw
+SAL11563,Frazers Creek,179,215,46.16,rest_of_nsw
+SAL11564,Frederickton,1216,1452,12.26,rest_of_nsw
+SAL11567,Freemans Reach,1614,2049,24.6,greater_sydney
+SAL11568,Freemans Waterhole,104,120,35.76,rest_of_nsw
+SAL11569,Freemantle,23,28,59.88,rest_of_nsw
+SAL11571,Frenchs Forest,11104,14267,8.69,greater_sydney
+SAL11572,Freshwater,7459,9186,1.75,greater_sydney
+SAL11573,Frog Rock,153,170,13.8,rest_of_nsw
+SAL11574,Frogmore,122,146,304.21,rest_of_nsw
+SAL11575,Frogs Hollow,80,117,16.34,rest_of_nsw
+SAL11576,Frying Pan,3,11,65.48,rest_of_nsw
+SAL11577,Fullerton,34,47,204.37,rest_of_nsw
+SAL11578,Fullerton Cove,689,735,18.54,rest_of_nsw
+SAL11579,Furracabad,51,49,77.64,rest_of_nsw
+SAL11580,Gables,2305,3339,6.12,greater_sydney
+SAL11581,Gadara,26,49,47.02,rest_of_nsw
+SAL11583,Galambine,67,100,58.46,rest_of_nsw
+SAL11584,Galong,179,235,260.13,rest_of_nsw
+SAL11585,Galore,43,70,259.02,rest_of_nsw
+SAL11586,Galston,2639,3195,23.56,greater_sydney
+SAL11587,Ganbenang,87,109,136.91,rest_of_nsw
+SAL11588,Gangat,32,40,9.67,rest_of_nsw
+SAL11589,Ganmain,641,793,439.87,rest_of_nsw
+SAL11590,Garah,229,291,2334.29,rest_of_nsw
+SAL11591,Garden Suburb,1583,1959,1.9,rest_of_nsw
+SAL11592,Garema,62,84,302.67,rest_of_nsw
+SAL11593,Garland,55,75,85.86,rest_of_nsw
+SAL11594,Garland Valley,13,22,96.41,rest_of_nsw
+SAL11595,Garoo,72,93,261.14,rest_of_nsw
+SAL11596,Garra,82,117,60.07,rest_of_nsw
+SAL11597,Garthowen,135,169,73.06,rest_of_nsw
+SAL11598,Gateshead,2498,3121,5.47,rest_of_nsw
+SAL11601,Gelston Park,119,160,30.05,rest_of_nsw
+SAL11602,Gemalla,10,24,24.72,rest_of_nsw
+SAL11603,Geneva,558,699,13.98,rest_of_nsw
+SAL11605,Georges Hall,7463,9739,3.29,greater_sydney
+SAL11606,Georges Plains,179,218,43.85,rest_of_nsw
+SAL11607,Georgetown,1745,2072,0.55,rest_of_nsw
+SAL11608,Georgica,209,240,28.28,rest_of_nsw
+SAL11609,Gerogery,522,684,168.96,rest_of_nsw
+SAL11610,Gerringong,3389,4165,10.86,rest_of_nsw
+SAL11611,Gerroa,503,571,9.0,rest_of_nsw
+SAL11612,Geurie,566,706,190.42,rest_of_nsw
+SAL11613,Ghinni Ghi,15,41,62.66,rest_of_nsw
+SAL11614,Ghinni Ghinni,25,45,6.91,rest_of_nsw
+SAL11615,Ghoolendaadi,72,85,201.44,rest_of_nsw
+SAL11616,Giants Creek,97,149,147.64,rest_of_nsw
+SAL11617,Gibberagee,19,35,155.38,rest_of_nsw
+SAL11618,Gibraltar Range,111,118,520.88,rest_of_nsw
+SAL11619,Gidginbung,28,69,136.91,rest_of_nsw
+SAL11620,Gidley,61,91,20.9,rest_of_nsw
+SAL11621,Gilead,882,882,28.04,greater_sydney
+SAL11622,Gilgai,613,740,86.17,rest_of_nsw
+SAL11623,Gilgandra,2452,2983,648.13,rest_of_nsw
+SAL11624,Gilgooma,25,44,368.52,rest_of_nsw
+SAL11626,Gillenbah,126,119,293.03,rest_of_nsw
+SAL11627,Gilletts Ridge,22,44,6.88,rest_of_nsw
+SAL11628,Gillieston Heights,3501,4796,11.8,rest_of_nsw
+SAL11629,Gilmandyke,10,17,54.95,rest_of_nsw
+SAL11630,Gilmore,163,229,95.59,rest_of_nsw
+SAL11631,Gin Gin,110,159,567.18,rest_of_nsw
+SAL11632,Gineroi,46,63,172.63,rest_of_nsw
+SAL11633,Ginghi,7,15,53.42,rest_of_nsw
+SAL11634,Gingkin,47,62,140.67,rest_of_nsw
+SAL11635,Girards Hill,1138,1318,0.73,rest_of_nsw
+SAL11636,Girilambone,45,86,1702.91,rest_of_nsw
+SAL11638,Girral,31,53,404.99,rest_of_nsw
+SAL11639,Girralong,26,44,40.43,rest_of_nsw
+SAL11640,Girraween,4601,6256,2.32,greater_sydney
+SAL11641,Girvan,182,210,66.25,rest_of_nsw
+SAL11642,Gladesville,10675,12867,3.51,greater_sydney
+SAL11643,Gladstone,351,437,6.62,rest_of_nsw
+SAL11644,Glanmire,159,186,46.84,rest_of_nsw
+SAL11645,Glebe,10544,11680,1.69,greater_sydney
+SAL11646,Gledswood Hills,4323,6112,5.8,greater_sydney
+SAL11647,Glen Alice,40,56,140.11,rest_of_nsw
+SAL11648,Glen Allen,30,55,148.97,rest_of_nsw
+SAL11649,Glen Alpine,3679,4429,5.36,greater_sydney
+SAL11650,Glen Davis,79,106,358.47,rest_of_nsw
+SAL11651,Glen Elgin,13,32,310.67,rest_of_nsw
+SAL11653,Glen Innes,5212,6219,198.3,rest_of_nsw
+SAL11654,Glen Martin,125,158,69.24,rest_of_nsw
+SAL11656,Glen Oak,308,426,44.54,rest_of_nsw
+SAL11658,Glen William,100,143,26.11,rest_of_nsw
+SAL11659,Glenbawn,67,89,114.19,rest_of_nsw
+SAL11660,Glenbrook,4131,5078,7.03,greater_sydney
+SAL11661,Glencoe,134,166,155.55,rest_of_nsw
+SAL11662,Glendale,2649,3260,3.86,rest_of_nsw
+SAL11663,Glendenning,3930,5196,3.57,greater_sydney
+SAL11664,Glendon,83,114,10.68,rest_of_nsw
+SAL11665,Glendon Brook,273,368,161.86,rest_of_nsw
+SAL11666,Glenelg,29,44,146.37,rest_of_nsw
+SAL11667,Glenellen,103,130,36.61,rest_of_nsw
+SAL11668,Glenfield,8325,10536,6.99,greater_sydney
+SAL11669,Glenfield Park,3996,5078,3.06,rest_of_nsw
+SAL11670,Glengarrie,77,102,6.47,rest_of_nsw
+SAL11671,Glenhaven,5486,6619,7.21,greater_sydney
+SAL11672,Gleniffer,358,414,63.84,rest_of_nsw
+SAL11673,Glenmore,110,108,6.7,greater_sydney
+SAL11674,Glenmore Park,19063,25021,9.73,greater_sydney
+SAL11675,Glennies Creek,17,33,40.2,rest_of_nsw
+SAL11676,Glenning Valley,1614,2023,5.66,greater_sydney
+SAL11677,Glenorie,3047,3792,79.44,greater_sydney
+SAL11678,Glenquarry,209,261,44.99,rest_of_nsw
+SAL11679,Glenreagh,779,1005,86.24,rest_of_nsw
+SAL11680,Glenridding,234,259,9.34,rest_of_nsw
+SAL11681,Glenrock,3,10,304.52,rest_of_nsw
+SAL11682,Glenroy (Albury - NSW),2970,3528,8.06,rest_of_nsw
+SAL11683,Glenroy (Snowy Valleys - NSW),61,85,96.97,rest_of_nsw
+SAL11684,Glenthorne,196,234,9.19,rest_of_nsw
+SAL11685,Glenugie,1248,1298,106.35,rest_of_nsw
+SAL11686,Glenwood,12510,15829,5.12,greater_sydney
+SAL11688,Glossodia,2201,2865,15.54,greater_sydney
+SAL11689,Gloucester,2678,3133,59.12,rest_of_nsw
+SAL11692,Gobarralong,61,63,208.66,rest_of_nsw
+SAL11693,Gobbagombalin,1579,2184,43.26,rest_of_nsw
+SAL11694,Gocup,98,153,62.64,rest_of_nsw
+SAL11695,Godfreys Creek,59,65,247.34,rest_of_nsw
+SAL11696,Gogeldrie,32,65,103.56,rest_of_nsw
+SAL11697,Gol Gol,1467,1956,20.2,rest_of_nsw
+SAL11698,Gollan,93,109,249.3,rest_of_nsw
+SAL11699,Golspie,51,81,205.21,rest_of_nsw
+SAL11700,Gongolgon,16,31,2212.88,rest_of_nsw
+SAL11701,Gonn,20,42,186.4,rest_of_nsw
+SAL11703,Goobarragandra,70,89,505.09,rest_of_nsw
+SAL11704,Good Forest,12,38,22.14,rest_of_nsw
+SAL11705,Good Hope,132,159,142.29,rest_of_nsw
+SAL11707,Goodnight,48,86,93.08,rest_of_nsw
+SAL11708,Goodooga,166,223,3487.82,rest_of_nsw
+SAL11709,Goodwood Island,69,91,10.05,rest_of_nsw
+SAL11710,Googong,5356,7444,71.9,rest_of_nsw
+SAL11711,Goolgowi,332,416,864.8,rest_of_nsw
+SAL11712,Goolhi,31,65,453.82,rest_of_nsw
+SAL11713,Goolma,65,95,244.46,rest_of_nsw
+SAL11714,Goolmangar,142,183,13.16,rest_of_nsw
+SAL11715,Gooloogong,335,408,289.85,rest_of_nsw
+SAL11716,Goombargana,30,59,121.49,rest_of_nsw
+SAL11717,Goonellabah,10917,13351,23.11,rest_of_nsw
+SAL11718,Goonengerry,391,422,27.71,rest_of_nsw
+SAL11720,Goonoo Goonoo,15,42,33.85,rest_of_nsw
+SAL11721,Goonumbla,55,98,330.83,rest_of_nsw
+SAL11722,Goorangoola,43,52,83.89,rest_of_nsw
+SAL11723,Goorianawa,3,20,210.44,rest_of_nsw
+SAL11724,Gordon,7292,8795,3.79,greater_sydney
+SAL11725,Gorge Creek,11,16,50.44,rest_of_nsw
+SAL11726,Gormans Hill,763,887,16.49,rest_of_nsw
+SAL11727,Gorokan,7119,8624,3.09,greater_sydney
+SAL11728,Gosford,4342,4873,2.95,greater_sydney
+SAL11729,Gosforth,70,82,6.66,rest_of_nsw
+SAL11730,Gostwyck,4,17,83.87,rest_of_nsw
+SAL11731,Goulburn,19581,23963,55.58,rest_of_nsw
+SAL11732,Gouldsville,15,24,5.33,rest_of_nsw
+SAL11733,Gowan,18,38,134.3,rest_of_nsw
+SAL11734,Gowang,15,27,212.31,rest_of_nsw
+SAL11735,Gowrie (Singleton - NSW),255,338,4.6,rest_of_nsw
+SAL11736,Gowrie (Tamworth Regional - NSW),78,96,126.91,rest_of_nsw
+SAL11737,Grabben Gullen,214,248,84.53,rest_of_nsw
+SAL11738,Gradys Creek,41,59,71.05,rest_of_nsw
+SAL11739,Grafton,8707,10563,12.67,rest_of_nsw
+SAL11741,Grahamstown,58,71,33.84,rest_of_nsw
+SAL11742,Graman,79,102,308.61,rest_of_nsw
+SAL11743,Grantham Farm,2646,3669,3.62,greater_sydney
+SAL11745,Granville,14093,16716,3.36,greater_sydney
+SAL11746,Grasmere,1840,2105,5.44,greater_sydney
+SAL11747,Grassy Head,80,85,7.67,rest_of_nsw
+SAL11748,Grattai,310,330,175.37,rest_of_nsw
+SAL11749,Gravesend,233,299,652.79,rest_of_nsw
+SAL11750,Grays Point,2435,3034,1.31,greater_sydney
+SAL11751,Great Mackerel Beach,39,50,0.12,greater_sydney
+SAL11752,Great Marlow,160,184,10.15,rest_of_nsw
+SAL11754,Green Creek,3,19,62.88,rest_of_nsw
+SAL11756,Green Gully,40,49,24.34,rest_of_nsw
+SAL11757,Green Hills (Armidale Regional - NSW),10,16,45.55,rest_of_nsw
+SAL11759,Green Pigeon,144,176,40.08,rest_of_nsw
+SAL11760,Green Point (Central Coast - NSW),5702,6810,8.54,greater_sydney
+SAL11761,Green Point (Mid-Coast - NSW),438,522,0.99,rest_of_nsw
+SAL11762,Green Valley,10385,12919,3.21,greater_sydney
+SAL11763,Greenacre,20021,26314,7.44,greater_sydney
+SAL11764,Greendale (Bega Valley - NSW),81,94,36.11,rest_of_nsw
+SAL11765,Greendale (Liverpool - NSW),239,314,33.93,greater_sydney
+SAL11766,Greenethorpe,164,202,163.01,rest_of_nsw
+SAL11767,Greenfield Park,4415,5394,1.5,greater_sydney
+SAL11768,Greengrove,3,14,5.67,greater_sydney
+SAL11769,Greenhill,593,757,7.71,rest_of_nsw
+SAL11770,Greenhills Beach,1028,1375,0.39,greater_sydney
+SAL11771,Greenlands (Singleton - NSW),62,102,64.48,rest_of_nsw
+SAL11772,Greenlands (Snowy Monaro Regional - NSW),4,20,61.39,rest_of_nsw
+SAL11773,Greenleigh,595,676,6.52,rest_of_nsw
+SAL11774,Greenridge,90,156,24.84,rest_of_nsw
+SAL11775,Greenwell Point,1098,1245,2.67,rest_of_nsw
+SAL11776,Greenwich,4560,5469,1.66,greater_sydney
+SAL11777,Greenwich Park,149,162,88.91,rest_of_nsw
+SAL11778,Greg Greg,18,36,77.59,rest_of_nsw
+SAL11779,Gregadoo,196,274,118.4,rest_of_nsw
+SAL11780,Gregory Hills,6540,9142,4.66,greater_sydney
+SAL11781,Greigs Flat,155,206,21.74,rest_of_nsw
+SAL11782,Grenfell,2208,2600,877.97,rest_of_nsw
+SAL11783,Gresford,186,240,54.15,rest_of_nsw
+SAL11784,Greta,2567,3349,20.71,rest_of_nsw
+SAL11785,Greta Main,59,73,3.0,rest_of_nsw
+SAL11786,Grevillia,68,79,22.53,rest_of_nsw
+SAL11787,Greystanes,18567,23511,8.97,greater_sydney
+SAL11788,Griffith,15718,19505,51.9,rest_of_nsw
+SAL11789,Grogan,52,87,275.22,rest_of_nsw
+SAL11790,Grong Grong,222,287,550.57,rest_of_nsw
+SAL11791,Grose Vale,1083,1272,18.48,greater_sydney
+SAL11792,Grose Wold,541,668,11.35,greater_sydney
+SAL11793,Grosses Plain,37,34,44.65,rest_of_nsw
+SAL11794,Growee,7,12,72.28,rest_of_nsw
+SAL11795,Guerilla Bay,55,59,1.68,rest_of_nsw
+SAL11796,Guildford,18569,24091,5.9,greater_sydney
+SAL11797,Guildford West,4309,5762,1.61,greater_sydney
+SAL11798,Gulargambone,407,528,733.89,rest_of_nsw
+SAL11799,Gulf Creek,36,45,170.1,rest_of_nsw
+SAL11800,Gulgong,2121,2680,102.08,rest_of_nsw
+SAL11801,Gulmarrad,1592,1950,30.71,rest_of_nsw
+SAL11802,Gum Flat,175,209,141.86,rest_of_nsw
+SAL11803,Gum Scrub,112,121,71.42,rest_of_nsw
+SAL11804,Gumbalie,8,23,3398.19,rest_of_nsw
+SAL11805,Gumble,34,49,167.09,rest_of_nsw
+SAL11806,Gumly Gumly,330,450,12.33,rest_of_nsw
+SAL11807,Gumma,408,486,29.23,rest_of_nsw
+SAL11808,Gunbar,22,33,1574.65,rest_of_nsw
+SAL11809,Gundagai,1443,1699,47.27,rest_of_nsw
+SAL11810,Gundamulda,4,25,79.85,rest_of_nsw
+SAL11811,Gundaroo,966,1233,300.29,rest_of_nsw
+SAL11812,Gundary,259,306,107.51,rest_of_nsw
+SAL11813,Gunderbooka,5,27,2801.48,rest_of_nsw
+SAL11814,Gunderman,165,189,102.69,greater_sydney
+SAL11815,Gundy,146,165,73.71,rest_of_nsw
+SAL11816,Gungal,133,186,146.73,rest_of_nsw
+SAL11817,Gungalman,6,19,413.31,rest_of_nsw
+SAL11818,Gunnedah,8003,10359,518.05,rest_of_nsw
+SAL11819,Gunning,629,820,78.81,rest_of_nsw
+SAL11820,Gunning Gap,75,88,202.81,rest_of_nsw
+SAL11821,Gunningbland,58,90,177.24,rest_of_nsw
+SAL11822,Gunningrah,7,26,84.67,rest_of_nsw
+SAL11823,Guntawang,15,43,62.83,rest_of_nsw
+SAL11824,Gurley,200,248,953.55,rest_of_nsw
+SAL11825,Gurnang,91,94,58.04,rest_of_nsw
+SAL11826,Gurranang,48,57,42.13,rest_of_nsw
+SAL11827,Gurrundah,49,80,193.05,rest_of_nsw
+SAL11828,Guyong,80,118,67.43,rest_of_nsw
+SAL11829,Guyra,1611,2003,299.03,rest_of_nsw
+SAL11830,Gwabegar,100,124,542.73,rest_of_nsw
+SAL11831,Gwandalan,3107,3785,2.87,greater_sydney
+SAL11832,Gwynneville,2670,3139,1.26,rest_of_nsw
+SAL11833,Gymea,6653,8219,2.21,greater_sydney
+SAL11834,Gymea Bay,5540,6983,2.38,greater_sydney
+SAL11835,Haberfield,5417,6480,2.39,greater_sydney
+SAL11837,Halekulani,2264,2677,1.4,greater_sydney
+SAL11838,Halfway Creek,185,246,83.17,rest_of_nsw
+SAL11839,Hallidays Point,548,656,9.95,rest_of_nsw
+SAL11840,Halloran,17,34,3.47,greater_sydney
+SAL11841,Halls Creek,136,180,472.86,rest_of_nsw
+SAL11842,Hallsville,499,642,23.32,rest_of_nsw
+SAL11843,Halton,8,25,54.57,rest_of_nsw
+SAL11845,Hamilton,4111,4614,1.41,rest_of_nsw
+SAL11846,Hamilton East,821,997,0.38,rest_of_nsw
+SAL11847,Hamilton North,769,934,0.8,rest_of_nsw
+SAL11848,Hamilton South,3366,4057,1.19,rest_of_nsw
+SAL11849,Hamilton Valley,629,834,11.88,rest_of_nsw
+SAL11850,Hamlyn Terrace,6758,8761,5.21,greater_sydney
+SAL11851,Hammondville,3005,3691,1.82,greater_sydney
+SAL11852,Hampden Hall,56,74,2.77,rest_of_nsw
+SAL11853,Hampton,104,118,143.24,rest_of_nsw
+SAL11854,Hanging Rock,76,98,313.09,rest_of_nsw
+SAL11856,Hannam Vale,192,218,25.31,rest_of_nsw
+SAL11857,Hanwood,1116,1388,102.65,rest_of_nsw
+SAL11858,Harden,1596,1900,14.22,rest_of_nsw
+SAL11859,Hardys Bay,228,233,0.61,greater_sydney
+SAL11860,Harefield,116,165,205.57,rest_of_nsw
+SAL11861,Hargraves,239,300,588.37,rest_of_nsw
+SAL11862,Harolds Cross,65,79,74.47,rest_of_nsw
+SAL11863,Harparary,31,47,98.24,rest_of_nsw
+SAL11864,Harpers Hill,50,64,3.8,rest_of_nsw
+SAL11865,Harrington,3129,3381,32.95,rest_of_nsw
+SAL11866,Harrington Park,10087,13332,8.0,greater_sydney
+SAL11867,Harris Park,4289,5043,0.63,greater_sydney
+SAL11868,Hartley,395,478,77.33,rest_of_nsw
+SAL11869,Hartley Vale,67,84,20.86,rest_of_nsw
+SAL11870,Hartwood,10,26,178.5,rest_of_nsw
+SAL11871,Hartys Plains,35,36,3.46,rest_of_nsw
+SAL11872,Harwood,293,346,23.59,rest_of_nsw
+SAL11873,Hassall Grove,3387,4401,1.22,greater_sydney
+SAL11875,Hastings Point,629,661,1.92,rest_of_nsw
+SAL11876,Hat Head,317,365,34.53,rest_of_nsw
+SAL11878,Havilah,32,42,43.38,rest_of_nsw
+SAL11879,Hawkesbury Heights,356,468,2.99,greater_sydney
+SAL11880,Hawks Nest,1258,1413,33.77,rest_of_nsw
+SAL11881,Hay,1918,2300,1946.92,rest_of_nsw
+SAL11882,Hay South,312,357,2297.06,rest_of_nsw
+SAL11884,Haymarket,7909,8305,0.52,greater_sydney
+SAL11885,Haystack,3,3,26.07,rest_of_nsw
+SAL11886,Hayters Hill,25,40,2.48,rest_of_nsw
+SAL11887,Haywards Bay,1001,1280,1.17,rest_of_nsw
+SAL11888,Hazelbrook,4067,5077,12.5,greater_sydney
+SAL11889,Hazelgrove,80,97,36.89,rest_of_nsw
+SAL11890,Heathcote,4982,6148,10.17,greater_sydney
+SAL11891,Heatherbrae,566,654,12.83,rest_of_nsw
+SAL11892,Hebden,39,67,106.81,rest_of_nsw
+SAL11893,Hebersham,4284,5643,1.68,greater_sydney
+SAL11894,Heckenberg,2503,3263,0.93,greater_sydney
+SAL11895,Heddon Greta,2154,2838,4.97,rest_of_nsw
+SAL11896,Heifer Station,6,8,152.53,rest_of_nsw
+SAL11897,Helensburgh,5089,6576,18.48,rest_of_nsw
+SAL11898,Henley,372,455,0.27,greater_sydney
+SAL11899,Henty,1018,1225,354.12,rest_of_nsw
+SAL11900,Hereford Hall,14,23,77.65,rest_of_nsw
+SAL11901,Hermidale,97,127,1550.24,rest_of_nsw
+SAL11902,Hermitage Flat,281,323,0.68,rest_of_nsw
+SAL11903,Hernani,73,117,238.95,rest_of_nsw
+SAL11904,Herons Creek,178,246,85.14,rest_of_nsw
+SAL11905,Hexham,133,157,18.71,rest_of_nsw
+SAL11906,Hickeys Creek,125,128,33.82,rest_of_nsw
+SAL11907,High Range,398,497,282.83,rest_of_nsw
+SAL11908,Higher Macdonald,9,20,87.01,greater_sydney
+SAL11909,Highfields,719,936,0.87,rest_of_nsw
+SAL11910,Hill End,102,111,151.7,rest_of_nsw
+SAL11911,Hill Top (Snowy Monaro Regional - NSW),92,115,39.67,rest_of_nsw
+SAL11912,Hill Top (Wingecarribee - NSW),2148,2792,37.91,rest_of_nsw
+SAL11913,Hilldale,159,193,38.97,rest_of_nsw
+SAL11914,Hillgrove (Armidale Regional - NSW),160,174,365.19,rest_of_nsw
+SAL11915,Hillgrove (Wagga Wagga - NSW),14,30,5.44,rest_of_nsw
+SAL11916,Hillsborough (Lake Macquarie - NSW),504,641,1.47,rest_of_nsw
+SAL11917,Hillsborough (Maitland - NSW),23,50,9.52,rest_of_nsw
+SAL11918,Hillsdale,4693,5647,0.55,greater_sydney
+SAL11919,Hillston,1249,1547,3985.58,rest_of_nsw
+SAL11920,Hillville,265,302,42.78,rest_of_nsw
+SAL11921,Hillvue,5321,6528,11.76,rest_of_nsw
+SAL11922,Hinchinbrook,9195,11521,3.23,greater_sydney
+SAL11923,Hinton,393,471,9.97,rest_of_nsw
+SAL11924,Hobartville,2180,2712,1.09,greater_sydney
+SAL11925,Hobbys Yards,72,89,75.65,rest_of_nsw
+SAL11926,Hogarth Range,50,66,57.36,rest_of_nsw
+SAL11927,Holbrook,1410,1650,450.06,rest_of_nsw
+SAL11928,Holgate,783,1023,9.05,greater_sydney
+SAL11929,Hollisdale,41,52,34.21,rest_of_nsw
+SAL11930,Hollydeen,31,44,19.27,rest_of_nsw
+SAL11931,Holmesville,1152,1413,1.7,rest_of_nsw
+SAL11932,Holroyd,979,1248,0.5,greater_sydney
+SAL11933,Holsworthy,4439,5657,190.28,greater_sydney
+SAL11934,Holts Flat,8,10,34.79,rest_of_nsw
+SAL11935,Home Rule,27,55,30.34,rest_of_nsw
+SAL11936,Homebush,9963,11660,2.05,greater_sydney
+SAL11937,Homebush West,7702,9108,1.7,greater_sydney
+SAL11938,Homeleigh,86,120,22.22,rest_of_nsw
+SAL11939,Honeybugle,27,41,597.21,rest_of_nsw
+SAL11940,Hopefield,74,95,136.28,rest_of_nsw
+SAL11941,Hopkins Creek,116,139,12.56,rest_of_nsw
+SAL11942,Horningsea Park,2862,3673,0.98,greater_sydney
+SAL11943,Hornsby,18515,22462,8.38,greater_sydney
+SAL11944,Hornsby Heights,5032,6354,10.22,greater_sydney
+SAL11945,Horse Station Creek,119,147,18.92,rest_of_nsw
+SAL11946,Horseshoe Bend,343,427,1.01,rest_of_nsw
+SAL11947,Horseshoe Creek,56,69,15.91,rest_of_nsw
+SAL11948,Horsfield Bay,410,501,0.42,greater_sydney
+SAL11949,Horsley,7315,9437,5.16,rest_of_nsw
+SAL11950,Horsley Park,1499,1790,21.97,greater_sydney
+SAL11951,Hoskinstown,183,191,81.18,rest_of_nsw
+SAL11952,Hovells Creek,15,27,130.7,rest_of_nsw
+SAL11953,Howards Grass,47,78,2.58,rest_of_nsw
+SAL11954,Howell,12,31,85.1,rest_of_nsw
+SAL11955,Howes Valley,61,80,554.3,rest_of_nsw
+SAL11957,Howlong,2489,2997,156.4,rest_of_nsw
+SAL11958,Hoxton Park,3558,4572,1.54,greater_sydney
+SAL11959,Humula,100,129,232.43,rest_of_nsw
+SAL11960,Hungerford,6,12,1586.88,rest_of_nsw
+SAL11961,Hunters Hill,7391,9014,3.63,greater_sydney
+SAL11962,Hunterview,2300,3113,2.67,rest_of_nsw
+SAL11963,Huntingdon,60,86,5.8,rest_of_nsw
+SAL11964,Huntingwood,4,3,1.72,greater_sydney
+SAL11965,Huntley (Orange - NSW),118,161,17.74,rest_of_nsw
+SAL11966,Huntley (Wollongong - NSW),52,66,13.84,rest_of_nsw
+SAL11967,Huntleys Cove,646,740,0.27,greater_sydney
+SAL11968,Huntleys Point,122,142,0.21,greater_sydney
+SAL11969,Huonbrook,89,99,18.0,rest_of_nsw
+SAL11970,Hurlstone Park,4239,5001,1.2,greater_sydney
+SAL11971,Hurstville,27099,31162,4.23,greater_sydney
+SAL11972,Hurstville Grove,2129,2606,0.92,greater_sydney
+SAL11973,Huskisson,737,840,12.39,rest_of_nsw
+SAL11974,Hyams Beach,123,137,5.35,rest_of_nsw
+SAL11975,Hydes Creek,110,155,29.64,rest_of_nsw
+SAL11976,Hyland Park,382,440,0.52,rest_of_nsw
+SAL11977,Hyndmans Creek,37,41,11.56,rest_of_nsw
+SAL11978,Ilarwill,201,233,11.6,rest_of_nsw
+SAL11979,Ilford,121,165,198.88,rest_of_nsw
+SAL11980,Illabo,112,132,131.02,rest_of_nsw
+SAL11981,Illaroo,39,41,32.9,rest_of_nsw
+SAL11982,Illawong,6126,7427,4.76,greater_sydney
+SAL11983,Iluka,1616,1764,12.79,rest_of_nsw
+SAL11984,Indi,9,25,48.32,rest_of_nsw
+SAL11985,Ingebirah,79,93,256.1,rest_of_nsw
+SAL11987,Ingleburn,12139,15264,12.44,greater_sydney
+SAL11988,Ingleside,859,1030,18.09,greater_sydney
+SAL11989,Innes View,10,26,15.79,rest_of_nsw
+SAL11990,Inverell,9698,12057,207.66,rest_of_nsw
+SAL11991,Invergordon,22,34,43.41,rest_of_nsw
+SAL11992,Invergowrie,657,794,41.78,rest_of_nsw
+SAL11993,Iron Pot Creek,12,23,23.11,rest_of_nsw
+SAL11994,Ironbark,8,22,142.94,rest_of_nsw
+SAL11996,Irvington,48,70,15.67,rest_of_nsw
+SAL11998,Isabella,36,58,124.54,rest_of_nsw
+SAL11999,Islington,1738,2026,0.71,rest_of_nsw
+SAL12000,Ivanhoe,203,261,15789.89,rest_of_nsw
+SAL12001,Jackadgery,110,132,342.48,rest_of_nsw
+SAL12002,Jacks Creek,161,180,269.18,rest_of_nsw
+SAL12003,Jacksons Flat,32,41,15.07,rest_of_nsw
+SAL12004,Jacky Bulbin Flat,41,58,84.57,rest_of_nsw
+SAL12007,Jamberoo,1585,1910,58.88,rest_of_nsw
+SAL12008,James Creek,222,257,11.15,rest_of_nsw
+SAL12009,Jamisontown,4376,5321,3.96,greater_sydney
+SAL12010,Jannali,5289,6632,2.5,greater_sydney
+SAL12011,Jaspers Brush,319,362,26.43,rest_of_nsw
+SAL12012,Jaunter,11,11,61.59,rest_of_nsw
+SAL12013,Jeir,222,271,109.1,rest_of_nsw
+SAL12014,Jellat Jellat,69,85,10.6,rest_of_nsw
+SAL12015,Jemalong,69,82,289.42,rest_of_nsw
+SAL12016,Jembaicumbene,47,64,42.66,rest_of_nsw
+SAL12017,Jennings,147,168,52.53,rest_of_nsw
+SAL12018,Jenolan,15,36,232.6,rest_of_nsw
+SAL12019,Jeogla,27,40,681.95,rest_of_nsw
+SAL12020,Jerangle,71,90,359.51,rest_of_nsw
+SAL12021,Jeremadra,162,187,15.88,rest_of_nsw
+SAL12023,Jerilderie,758,922,1470.44,rest_of_nsw
+SAL12024,Jerrabattgulla,19,16,38.09,rest_of_nsw
+SAL12025,Jerrabomberra,7491,9601,11.33,rest_of_nsw
+SAL12026,Jerrara,87,132,9.37,rest_of_nsw
+SAL12027,Jerrawa,81,106,70.06,rest_of_nsw
+SAL12028,Jerrawangala,46,60,95.07,rest_of_nsw
+SAL12029,Jerrong,3,16,64.78,rest_of_nsw
+SAL12030,Jerrys Plains,337,447,213.95,rest_of_nsw
+SAL12031,Jerseyville,125,132,7.49,rest_of_nsw
+SAL12032,Jesmond,2676,3210,1.21,rest_of_nsw
+SAL12033,Jewells,2029,2452,2.95,rest_of_nsw
+SAL12035,Jiggi,295,370,32.22,rest_of_nsw
+SAL12036,Jilliby,1375,1694,84.02,greater_sydney
+SAL12037,Jimenbuen,29,40,338.38,rest_of_nsw
+SAL12038,Jincumbilly,4,10,44.85,rest_of_nsw
+SAL12039,Jindabyne,2544,2986,113.12,rest_of_nsw
+SAL12040,Jinden,3,20,126.09,rest_of_nsw
+SAL12041,Jindera,2049,2721,138.39,rest_of_nsw
+SAL12042,Jingellic,60,73,151.11,rest_of_nsw
+SAL12043,Jingera,27,39,104.1,rest_of_nsw
+SAL12044,Joadja,99,139,84.91,rest_of_nsw
+SAL12045,Joes Box,15,24,13.4,rest_of_nsw
+SAL12046,Johns River,275,346,44.44,rest_of_nsw
+SAL12048,Jones Bridge,3,15,4.53,rest_of_nsw
+SAL12049,Jones Island,83,82,10.01,rest_of_nsw
+SAL12050,Jordan Springs,8289,11772,9.73,greater_sydney
+SAL12051,Judds Creek,13,12,42.36,rest_of_nsw
+SAL12052,Jugiong,190,255,160.67,rest_of_nsw
+SAL12053,Junction Hill,1258,1547,7.2,rest_of_nsw
+SAL12054,Junee,4293,5066,31.03,rest_of_nsw
+SAL12055,Junee Reefs,57,86,218.71,rest_of_nsw
+SAL12056,Kahibah,2091,2603,1.1,rest_of_nsw
+SAL12057,Kains Flat,160,219,43.45,rest_of_nsw
+SAL12058,Kalang,246,280,176.25,rest_of_nsw
+SAL12059,Kalaru,647,820,14.58,rest_of_nsw
+SAL12060,Kalkite,231,294,25.43,rest_of_nsw
+SAL12061,Kamarah,65,83,180.15,rest_of_nsw
+SAL12062,Kameruka,142,192,31.77,rest_of_nsw
+SAL12063,Kanahooka,4770,5698,3.66,rest_of_nsw
+SAL12065,Kandos,1104,1263,39.91,rest_of_nsw
+SAL12066,Kangaloon,169,206,33.91,rest_of_nsw
+SAL12067,Kangaroo Creek,86,102,160.69,rest_of_nsw
+SAL12068,Kangaroo Point,508,602,0.27,greater_sydney
+SAL12069,Kangaroo Valley,740,856,123.83,rest_of_nsw
+SAL12070,Kangaroobie,39,60,22.53,rest_of_nsw
+SAL12071,Kangiara,31,50,91.68,rest_of_nsw
+SAL12072,Kangy Angy,279,331,7.14,greater_sydney
+SAL12073,Kanimbla,162,184,61.7,rest_of_nsw
+SAL12074,Kanoona,114,147,16.3,rest_of_nsw
+SAL12075,Kanwal,3511,4194,2.43,greater_sydney
+SAL12076,Kapooka,322,395,14.76,rest_of_nsw
+SAL12078,Karaak Flat,36,43,7.7,rest_of_nsw
+SAL12079,Karabar,6890,8517,6.98,rest_of_nsw
+SAL12080,Karangi,421,515,50.68,rest_of_nsw
+SAL12081,Kareela,2819,3572,1.6,greater_sydney
+SAL12082,Kariong,5084,6485,25.79,greater_sydney
+SAL12083,Kars Springs,20,37,158.85,rest_of_nsw
+SAL12084,Karuah,1320,1618,73.89,rest_of_nsw
+SAL12085,Katoomba,7150,8268,22.15,greater_sydney
+SAL12086,Kayuga,23,49,46.86,rest_of_nsw
+SAL12087,Kearns,2140,2693,2.36,greater_sydney
+SAL12088,Kearsley,683,838,8.47,rest_of_nsw
+SAL12090,Keera,36,45,307.08,rest_of_nsw
+SAL12091,Keerrong,107,155,13.45,rest_of_nsw
+SAL12092,Keinbah,66,109,14.5,rest_of_nsw
+SAL12093,Keiraville,3516,4001,2.5,rest_of_nsw
+SAL12094,Keith Hall,135,156,9.38,rest_of_nsw
+SAL12095,Kellys Plains,125,169,9.02,rest_of_nsw
+SAL12096,Kellyville,21178,27011,9.6,greater_sydney
+SAL12097,Kellyville Ridge,8047,10890,2.71,greater_sydney
+SAL12098,Kelso,7802,10039,31.82,rest_of_nsw
+SAL12099,Kelvin,137,182,276.79,rest_of_nsw
+SAL12100,Kembla Grange,1090,1452,14.48,rest_of_nsw
+SAL12101,Kembla Heights,68,88,6.08,rest_of_nsw
+SAL12102,Kemps Creek,1765,2121,34.4,greater_sydney
+SAL12103,Kempsey,419,483,6.98,rest_of_nsw
+SAL12104,Kendall,926,1153,13.81,rest_of_nsw
+SAL12105,Kenebri,16,31,416.48,rest_of_nsw
+SAL12107,Kensington,10482,11927,2.67,greater_sydney
+SAL12108,Kenthurst,4347,5313,45.49,greater_sydney
+SAL12109,Kentlyn,595,726,11.29,greater_sydney
+SAL12110,Kentucky,133,179,245.66,rest_of_nsw
+SAL12111,Kentucky South,89,121,49.35,rest_of_nsw
+SAL12112,Kerewong,4,7,50.11,rest_of_nsw
+SAL12116,Kerrs Creek,45,58,93.08,rest_of_nsw
+SAL12117,Kew,1535,1761,20.53,rest_of_nsw
+SAL12119,Khancoban,263,319,241.53,rest_of_nsw
+SAL12121,Kia Ora,18,34,15.57,rest_of_nsw
+SAL12122,Kiacatoo,28,77,971.89,rest_of_nsw
+SAL12123,Kiah,71,101,72.68,rest_of_nsw
+SAL12124,Kiama,6762,7904,9.79,rest_of_nsw
+SAL12125,Kiama Downs,4114,5087,3.8,rest_of_nsw
+SAL12126,Kiama Heights,728,878,4.07,rest_of_nsw
+SAL12127,Kianga,669,785,36.1,rest_of_nsw
+SAL12128,Kiar,17,25,4.58,greater_sydney
+SAL12129,Kickabil,34,67,303.47,rest_of_nsw
+SAL12130,Kielvale,198,251,7.89,rest_of_nsw
+SAL12131,Kikiamah,85,107,185.19,rest_of_nsw
+SAL12132,Kikoira,36,60,430.26,rest_of_nsw
+SAL12133,Kilaben Bay,1257,1516,1.61,rest_of_nsw
+SAL12134,Kilgin,28,59,11.52,rest_of_nsw
+SAL12135,Kilgra,57,79,14.92,rest_of_nsw
+SAL12136,Killabakh,202,248,57.36,rest_of_nsw
+SAL12137,Killara,8703,10620,4.63,greater_sydney
+SAL12138,Killarney Heights,3511,4502,4.24,greater_sydney
+SAL12139,Killarney Vale,5979,7491,3.02,greater_sydney
+SAL12140,Killawarra,145,178,22.09,rest_of_nsw
+SAL12141,Killcare,424,517,1.66,greater_sydney
+SAL12142,Killcare Heights,647,812,2.15,greater_sydney
+SAL12144,Killimicat,29,35,35.29,rest_of_nsw
+SAL12145,Killingworth,561,690,23.41,rest_of_nsw
+SAL12146,Killongbutta,13,34,92.19,rest_of_nsw
+SAL12147,Kimbriki,153,156,64.6,rest_of_nsw
+SAL12148,Kinchela,236,286,62.92,rest_of_nsw
+SAL12149,Kincumber,6127,7398,9.91,greater_sydney
+SAL12150,Kincumber South,647,721,1.27,greater_sydney
+SAL12151,Kindee,62,91,61.71,rest_of_nsw
+SAL12152,Kindervale,6,25,65.88,rest_of_nsw
+SAL12153,King Creek,1503,1863,17.41,rest_of_nsw
+SAL12154,Kingfisher Shores,114,160,0.42,greater_sydney
+SAL12156,Kings Forest,27,40,10.62,rest_of_nsw
+SAL12157,Kings Langley,7473,9354,3.67,greater_sydney
+SAL12158,Kings Park,2715,3476,2.61,greater_sydney
+SAL12159,Kings Plains (Blayney - NSW),103,121,50.01,rest_of_nsw
+SAL12160,Kings Plains (Inverell - NSW),10,26,160.43,rest_of_nsw
+SAL12161,Kings Point,506,609,2.63,rest_of_nsw
+SAL12162,Kingscliff,6906,8355,6.28,rest_of_nsw
+SAL12163,Kingsdale,170,211,67.7,rest_of_nsw
+SAL12164,Kingsford,11654,13492,1.99,greater_sydney
+SAL12165,Kingsgate,4,5,204.28,rest_of_nsw
+SAL12166,Kingsgrove,10576,12881,4.49,greater_sydney
+SAL12167,Kingsland,11,32,75.73,rest_of_nsw
+SAL12168,Kingstown,34,62,321.87,rest_of_nsw
+SAL12169,Kingsvale,187,233,156.67,rest_of_nsw
+SAL12171,Kingswood (Penrith - NSW),8525,10633,5.49,greater_sydney
+SAL12172,Kingswood (Tamworth Regional - NSW),952,1142,19.12,rest_of_nsw
+SAL12173,Kinvara,157,193,11.57,rest_of_nsw
+SAL12174,Kioloa,261,292,5.56,rest_of_nsw
+SAL12175,Kiora,26,47,13.31,rest_of_nsw
+SAL12177,Kippaxs,7,22,24.88,rest_of_nsw
+SAL12178,Kippenduff,11,17,115.43,rest_of_nsw
+SAL12179,Kirkconnell,212,219,13.77,rest_of_nsw
+SAL12180,Kirkham,592,690,4.22,greater_sydney
+SAL12181,Kirrawee,8980,11007,3.57,greater_sydney
+SAL12182,Kirribilli,3403,3629,0.43,greater_sydney
+SAL12183,Kitchener,516,679,16.87,rest_of_nsw
+SAL12185,Klori,16,53,126.82,rest_of_nsw
+SAL12186,Knights Hill,6,39,10.35,rest_of_nsw
+SAL12187,Knockrow,161,186,13.13,rest_of_nsw
+SAL12188,Knorrit Flat,21,39,18.32,rest_of_nsw
+SAL12190,Kogarah,13901,16416,2.6,greater_sydney
+SAL12191,Kogarah Bay,1766,2102,0.66,greater_sydney
+SAL12192,Kooba,30,39,51.88,rest_of_nsw
+SAL12193,Kookabookra,4,19,202.67,rest_of_nsw
+SAL12194,Koolewong,778,920,1.31,greater_sydney
+SAL12195,Koolkhan,20,31,1.84,rest_of_nsw
+SAL12196,Koonawarra,2946,3732,2.23,rest_of_nsw
+SAL12197,Koonorigan,254,332,38.22,rest_of_nsw
+SAL12198,Koonyum Range,6,17,7.79,rest_of_nsw
+SAL12200,Koorainghat,134,176,31.91,rest_of_nsw
+SAL12201,Koorawatha,393,450,299.7,rest_of_nsw
+SAL12202,Kooringal,5807,7404,4.86,rest_of_nsw
+SAL12203,Kootingal,1827,2313,82.6,rest_of_nsw
+SAL12204,Koraleigh,237,291,145.24,rest_of_nsw
+SAL12205,Koreelah,73,83,270.94,rest_of_nsw
+SAL12206,Korora,2250,2740,16.6,rest_of_nsw
+SAL12208,Kotara,3199,3980,2.5,rest_of_nsw
+SAL12209,Kotara South,950,1267,0.59,rest_of_nsw
+SAL12210,Krambach,322,382,60.1,rest_of_nsw
+SAL12211,Krawarree,55,82,106.22,rest_of_nsw
+SAL12212,Kremnos,171,181,113.44,rest_of_nsw
+SAL12213,Ku-ring-gai Chase,4,10,93.9,greater_sydney
+SAL12214,Kulnura,500,589,189.33,greater_sydney
+SAL12216,Kunama,34,56,22.06,rest_of_nsw
+SAL12217,Kundabung,509,616,126.86,rest_of_nsw
+SAL12218,Kundibakh,63,89,31.09,rest_of_nsw
+SAL12219,Kundle Kundle,160,204,13.13,rest_of_nsw
+SAL12220,Kungala,121,145,47.73,rest_of_nsw
+SAL12221,Kunghur,97,133,22.93,rest_of_nsw
+SAL12222,Kunghur Creek,30,54,11.72,rest_of_nsw
+SAL12223,Kurmond,706,850,8.33,greater_sydney
+SAL12224,Kurnell,1941,2528,19.35,greater_sydney
+SAL12225,Kurraba Point,1254,1401,0.23,greater_sydney
+SAL12226,Kurrajong,2573,3113,46.38,greater_sydney
+SAL12227,Kurrajong Heights,1024,1255,20.8,greater_sydney
+SAL12228,Kurrajong Hills,580,705,17.48,greater_sydney
+SAL12229,Kurri Kurri,5050,6174,5.06,rest_of_nsw
+SAL12230,Kyalite,49,87,534.07,rest_of_nsw
+SAL12231,Kyarran,7,15,7.47,rest_of_nsw
+SAL12232,Kybeyan,17,28,303.37,rest_of_nsw
+SAL12233,Kyeamba,62,67,302.24,rest_of_nsw
+SAL12234,Kyeemagh,749,935,0.6,greater_sydney
+SAL12235,Kyle Bay,869,1039,0.37,greater_sydney
+SAL12236,Kynnumboon,82,109,10.02,rest_of_nsw
+SAL12237,Kyogle,1801,2248,30.13,rest_of_nsw
+SAL12238,La Perouse,320,366,1.75,greater_sydney
+SAL12239,Lacmalac,123,146,24.56,rest_of_nsw
+SAL12240,Lade Vale,132,158,101.88,rest_of_nsw
+SAL12241,Ladysmith,254,339,80.55,rest_of_nsw
+SAL12242,Laffing Waters,65,98,21.38,rest_of_nsw
+SAL12243,Laggan,323,407,389.21,rest_of_nsw
+SAL12244,Lagoon Grass,22,49,5.13,rest_of_nsw
+SAL12245,Laguna,285,310,258.85,rest_of_nsw
+SAL12246,Lake Albert,5057,6291,24.54,rest_of_nsw
+SAL12247,Lake Bathurst,179,218,204.66,rest_of_nsw
+SAL12248,Lake Brewster,4,12,154.6,rest_of_nsw
+SAL12250,Lake Cargelligo,1096,1430,1788.76,rest_of_nsw
+SAL12251,Lake Cathie,3624,4296,19.2,rest_of_nsw
+SAL12252,Lake Conjola,656,687,19.32,rest_of_nsw
+SAL12253,Lake Cowal,7,43,444.75,rest_of_nsw
+SAL12254,Lake George,87,118,147.59,rest_of_nsw
+SAL12255,Lake Haven,2972,3529,1.72,greater_sydney
+SAL12256,Lake Heights,3265,4105,1.63,rest_of_nsw
+SAL12258,Lake Hume Village,31,59,10.7,rest_of_nsw
+SAL12259,Lake Illawarra,2734,3288,1.67,rest_of_nsw
+SAL12260,Lake Innes,427,495,75.48,rest_of_nsw
+SAL12262,Lake Munmorah,4295,5084,5.71,greater_sydney
+SAL12263,Lake Tabourie,593,689,4.35,rest_of_nsw
+SAL12264,Lake Wyangan,713,877,30.23,rest_of_nsw
+SAL12265,Lakelands,1162,1445,0.82,rest_of_nsw
+SAL12266,Lakemba,12867,17092,2.19,greater_sydney
+SAL12267,Lakesland,402,499,73.34,greater_sydney
+SAL12268,Lakewood,1113,1249,2.15,rest_of_nsw
+SAL12269,Lalalty,58,88,111.54,rest_of_nsw
+SAL12270,Lalor Park,6283,7834,2.7,greater_sydney
+SAL12271,Lambs Valley (Glen Innes Severn - NSW),70,75,74.1,rest_of_nsw
+SAL12272,Lambs Valley (Singleton - NSW),274,347,58.46,rest_of_nsw
+SAL12273,Lambton,4326,5214,2.72,rest_of_nsw
+SAL12274,Landervale,6,25,160.21,rest_of_nsw
+SAL12275,Lane Cove,9954,12363,2.58,greater_sydney
+SAL12276,Lane Cove North,9651,11773,2.36,greater_sydney
+SAL12277,Lane Cove West,2472,3146,1.69,greater_sydney
+SAL12278,Langley Vale,61,82,10.81,rest_of_nsw
+SAL12279,Lanitza,241,313,66.51,rest_of_nsw
+SAL12280,Lankeys Creek,56,60,135.88,rest_of_nsw
+SAL12282,Lansdowne (Mid-Coast - NSW),508,607,35.4,rest_of_nsw
+SAL12283,Lansdowne Forest,14,23,71.43,rest_of_nsw
+SAL12284,Lansvale,2160,2595,2.89,greater_sydney
+SAL12285,Lapstone,776,948,1.4,greater_sydney
+SAL12286,Larbert,21,34,86.9,rest_of_nsw
+SAL12287,Largs,1527,1962,7.68,rest_of_nsw
+SAL12288,Larnook,335,394,61.86,rest_of_nsw
+SAL12289,Larras Lee,35,57,112.83,rest_of_nsw
+SAL12290,Laughtondale,78,102,27.06,greater_sydney
+SAL12291,Laurel Hill,9,21,6.14,rest_of_nsw
+SAL12292,Laurieton,1888,2012,4.33,rest_of_nsw
+SAL12293,Lavadia,17,43,29.81,rest_of_nsw
+SAL12294,Lavender Bay,803,870,0.16,greater_sydney
+SAL12295,Laverstock,15,30,78.79,rest_of_nsw
+SAL12296,Lavington,10782,13073,14.78,rest_of_nsw
+SAL12297,Lawrence,952,1159,132.36,rest_of_nsw
+SAL12298,Lawson,2222,2651,7.29,greater_sydney
+SAL12299,Leadville,91,140,247.52,rest_of_nsw
+SAL12300,Leconfield,94,145,8.56,rest_of_nsw
+SAL12302,Leeton,7298,9170,230.79,rest_of_nsw
+SAL12303,Leets Vale,33,59,9.27,greater_sydney
+SAL12304,Leeville,213,282,75.96,rest_of_nsw
+SAL12305,Legume,116,168,217.15,rest_of_nsw
+SAL12306,Leichhardt,12279,15158,2.6,greater_sydney
+SAL12307,Lemington,3,12,52.03,rest_of_nsw
+SAL12308,Lemon Tree,38,54,8.5,greater_sydney
+SAL12309,Lemon Tree Passage,2281,2686,2.97,rest_of_nsw
+SAL12311,Lenaghan,56,70,6.08,rest_of_nsw
+SAL12312,Lennox Head,6148,7687,20.67,rest_of_nsw
+SAL12313,Leonay,2057,2582,2.47,greater_sydney
+SAL12314,Leppington,7006,9423,20.38,greater_sydney
+SAL12315,Lerida,23,38,81.28,rest_of_nsw
+SAL12316,Lethbridge Park,3545,4730,1.62,greater_sydney
+SAL12317,Leumeah,7973,9992,4.05,greater_sydney
+SAL12318,Leura,3966,4503,11.12,greater_sydney
+SAL12319,Levenstrath,37,48,8.15,rest_of_nsw
+SAL12320,Lewinsbrook,16,42,28.65,rest_of_nsw
+SAL12321,Lewis Ponds,81,127,96.7,rest_of_nsw
+SAL12322,Lewisham,3531,4060,0.64,greater_sydney
+SAL12323,Leycester,140,146,15.54,rest_of_nsw
+SAL12324,Liberty Grove,1660,2055,0.23,greater_sydney
+SAL12325,Lidcombe,20420,23663,6.79,greater_sydney
+SAL12327,Lidsdale,379,471,78.76,rest_of_nsw
+SAL12328,Lidster,244,301,126.64,rest_of_nsw
+SAL12329,Lightning Ridge,1655,1946,2138.69,rest_of_nsw
+SAL12330,Lilli Pilli (Eurobodalla - NSW),572,647,2.84,rest_of_nsw
+SAL12331,Lilli Pilli (Sutherland Shire - NSW),1153,1405,0.61,greater_sydney
+SAL12332,Lillian Rock,208,234,13.68,rest_of_nsw
+SAL12333,Lilydale,15,19,62.17,rest_of_nsw
+SAL12334,Lilyfield,6125,7641,2.16,greater_sydney
+SAL12335,Lilyvale,9,11,18.18,rest_of_nsw
+SAL12336,Limbri,84,113,168.38,rest_of_nsw
+SAL12337,Limeburners Creek (Mid-Coast - NSW),247,327,62.67,rest_of_nsw
+SAL12338,Limeburners Creek (Port Macquarie-Hastings - NSW),17,32,82.68,rest_of_nsw
+SAL12339,Limekilns,82,115,67.82,rest_of_nsw
+SAL12340,Limerick,21,33,48.55,rest_of_nsw
+SAL12341,Limestone,7,14,112.53,rest_of_nsw
+SAL12342,Limpinwood,192,234,54.13,rest_of_nsw
+SAL12343,Linburn,36,59,40.81,rest_of_nsw
+SAL12344,Linden,411,471,6.19,greater_sydney
+SAL12345,Lindendale,229,263,13.5,rest_of_nsw
+SAL12346,Lindesay,31,38,266.48,rest_of_nsw
+SAL12347,Lindesay Creek,18,27,46.96,rest_of_nsw
+SAL12348,Lindfield,8720,10943,5.13,greater_sydney
+SAL12349,Lindifferon,17,47,175.32,rest_of_nsw
+SAL12350,Linley Point,312,382,0.2,greater_sydney
+SAL12352,Lisarow,4215,5299,10.86,greater_sydney
+SAL12353,Lismore,3095,3656,3.68,rest_of_nsw
+SAL12354,Lismore Heights,1782,2117,1.84,rest_of_nsw
+SAL12355,Liston,104,130,77.05,rest_of_nsw
+SAL12356,Lithgow,4222,4956,5.98,rest_of_nsw
+SAL12357,Little Back Creek,10,37,14.0,rest_of_nsw
+SAL12358,Little Bay,3994,4817,2.46,greater_sydney
+SAL12359,Little Billabong,111,146,463.9,rest_of_nsw
+SAL12360,Little Forest,162,185,24.76,rest_of_nsw
+SAL12361,Little Hartley,540,629,24.53,rest_of_nsw
+SAL12362,Little Jacks Creek,15,24,99.19,rest_of_nsw
+SAL12363,Little Jilliby,82,102,3.68,greater_sydney
+SAL12365,Little Plain,135,159,62.97,rest_of_nsw
+SAL12366,Little River,24,38,22.72,rest_of_nsw
+SAL12367,Little Topar,9,19,3631.75,rest_of_nsw
+SAL12368,Little Wobby,11,23,1.49,greater_sydney
+SAL12369,Littleton,640,737,1.0,rest_of_nsw
+SAL12370,Liverpool,24985,31078,6.36,greater_sydney
+SAL12371,Llanarth,1816,2302,2.45,rest_of_nsw
+SAL12372,Llandilo,1320,1618,12.89,greater_sydney
+SAL12373,Llangothlin,67,104,134.07,rest_of_nsw
+SAL12374,Lloyd,1141,1509,4.68,rest_of_nsw
+SAL12375,Loadstone,21,34,18.83,rest_of_nsw
+SAL12376,Lochiel,312,411,84.23,rest_of_nsw
+SAL12377,Lochinvar,877,1095,21.9,rest_of_nsw
+SAL12378,Lockhart,820,1019,485.68,rest_of_nsw
+SAL12379,Locksley,41,55,21.56,rest_of_nsw
+SAL12380,Loftus,3290,4190,2.53,greater_sydney
+SAL12381,Loftville,251,265,3.72,rest_of_nsw
+SAL12382,Logans Crossing,132,162,6.71,rest_of_nsw
+SAL12383,Logie Brae,37,47,128.58,rest_of_nsw
+SAL12384,Londonderry,3237,4024,36.25,greater_sydney
+SAL12385,Long Beach,1449,1758,9.61,rest_of_nsw
+SAL12386,Long Flat,71,112,9.78,rest_of_nsw
+SAL12387,Long Jetty,5666,6736,2.54,greater_sydney
+SAL12388,Long Plain (Inverell - NSW),14,44,46.07,rest_of_nsw
+SAL12390,Long Point (Campbelltown - NSW),144,173,2.01,greater_sydney
+SAL12391,Long Point (Singleton - NSW),34,64,7.54,rest_of_nsw
+SAL12392,Longarm,17,23,86.04,rest_of_nsw
+SAL12393,Longreach,61,72,13.7,rest_of_nsw
+SAL12394,Longueville,1694,2116,0.99,greater_sydney
+SAL12395,Loomberah,413,552,301.56,rest_of_nsw
+SAL12396,Lord Howe Island,396,445,16.29,rest_of_nsw
+SAL12397,Lords Hill,19,33,89.18,rest_of_nsw
+SAL12398,Lorn,1183,1465,4.59,rest_of_nsw
+SAL12399,Lorne,220,277,50.72,rest_of_nsw
+SAL12400,Lost River,73,94,116.0,rest_of_nsw
+SAL12401,Lostock,40,65,62.9,rest_of_nsw
+SAL12403,Louth,60,74,6527.73,rest_of_nsw
+SAL12404,Louth Park,725,922,12.02,rest_of_nsw
+SAL12405,Lovedale,429,502,48.54,rest_of_nsw
+SAL12406,Lovett Bay,104,117,0.45,greater_sydney
+SAL12407,Lowanna,333,359,158.94,rest_of_nsw
+SAL12408,Lower Acacia Creek,29,36,47.76,rest_of_nsw
+SAL12409,Lower Bago,3,5,11.74,rest_of_nsw
+SAL12410,Lower Belford,346,407,41.77,rest_of_nsw
+SAL12411,Lower Boro,188,217,171.66,rest_of_nsw
+SAL12412,Lower Bottle Creek,33,43,30.06,rest_of_nsw
+SAL12413,Lower Creek,45,66,250.44,rest_of_nsw
+SAL12414,Lower Duck Creek,15,27,78.4,rest_of_nsw
+SAL12415,Lower Dyraaba,33,43,19.14,rest_of_nsw
+SAL12416,Lower Lewis Ponds,12,40,41.67,rest_of_nsw
+SAL12417,Lower Macdonald,233,244,10.21,greater_sydney
+SAL12418,Lower Mangrove,62,70,16.54,greater_sydney
+SAL12419,Lower Pappinbarra,128,136,15.03,rest_of_nsw
+SAL12420,Lower Peacock,3,5,32.75,rest_of_nsw
+SAL12421,Lower Portland,584,711,60.06,greater_sydney
+SAL12422,Lower Southgate,89,112,73.28,rest_of_nsw
+SAL12423,Lowesdale,71,100,147.91,rest_of_nsw
+SAL12424,Lowther,59,69,34.25,rest_of_nsw
+SAL12425,Loxford,14,42,9.13,rest_of_nsw
+SAL12427,Lucknow,224,277,23.14,rest_of_nsw
+SAL12428,Luddenham,1499,1927,44.1,greater_sydney
+SAL12429,Lue,179,216,118.37,rest_of_nsw
+SAL12430,Lugarno,4894,5869,2.68,greater_sydney
+SAL12431,Lurnea,7587,10057,2.5,greater_sydney
+SAL12432,Luskintyre,184,216,19.12,rest_of_nsw
+SAL12433,Lynchs Creek,52,106,36.9,rest_of_nsw
+SAL12434,Lyndhurst (Armidale Regional - NSW),27,41,181.4,rest_of_nsw
+SAL12435,Lyndhurst (Blayney - NSW),280,359,61.96,rest_of_nsw
+SAL12436,Lynwood,173,215,8.04,rest_of_nsw
+SAL12439,Macksville,2280,2782,11.11,rest_of_nsw
+SAL12440,Maclean,2402,2778,9.73,rest_of_nsw
+SAL12441,Macmasters Beach,1175,1399,5.81,greater_sydney
+SAL12442,Macquarie Fields,10784,14023,7.01,greater_sydney
+SAL12443,Macquarie Hills,2791,3605,2.34,rest_of_nsw
+SAL12444,Macquarie Links,1169,1455,1.77,greater_sydney
+SAL12446,Macquarie Park,9846,11071,6.76,greater_sydney
+SAL12449,Maffra,16,22,76.41,rest_of_nsw
+SAL12450,Magenta,306,332,6.46,greater_sydney
+SAL12451,Magometon,13,26,326.09,rest_of_nsw
+SAL12452,Maianbar,455,539,0.29,greater_sydney
+SAL12453,Maimuru,134,145,57.59,rest_of_nsw
+SAL12454,Main Arm,527,640,25.78,rest_of_nsw
+SAL12455,Main Creek,92,95,75.95,rest_of_nsw
+SAL12456,Mairjimmy,19,37,96.9,rest_of_nsw
+SAL12457,Maison Dieu,149,175,31.03,rest_of_nsw
+SAL12458,Maitland,1709,1972,5.47,rest_of_nsw
+SAL12459,Maitland Bar,17,21,21.96,rest_of_nsw
+SAL12460,Maitland Vale,189,281,11.32,rest_of_nsw
+SAL12461,Majors Creek,223,290,69.94,rest_of_nsw
+SAL12462,Malabar,4121,4714,3.57,greater_sydney
+SAL12463,Malabugilmah,23,35,94.7,rest_of_nsw
+SAL12464,Maldon,9,25,2.08,greater_sydney
+SAL12465,Mallabula,823,963,2.97,rest_of_nsw
+SAL12466,Mallan,19,45,321.47,rest_of_nsw
+SAL12467,Mallanganee,123,137,46.56,rest_of_nsw
+SAL12469,Mallowa,74,97,731.74,rest_of_nsw
+SAL12470,Maloneys Beach,334,408,5.19,rest_of_nsw
+SAL12471,Malua Bay,1759,2071,12.38,rest_of_nsw
+SAL12472,Manar,85,112,43.6,rest_of_nsw
+SAL12473,Manchester Square,11,27,8.46,rest_of_nsw
+SAL12474,Mandagery,65,82,208.39,rest_of_nsw
+SAL12475,Mandalong,386,433,52.26,rest_of_nsw
+SAL12476,Mandemar,47,64,15.74,rest_of_nsw
+SAL12477,Mandurama,285,345,321.83,rest_of_nsw
+SAL12478,Mangerton,2350,2862,1.04,rest_of_nsw
+SAL12479,Mangoola,50,76,47.27,rest_of_nsw
+SAL12480,Mangoplah,255,291,220.19,rest_of_nsw
+SAL12481,Mangrove Creek,31,56,19.19,greater_sydney
+SAL12482,Mangrove Mountain,612,736,76.8,greater_sydney
+SAL12483,Manildra,645,822,351.98,rest_of_nsw
+SAL12484,Manilla,2002,2386,70.64,rest_of_nsw
+SAL12485,Manly,14113,16296,5.57,greater_sydney
+SAL12486,Manly Vale,5195,6389,1.9,greater_sydney
+SAL12487,Mannering Park,2029,2554,7.13,greater_sydney
+SAL12488,Manning Point,202,229,3.0,rest_of_nsw
+SAL12489,Mannus,222,225,97.81,rest_of_nsw
+SAL12490,Manobalai,54,76,147.53,rest_of_nsw
+SAL12491,Manton,260,350,71.2,rest_of_nsw
+SAL12492,Manyana,590,670,2.38,rest_of_nsw
+SAL12493,Maragle,67,84,274.13,rest_of_nsw
+SAL12494,Maraylya,1027,1281,19.42,greater_sydney
+SAL12495,Marayong,6331,7834,2.71,greater_sydney
+SAL12496,March,90,118,13.42,rest_of_nsw
+SAL12497,Marchmont,223,285,53.29,rest_of_nsw
+SAL12498,Mardi,2841,3598,9.5,greater_sydney
+SAL12501,Marinna,20,36,76.04,rest_of_nsw
+SAL12502,Marks Point,1556,1861,0.95,rest_of_nsw
+SAL12503,Markwell,119,144,53.32,rest_of_nsw
+SAL12504,Marlee,181,199,61.3,rest_of_nsw
+SAL12505,Marlo Merrican,40,60,52.16,rest_of_nsw
+SAL12506,Marlow,24,35,1.18,greater_sydney
+SAL12507,Marlowe,12,8,48.32,rest_of_nsw
+SAL12508,Marmong Point,629,765,0.89,rest_of_nsw
+SAL12509,Marom Creek,123,146,25.23,rest_of_nsw
+SAL12510,Maroota,491,616,57.11,greater_sydney
+SAL12511,Maroubra,25796,30722,5.92,greater_sydney
+SAL12512,Marrangaroo,727,783,70.38,rest_of_nsw
+SAL12513,Marrar,297,363,171.32,rest_of_nsw
+SAL12514,Marrickville,22998,26570,5.77,greater_sydney
+SAL12515,Marsden Park,10218,14610,12.9,greater_sydney
+SAL12516,Marsfield,10505,12492,3.86,greater_sydney
+SAL12517,Marshall Mount,126,177,11.17,rest_of_nsw
+SAL12518,Marshdale,22,46,22.53,rest_of_nsw
+SAL12519,Marthaguy,50,63,1113.29,rest_of_nsw
+SAL12520,Martindale,141,168,434.76,rest_of_nsw
+SAL12521,Martins Creek,288,351,33.74,rest_of_nsw
+SAL12522,Martinsville,344,389,65.52,rest_of_nsw
+SAL12523,Marulan,1112,1428,190.04,rest_of_nsw
+SAL12524,Maryland (Newcastle - NSW),6234,7714,4.54,rest_of_nsw
+SAL12525,Maryland (Tenterfield - NSW),60,89,128.6,rest_of_nsw
+SAL12526,Marys Mount,78,99,152.63,rest_of_nsw
+SAL12527,Maryvale,138,190,99.99,rest_of_nsw
+SAL12528,Maryville,1403,1671,0.59,rest_of_nsw
+SAL12529,Mascot,19058,21591,11.96,greater_sydney
+SAL12530,Matcham,827,1038,8.85,greater_sydney
+SAL12531,Matheson,26,50,133.72,rest_of_nsw
+SAL12532,Mathoura,845,1002,546.61,rest_of_nsw
+SAL12533,Matong,121,159,299.78,rest_of_nsw
+SAL12534,Matraville,8115,9925,3.93,greater_sydney
+SAL12535,Maude,73,110,2410.22,rest_of_nsw
+SAL12536,Maules Creek,40,87,491.99,rest_of_nsw
+SAL12537,Maxwell,73,90,70.08,rest_of_nsw
+SAL12538,Maybole,29,51,97.28,rest_of_nsw
+SAL12539,Mayers Flat,30,50,34.78,rest_of_nsw
+SAL12540,Mayfield (Newcastle - NSW),8243,9760,3.12,rest_of_nsw
+SAL12542,Mayfield (Queanbeyan-Palerang Regional - NSW),36,57,91.44,rest_of_nsw
+SAL12543,Mayfield (Shoalhaven - NSW),18,36,2.23,rest_of_nsw
+SAL12544,Mayfield East,1511,1794,0.62,rest_of_nsw
+SAL12546,Mayfield West,1644,1993,2.31,rest_of_nsw
+SAL12547,Mayrung,114,171,235.53,rest_of_nsw
+SAL12548,Mays Hill,1535,1902,0.3,greater_sydney
+SAL12549,Mayvale,6,19,98.67,rest_of_nsw
+SAL12550,McCullys Gap,207,262,89.68,rest_of_nsw
+SAL12551,McDougalls Hill,100,131,3.17,rest_of_nsw
+SAL12552,McGraths Hill,1936,2537,3.09,greater_sydney
+SAL12553,McKees Hill,230,295,33.13,rest_of_nsw
+SAL12554,McKellars Park,172,210,0.44,rest_of_nsw
+SAL12555,McLeans Ridges,674,808,19.04,rest_of_nsw
+SAL12556,McLeods Shoot,60,113,6.2,rest_of_nsw
+SAL12557,McMahons Point,2131,2315,0.35,greater_sydney
+SAL12558,McMahons Reef,34,68,131.95,rest_of_nsw
+SAL12559,Meadow Flat,275,356,70.74,rest_of_nsw
+SAL12560,Meadowbank,4461,5089,0.69,greater_sydney
+SAL12562,Mebul,33,61,101.61,rest_of_nsw
+SAL12563,Medlow Bath,506,569,5.2,greater_sydney
+SAL12564,Medowie,8374,10879,44.72,rest_of_nsw
+SAL12565,Medway,109,143,17.63,rest_of_nsw
+SAL12566,Meerschaum Vale,321,372,36.89,rest_of_nsw
+SAL12567,Megalong Valley,111,148,96.07,greater_sydney
+SAL12568,Megan,145,168,47.3,rest_of_nsw
+SAL12570,Melinga,81,112,38.0,rest_of_nsw
+SAL12572,Mellool,35,43,243.69,rest_of_nsw
+SAL12573,Melonba,1005,1439,6.47,greater_sydney
+SAL12574,Melrose Park,1694,2059,1.28,greater_sydney
+SAL12575,Melville,33,64,5.58,rest_of_nsw
+SAL12576,Memagong,74,96,231.4,rest_of_nsw
+SAL12577,Menah,119,186,39.91,rest_of_nsw
+SAL12578,Menai,8374,10419,12.94,greater_sydney
+SAL12579,Menangle,1070,1252,34.09,greater_sydney
+SAL12580,Menangle Park,188,224,8.72,greater_sydney
+SAL12581,Mendooran,500,626,874.05,rest_of_nsw
+SAL12582,Menindee,469,537,13316.33,rest_of_nsw
+SAL12583,Merah North,98,129,593.37,rest_of_nsw
+SAL12584,Merewether,9858,11788,6.3,rest_of_nsw
+SAL12585,Merewether Heights,1145,1495,0.53,rest_of_nsw
+SAL12586,Merimbula,3363,3821,18.07,rest_of_nsw
+SAL12587,Meringo,111,143,6.48,rest_of_nsw
+SAL12589,Meroo,26,46,43.56,rest_of_nsw
+SAL12590,Meroo Meadow,387,474,18.26,rest_of_nsw
+SAL12591,Merotherie,9,24,96.14,rest_of_nsw
+SAL12592,Merriangaah,3,12,86.46,rest_of_nsw
+SAL12593,Merricumbene,3,14,27.66,rest_of_nsw
+SAL12595,Merrill,6,38,90.05,rest_of_nsw
+SAL12596,Merriwa,1453,1825,1900.64,rest_of_nsw
+SAL12597,Merriwagga,93,124,906.85,rest_of_nsw
+SAL12598,Merrygoen,61,79,181.7,rest_of_nsw
+SAL12599,Merrylands,25752,32472,6.73,greater_sydney
+SAL12600,Merrylands West,5662,7054,1.74,greater_sydney
+SAL12601,Merungle Hill,209,258,42.36,rest_of_nsw
+SAL12602,Meryla,3,9,102.91,rest_of_nsw
+SAL12603,Metford,3759,4707,2.42,rest_of_nsw
+SAL12604,Methul,43,60,193.34,rest_of_nsw
+SAL12605,Metz,94,117,196.6,rest_of_nsw
+SAL12606,Miamley,5,12,316.87,rest_of_nsw
+SAL12607,Miandetta,4,23,540.68,rest_of_nsw
+SAL12608,Micalo Island,41,45,9.96,rest_of_nsw
+SAL12609,Michelago,486,642,235.54,rest_of_nsw
+SAL12610,Middle Arm,328,377,131.34,rest_of_nsw
+SAL12611,Middle Brook,197,260,72.23,rest_of_nsw
+SAL12612,Middle Brother,35,52,22.55,rest_of_nsw
+SAL12613,Middle Cove,1060,1327,1.04,greater_sydney
+SAL12614,Middle Dural,848,1040,7.66,greater_sydney
+SAL12615,Middle Falbrook,50,73,11.07,rest_of_nsw
+SAL12616,Middle Flat,34,41,38.88,rest_of_nsw
+SAL12617,Middle Pocket,102,141,10.69,rest_of_nsw
+SAL12618,Middleton Grange,4912,7043,2.55,greater_sydney
+SAL12619,Middlingbank,4,22,70.97,rest_of_nsw
+SAL12620,Midginbil,61,84,14.01,rest_of_nsw
+SAL12621,Mihi,22,32,84.82,rest_of_nsw
+SAL12622,Mila,21,55,195.42,rest_of_nsw
+SAL12623,Milbrodale,115,149,157.53,rest_of_nsw
+SAL12624,Milbrulong,101,119,180.98,rest_of_nsw
+SAL12626,Millah Murrah,9,23,51.75,rest_of_nsw
+SAL12627,Millbank,94,113,120.33,rest_of_nsw
+SAL12628,Miller,2589,3374,1.27,greater_sydney
+SAL12629,Millers Forest,314,357,27.81,rest_of_nsw
+SAL12630,Millers Point,1586,1735,0.25,greater_sydney
+SAL12631,Millfield,1017,1282,32.39,rest_of_nsw
+SAL12632,Millie,12,14,351.48,rest_of_nsw
+SAL12633,Millingandi,457,519,19.16,rest_of_nsw
+SAL12634,Millthorpe,1029,1347,76.41,rest_of_nsw
+SAL12635,Milparinka,32,67,9205.23,rest_of_nsw
+SAL12636,Milperra,3235,4074,5.37,greater_sydney
+SAL12637,Milroy (Gunnedah - NSW),50,72,261.37,rest_of_nsw
+SAL12638,Milroy (Mid-Western Regional - NSW),53,61,8.04,rest_of_nsw
+SAL12639,Milsons Passage,27,32,0.64,greater_sydney
+SAL12640,Milsons Point,2375,2529,0.2,greater_sydney
+SAL12641,Milton,1519,1801,16.48,rest_of_nsw
+SAL12642,Milvale,57,89,296.15,rest_of_nsw
+SAL12643,Mimosa,41,70,221.75,rest_of_nsw
+SAL12644,Minchinbury,4586,5778,4.19,greater_sydney
+SAL12645,Mindaribba,70,97,24.51,rest_of_nsw
+SAL12646,Mingoola,5,7,70.94,rest_of_nsw
+SAL12647,Minimbah,176,199,36.45,rest_of_nsw
+SAL12648,Minjary,33,55,21.59,rest_of_nsw
+SAL12649,Minmi,523,700,8.97,rest_of_nsw
+SAL12650,Minnamurra,672,804,1.66,rest_of_nsw
+SAL12651,Minnie Water,183,212,55.95,rest_of_nsw
+SAL12652,Minore,164,194,87.33,rest_of_nsw
+SAL12653,Minto,10578,13940,9.57,greater_sydney
+SAL12654,Minto Heights,312,384,5.96,greater_sydney
+SAL12655,Mirador,437,519,1.77,rest_of_nsw
+SAL12656,Miranda,14794,17942,4.71,greater_sydney
+SAL12657,Mirannie,50,55,101.01,rest_of_nsw
+SAL12658,Mirrabooka,658,809,0.78,rest_of_nsw
+SAL12659,Mirrool,43,79,147.16,rest_of_nsw
+SAL12660,Missabotti,204,246,130.16,rest_of_nsw
+SAL12661,Mitchell,1149,1179,3.57,rest_of_nsw
+SAL12662,Mitchells Flat,183,242,34.77,rest_of_nsw
+SAL12663,Mitchells Island,415,462,33.09,rest_of_nsw
+SAL12664,Mittagong,5186,6090,58.42,rest_of_nsw
+SAL12665,Moama,5979,7213,582.91,rest_of_nsw
+SAL12666,Modanville,519,614,9.77,rest_of_nsw
+SAL12667,Mogareeka,48,67,3.54,rest_of_nsw
+SAL12668,Mogendoura,197,238,41.72,rest_of_nsw
+SAL12669,Moggs Swamp,4,19,239.64,rest_of_nsw
+SAL12670,Mogilla,70,100,51.08,rest_of_nsw
+SAL12671,Mogo (Eurobodalla - NSW),273,332,106.14,rest_of_nsw
+SAL12672,Mogo (Mid-Western Regional - NSW),3,9,65.45,rest_of_nsw
+SAL12674,Mogood,15,21,96.58,rest_of_nsw
+SAL12675,Mograni,26,34,26.81,rest_of_nsw
+SAL12676,Mogriguy,112,122,93.68,rest_of_nsw
+SAL12677,Mole River,71,89,371.84,rest_of_nsw
+SAL12678,Moleville Creek,22,42,7.81,rest_of_nsw
+SAL12679,Mollyan,36,48,243.89,rest_of_nsw
+SAL12680,Mollymook,1042,1195,1.47,rest_of_nsw
+SAL12681,Mollymook Beach,2193,2531,3.34,rest_of_nsw
+SAL12682,Molong,2067,2595,420.99,rest_of_nsw
+SAL12683,Mona Vale,9087,10877,4.62,greater_sydney
+SAL12684,Monak,57,60,49.0,rest_of_nsw
+SAL12685,Monaltrie,183,235,19.27,rest_of_nsw
+SAL12687,Mondrook,123,167,13.21,rest_of_nsw
+SAL12688,Monga,21,27,104.54,rest_of_nsw
+SAL12689,Mongarlowe,86,121,35.41,rest_of_nsw
+SAL12690,Mongogarie,61,85,67.98,rest_of_nsw
+SAL12691,Monia Gap,13,22,311.57,rest_of_nsw
+SAL12692,Monivae,10,30,44.18,rest_of_nsw
+SAL12693,Monkerai,100,102,125.03,rest_of_nsw
+SAL12694,Monteagle,163,213,121.64,rest_of_nsw
+SAL12695,Montecollum,61,67,3.36,rest_of_nsw
+SAL12696,Montefiores,488,630,7.48,rest_of_nsw
+SAL12697,Monterey,3935,4619,1.15,greater_sydney
+SAL12698,Mooball,148,193,11.01,rest_of_nsw
+SAL12699,Moobi,118,168,55.86,rest_of_nsw
+SAL12701,Mookerawa,15,24,60.67,rest_of_nsw
+SAL12702,Mookima Wybra,31,43,59.61,rest_of_nsw
+SAL12703,Moolarben,4,10,55.15,rest_of_nsw
+SAL12705,Moolpa,3,18,320.38,rest_of_nsw
+SAL12706,Moombooldool,13,26,128.15,rest_of_nsw
+SAL12707,Moonan Brook,20,19,199.22,rest_of_nsw
+SAL12708,Moonan Flat,113,131,152.27,rest_of_nsw
+SAL12709,Moonbah,437,564,154.77,rest_of_nsw
+SAL12710,Moonbi,1007,1201,198.9,rest_of_nsw
+SAL12712,Mooneba,48,71,9.27,rest_of_nsw
+SAL12714,Moonee Beach,1706,2176,18.22,rest_of_nsw
+SAL12715,Mooney Mooney,290,350,1.9,greater_sydney
+SAL12716,Mooney Mooney Creek,18,27,18.97,greater_sydney
+SAL12718,Mooral Creek,83,105,45.65,rest_of_nsw
+SAL12720,Moorbel,207,251,15.91,rest_of_nsw
+SAL12721,Moore Creek,2111,2868,108.7,rest_of_nsw
+SAL12722,Moore Park,9,18,1.86,greater_sydney
+SAL12723,Moorebank,8633,11408,12.52,greater_sydney
+SAL12724,Moorilda,33,38,28.45,rest_of_nsw
+SAL12725,Moorland,421,516,37.49,rest_of_nsw
+SAL12726,Moorong,126,175,18.81,rest_of_nsw
+SAL12727,Moorwatha,38,60,88.57,rest_of_nsw
+SAL12728,Moparrabah,106,123,335.03,rest_of_nsw
+SAL12729,Moppy,6,8,85.07,rest_of_nsw
+SAL12730,Morago,28,50,195.32,rest_of_nsw
+SAL12731,Morangarell,26,34,192.35,rest_of_nsw
+SAL12732,Morans Crossing,34,55,31.93,rest_of_nsw
+SAL12733,Moree,7109,8962,3870.55,rest_of_nsw
+SAL12734,Morisset,3491,4078,27.06,rest_of_nsw
+SAL12735,Morisset Park,854,1085,0.95,rest_of_nsw
+SAL12736,Morning Bay,17,31,0.22,greater_sydney
+SAL12737,Mororo,82,115,88.25,rest_of_nsw
+SAL12738,Morpeth,1439,1686,4.44,rest_of_nsw
+SAL12739,Mortdale,8918,10745,2.93,greater_sydney
+SAL12740,Mortlake,1673,1954,0.24,greater_sydney
+SAL12741,Morton,191,225,81.69,rest_of_nsw
+SAL12742,Mortons Creek,238,309,42.3,rest_of_nsw
+SAL12743,Morts Estate,470,545,0.82,rest_of_nsw
+SAL12744,Morundah,59,81,1190.95,rest_of_nsw
+SAL12745,Moruya,3671,4295,77.89,rest_of_nsw
+SAL12746,Moruya Heads,941,1125,14.63,rest_of_nsw
+SAL12748,Morven (Greater Hume Shire - NSW),94,125,129.65,rest_of_nsw
+SAL12749,Mosman,23715,28329,8.65,greater_sydney
+SAL12750,Moss Vale,7629,9310,78.21,rest_of_nsw
+SAL12751,Mossgiel,3,26,2471.23,rest_of_nsw
+SAL12752,Mossy Point,546,608,2.32,rest_of_nsw
+SAL12753,Moto,118,144,35.44,rest_of_nsw
+SAL12754,Moulamein,399,489,1845.38,rest_of_nsw
+SAL12755,Mount Adrah,52,49,136.45,rest_of_nsw
+SAL12756,Mount Annan,8989,11784,10.23,greater_sydney
+SAL12757,Mount Aquila,9,6,30.94,rest_of_nsw
+SAL12758,Mount Arthur,97,109,63.89,rest_of_nsw
+SAL12759,Mount Austin,3214,4035,2.57,rest_of_nsw
+SAL12760,Mount Burrell,249,276,31.66,rest_of_nsw
+SAL12761,Mount Colah,6263,7816,11.06,greater_sydney
+SAL12763,Mount Cooper,3,8,71.79,rest_of_nsw
+SAL12764,Mount Darragh,22,25,61.56,rest_of_nsw
+SAL12765,Mount David,28,51,64.31,rest_of_nsw
+SAL12767,Mount Druitt,12980,16986,6.26,greater_sydney
+SAL12768,Mount Elliot,141,169,2.42,greater_sydney
+SAL12769,Mount Fairy,198,244,91.37,rest_of_nsw
+SAL12770,Mount Foster,3,18,135.36,rest_of_nsw
+SAL12771,Mount Frome,100,120,21.71,rest_of_nsw
+SAL12772,Mount George,275,337,82.8,rest_of_nsw
+SAL12773,Mount Harris,16,33,426.36,rest_of_nsw
+SAL12775,Mount Horeb,12,22,31.05,rest_of_nsw
+SAL12776,Mount Hunter,582,749,32.75,greater_sydney
+SAL12777,Mount Hutton,3083,3712,3.42,rest_of_nsw
+SAL12778,Mount Irvine,7,22,9.36,greater_sydney
+SAL12779,Mount Keira,1354,1691,6.99,rest_of_nsw
+SAL12780,Mount Kembla,856,1083,6.11,rest_of_nsw
+SAL12782,Mount Knowles,41,40,37.58,rest_of_nsw
+SAL12783,Mount Kuring-Gai,1392,1766,10.58,greater_sydney
+SAL12784,Mount Lambie,37,65,57.82,rest_of_nsw
+SAL12785,Mount Lewis,990,1234,0.33,greater_sydney
+SAL12787,Mount Marsden,55,54,81.35,rest_of_nsw
+SAL12789,Mount Mitchell,84,106,204.7,rest_of_nsw
+SAL12790,Mount Murray,47,53,5.31,rest_of_nsw
+SAL12791,Mount Olive (Oberon - NSW),18,28,26.89,rest_of_nsw
+SAL12792,Mount Olive (Singleton - NSW),125,135,38.1,rest_of_nsw
+SAL12793,Mount Ousley,1296,1611,0.8,rest_of_nsw
+SAL12794,Mount Panorama,90,101,6.88,rest_of_nsw
+SAL12795,Mount Pleasant,1081,1397,0.98,rest_of_nsw
+SAL12796,Mount Pritchard,8364,10426,3.09,greater_sydney
+SAL12797,Mount Rankin,359,428,100.89,rest_of_nsw
+SAL12798,Mount Rivers,46,60,31.93,rest_of_nsw
+SAL12799,Mount Riverview,2432,3074,3.01,greater_sydney
+SAL12800,Mount Royal,18,25,87.75,rest_of_nsw
+SAL12801,Mount Russell,97,111,69.96,rest_of_nsw
+SAL12802,Mount Saint Thomas,1162,1449,0.54,rest_of_nsw
+SAL12803,Mount Seaview,4,28,224.06,rest_of_nsw
+SAL12804,Mount Tenandra,9,24,211.24,rest_of_nsw
+SAL12805,Mount Thorley,65,86,70.15,rest_of_nsw
+SAL12806,Mount Tomah,66,68,8.28,greater_sydney
+SAL12807,Mount Vernon,996,1235,6.54,greater_sydney
+SAL12808,Mount Victoria,810,945,16.52,greater_sydney
+SAL12809,Mount View,89,114,28.14,rest_of_nsw
+SAL12810,Mount Vincent,342,380,35.23,rest_of_nsw
+SAL12811,Mount Warning,129,148,54.19,rest_of_nsw
+SAL12812,Mount Warrigal,3981,4880,1.9,rest_of_nsw
+SAL12814,Mount White,164,171,16.68,greater_sydney
+SAL12815,Mount Wilson,70,81,10.27,greater_sydney
+SAL12816,Mountain Creek,47,65,144.06,rest_of_nsw
+SAL12817,Mountain Lagoon,72,78,54.66,greater_sydney
+SAL12818,Mountain Top,36,45,11.55,rest_of_nsw
+SAL12819,Mountain View,151,208,12.65,rest_of_nsw
+SAL12820,Mourquong,59,75,12.93,rest_of_nsw
+SAL12821,Mowbray Park,67,94,8.85,greater_sydney
+SAL12822,Mozart,34,58,58.86,rest_of_nsw
+SAL12823,Mudgee,9032,11457,26.48,rest_of_nsw
+SAL12824,Mulbring,566,682,27.51,rest_of_nsw
+SAL12825,Mulgoa,1657,2044,54.27,greater_sydney
+SAL12826,Mulgrave,79,78,4.02,greater_sydney
+SAL12827,Mulguthrie,3,19,118.11,rest_of_nsw
+SAL12828,Muli Muli,55,90,0.57,rest_of_nsw
+SAL12829,Mulla,3,21,269.8,rest_of_nsw
+SAL12830,Mulla Creek,59,87,164.46,rest_of_nsw
+SAL12831,Mullaley,125,174,313.87,rest_of_nsw
+SAL12832,Mullamuddy,61,95,35.92,rest_of_nsw
+SAL12833,Mullaway,493,607,2.04,rest_of_nsw
+SAL12834,Mullengandra,88,122,127.19,rest_of_nsw
+SAL12835,Mullengudgery,21,38,490.9,rest_of_nsw
+SAL12836,Mullion,72,89,148.9,rest_of_nsw
+SAL12837,Mullion Creek,431,561,157.0,rest_of_nsw
+SAL12838,Mulloon,105,129,104.75,rest_of_nsw
+SAL12839,Mullumbimby,3427,4180,27.61,rest_of_nsw
+SAL12840,Mullumbimby Creek,427,512,11.77,rest_of_nsw
+SAL12841,Mulwala,2156,2557,357.35,rest_of_nsw
+SAL12842,Mulyandry,29,38,214.24,rest_of_nsw
+SAL12843,Mumbil,246,298,153.02,rest_of_nsw
+SAL12846,Mummel,93,129,51.35,rest_of_nsw
+SAL12847,Mummulgum,83,105,47.3,rest_of_nsw
+SAL12848,Mundamia,64,85,12.09,rest_of_nsw
+SAL12849,Mundarlo,25,51,174.12,rest_of_nsw
+SAL12850,Munderoo,44,58,143.12,rest_of_nsw
+SAL12851,Mundongo,179,246,12.59,rest_of_nsw
+SAL12852,Mungay Creek,94,133,57.96,rest_of_nsw
+SAL12854,Mungindi,408,487,1623.36,rest_of_nsw
+SAL12857,Munni,19,38,54.66,rest_of_nsw
+SAL12858,Munyabla,26,72,130.28,rest_of_nsw
+SAL12859,Murga,39,58,125.34,rest_of_nsw
+SAL12860,Murrah,61,82,92.55,rest_of_nsw
+SAL12861,Murrami,198,288,248.58,rest_of_nsw
+SAL12862,Murrawombie,7,29,399.72,rest_of_nsw
+SAL12863,Murray Downs,240,274,173.19,rest_of_nsw
+SAL12865,Murrays Beach,695,882,3.01,rest_of_nsw
+SAL12866,Murrays Run,123,140,33.15,rest_of_nsw
+SAL12868,Murrin Bridge,35,57,3.98,rest_of_nsw
+SAL12869,Murringo,319,390,327.16,rest_of_nsw
+SAL12870,Murrulebale,50,61,150.25,rest_of_nsw
+SAL12871,Murrumbateman,2804,3607,139.0,rest_of_nsw
+SAL12873,Murrumbucca,61,82,151.58,rest_of_nsw
+SAL12874,Murrumburrah,74,81,43.44,rest_of_nsw
+SAL12875,Murrurundi,834,945,73.04,rest_of_nsw
+SAL12876,Murulla,10,23,65.77,rest_of_nsw
+SAL12877,Murwillumbah,6235,7616,12.0,rest_of_nsw
+SAL12878,Muscle Creek,235,313,88.51,rest_of_nsw
+SAL12879,Muswellbrook,9589,12272,262.4,rest_of_nsw
+SAL12880,Mutawintji,14,30,6301.3,rest_of_nsw
+SAL12881,Muttama,86,140,163.21,rest_of_nsw
+SAL12882,Myall Creek,14,27,140.38,rest_of_nsw
+SAL12884,Myall Park,189,226,266.42,rest_of_nsw
+SAL12886,Mylestom,299,336,3.6,rest_of_nsw
+SAL12887,Mylneford,57,78,13.03,rest_of_nsw
+SAL12888,Myocum,1031,1217,32.31,rest_of_nsw
+SAL12889,Myola,75,94,1.1,rest_of_nsw
+SAL12890,Myrtle Creek,73,92,213.44,rest_of_nsw
+SAL12891,Myrtle Mountain,50,75,42.44,rest_of_nsw
+SAL12892,Myrtle Park,9,51,83.69,rest_of_nsw
+SAL12893,Myrtleville,77,100,161.85,rest_of_nsw
+SAL12894,Mystery Bay,183,199,3.43,rest_of_nsw
+SAL12896,Nabiac,1070,1294,143.7,rest_of_nsw
+SAL12898,Nambucca Heads,5750,6675,30.84,rest_of_nsw
+SAL12899,Namoi River,42,61,297.5,rest_of_nsw
+SAL12900,Nana Glen,918,1132,65.02,rest_of_nsw
+SAL12901,Nangus,204,240,246.95,rest_of_nsw
+SAL12902,Nanima,213,252,67.41,rest_of_nsw
+SAL12903,Napoleon Reef,100,130,34.94,rest_of_nsw
+SAL12904,Naradhan,42,63,621.67,rest_of_nsw
+SAL12905,Narara,6700,8471,8.24,greater_sydney
+SAL12906,Narellan,2659,3358,3.99,greater_sydney
+SAL12907,Narellan Vale,5396,6931,2.56,greater_sydney
+SAL12908,Naremburn,4743,5924,1.25,greater_sydney
+SAL12909,Narooma,2402,2731,120.23,rest_of_nsw
+SAL12910,Narrabarba,6,22,106.32,rest_of_nsw
+SAL12911,Narrabeen,7278,8255,2.2,greater_sydney
+SAL12912,Narrabri,5858,7327,1293.98,rest_of_nsw
+SAL12913,Narraburra,43,70,122.75,rest_of_nsw
+SAL12914,Narran Lake,10,14,890.5,rest_of_nsw
+SAL12915,Narrandera,3525,4369,357.86,rest_of_nsw
+SAL12916,Narrangullen,4,9,148.6,rest_of_nsw
+SAL12917,Narrawa,78,112,298.24,rest_of_nsw
+SAL12918,Narrawallee,1246,1487,3.53,rest_of_nsw
+SAL12919,Narraweena,5650,6971,1.78,greater_sydney
+SAL12920,Narromine,3579,4608,1907.98,rest_of_nsw
+SAL12921,Narwee,4500,5411,1.24,greater_sydney
+SAL12922,Nashdale,308,403,26.7,rest_of_nsw
+SAL12923,Nashua,216,267,18.13,rest_of_nsw
+SAL12924,Nattai,59,77,51.63,greater_sydney
+SAL12925,Naughtons Gap,90,137,9.86,rest_of_nsw
+SAL12926,Neath,393,430,3.36,rest_of_nsw
+SAL12927,Nebea,9,18,220.73,rest_of_nsw
+SAL12928,Neilrex,51,81,164.89,rest_of_nsw
+SAL12929,Nelligen,345,399,70.38,rest_of_nsw
+SAL12930,Nelson (Bega Valley - NSW),7,12,34.64,rest_of_nsw
+SAL12931,Nelson (The Hills Shire - NSW),385,460,4.92,greater_sydney
+SAL12932,Nelson Bay,5316,6141,15.66,rest_of_nsw
+SAL12933,Nelsons Plains,259,326,16.95,rest_of_nsw
+SAL12934,Nelungaloo,14,47,110.5,rest_of_nsw
+SAL12935,Nemingha,544,705,33.38,rest_of_nsw
+SAL12936,Nericon,209,278,64.62,rest_of_nsw
+SAL12937,Neringla,7,17,192.9,rest_of_nsw
+SAL12938,Nerong,143,168,176.58,rest_of_nsw
+SAL12939,Nerriga,62,77,134.56,rest_of_nsw
+SAL12940,Nerrigundah,39,40,169.76,rest_of_nsw
+SAL12941,Nethercote,287,332,58.82,rest_of_nsw
+SAL12942,Neurea,114,129,121.5,rest_of_nsw
+SAL12943,Neutral Bay,8752,10090,1.27,greater_sydney
+SAL12945,Nevertire,108,135,677.28,rest_of_nsw
+SAL12946,Neville,167,229,205.36,rest_of_nsw
+SAL12947,New Berrima,461,598,3.39,rest_of_nsw
+SAL12948,New Brighton,312,368,1.75,rest_of_nsw
+SAL12949,New Buildings,30,31,31.6,rest_of_nsw
+SAL12950,New Italy,212,249,71.75,rest_of_nsw
+SAL12951,New Lambton,8706,10651,5.99,rest_of_nsw
+SAL12952,New Lambton Heights,2050,2610,2.97,rest_of_nsw
+SAL12953,New Mexico,38,59,102.03,rest_of_nsw
+SAL12954,New Park,111,142,5.34,rest_of_nsw
+SAL12955,New Valley,22,32,203.97,rest_of_nsw
+SAL12957,Newbridge,189,223,82.99,rest_of_nsw
+SAL12958,Newcastle,3650,3852,1.16,rest_of_nsw
+SAL12959,Newcastle East,937,1061,0.52,rest_of_nsw
+SAL12960,Newcastle West,1399,1453,0.87,rest_of_nsw
+SAL12961,Newee Creek,343,418,28.58,rest_of_nsw
+SAL12962,Newington,4368,5648,0.93,greater_sydney
+SAL12965,Newport,8121,9659,3.81,greater_sydney
+SAL12966,Newrybar,431,532,20.99,rest_of_nsw
+SAL12968,Newton Boyd,15,21,588.69,rest_of_nsw
+SAL12969,Newtown,13278,14690,1.59,greater_sydney
+SAL12970,Niagara Park,2216,2779,4.78,greater_sydney
+SAL12971,Niangala,106,149,691.84,rest_of_nsw
+SAL12972,Niemur,48,74,270.08,rest_of_nsw
+SAL12974,Nimbin,1358,1607,72.88,rest_of_nsw
+SAL12975,Nimmitabel,276,324,139.93,rest_of_nsw
+SAL12976,Nimmo,9,24,37.22,rest_of_nsw
+SAL12977,Nirimba Fields,1231,1632,2.85,greater_sydney
+SAL12978,Nobbys Creek,264,306,19.49,rest_of_nsw
+SAL12979,Nombi,34,55,346.72,rest_of_nsw
+SAL12980,Noona,14,21,3418.08,rest_of_nsw
+SAL12981,Noorong,7,20,226.85,rest_of_nsw
+SAL12982,Nooroo,28,48,71.78,rest_of_nsw
+SAL12983,Norah Head,974,1149,4.25,greater_sydney
+SAL12984,Noraville,2440,3001,1.76,greater_sydney
+SAL12985,Nords Wharf,731,895,3.06,rest_of_nsw
+SAL12986,Normanhurst,4324,5387,2.21,greater_sydney
+SAL12987,North Albury,5090,6232,5.87,rest_of_nsw
+SAL12988,North Arm,85,117,5.19,rest_of_nsw
+SAL12989,North Arm Cove,478,552,48.51,rest_of_nsw
+SAL12990,North Avoca,1820,2318,1.5,greater_sydney
+SAL12991,North Balgowlah,2749,3816,1.12,greater_sydney
+SAL12992,North Batemans Bay,674,794,5.99,rest_of_nsw
+SAL12993,North Boambee Valley,1964,2318,13.32,rest_of_nsw
+SAL12994,North Bondi,7444,9290,1.26,greater_sydney
+SAL12995,North Bourke,140,200,4233.88,rest_of_nsw
+SAL12997,North Casino,809,1000,28.87,rest_of_nsw
+SAL12998,North Curl Curl,3323,4288,1.18,greater_sydney
+SAL12999,North Dorrigo,166,186,30.16,rest_of_nsw
+SAL13000,North Epping,3779,4657,2.33,greater_sydney
+SAL13001,North Gosford,3311,3986,1.92,greater_sydney
+SAL13002,North Haven,1453,1619,5.88,rest_of_nsw
+SAL13003,North Kellyville,12600,17401,8.07,greater_sydney
+SAL13004,North Lambton,2900,3454,1.29,rest_of_nsw
+SAL13005,North Lismore,603,754,12.5,rest_of_nsw
+SAL13006,North Macksville,553,669,18.21,rest_of_nsw
+SAL13007,North Manly,2613,3396,1.1,greater_sydney
+SAL13008,North Narooma,592,683,11.32,rest_of_nsw
+SAL13009,North Narrabeen,4707,6016,2.51,greater_sydney
+SAL13010,North Nowra,4689,5856,10.23,rest_of_nsw
+SAL13011,North Parramatta,10007,12064,5.27,greater_sydney
+SAL13012,North Richmond,5125,6358,22.12,greater_sydney
+SAL13013,North Rocks,7356,9136,5.46,greater_sydney
+SAL13014,North Rothbury,1802,2502,17.58,rest_of_nsw
+SAL13015,North Ryde,11665,14043,5.36,greater_sydney
+SAL13016,North Shore,327,371,19.02,rest_of_nsw
+SAL13017,North St Marys,3250,4123,3.19,greater_sydney
+SAL13018,North Star,152,214,904.76,rest_of_nsw
+SAL13019,North Strathfield,3834,4618,1.04,greater_sydney
+SAL13020,North Sydney,7987,8964,1.48,greater_sydney
+SAL13021,North Tamworth,5138,6273,18.15,rest_of_nsw
+SAL13022,North Tumbulgum,180,238,13.89,rest_of_nsw
+SAL13023,North Turramurra,3624,4194,11.61,greater_sydney
+SAL13024,North Wagga Wagga,571,679,16.45,rest_of_nsw
+SAL13025,North Wahroonga,1687,2100,3.89,greater_sydney
+SAL13026,North Willoughby,3244,4161,0.93,greater_sydney
+SAL13027,North Wollongong,2140,2299,2.42,rest_of_nsw
+SAL13028,North Woodburn,118,142,5.32,rest_of_nsw
+SAL13029,North Yalgogrin,51,77,444.13,rest_of_nsw
+SAL13030,North Yeoval,60,95,23.51,rest_of_nsw
+SAL13031,Northangera,27,44,24.52,rest_of_nsw
+SAL13032,Northbridge,5181,6493,2.73,greater_sydney
+SAL13033,Northmead,9088,11261,4.29,greater_sydney
+SAL13034,Northwood,726,916,0.38,greater_sydney
+SAL13035,Norway,32,58,48.24,rest_of_nsw
+SAL13036,Norwest,3975,4688,2.81,greater_sydney
+SAL13037,Nowendoc,70,88,874.35,rest_of_nsw
+SAL13038,Nowley,21,50,368.3,rest_of_nsw
+SAL13039,Nowra,8122,9956,8.99,rest_of_nsw
+SAL13040,Nowra Hill,1970,2141,33.99,rest_of_nsw
+SAL13041,Nubba,66,77,95.85,rest_of_nsw
+SAL13042,Nulkaba,582,715,13.82,rest_of_nsw
+SAL13043,Nullamanna,129,171,263.61,rest_of_nsw
+SAL13044,Nullica,4,17,146.02,rest_of_nsw
+SAL13045,Nullo Mountain,9,20,487.26,rest_of_nsw
+SAL13046,Numbaa,85,122,20.12,rest_of_nsw
+SAL13047,Number One,10,27,51.53,rest_of_nsw
+SAL13048,Numbla Vale,33,43,120.16,rest_of_nsw
+SAL13049,Numbugga,97,129,55.78,rest_of_nsw
+SAL13050,Numeralla,214,254,174.62,rest_of_nsw
+SAL13051,Numinbah,73,89,29.7,rest_of_nsw
+SAL13052,Numulgi,192,207,16.54,rest_of_nsw
+SAL13053,Nunderi,596,696,3.83,rest_of_nsw
+SAL13054,Nundle,445,482,177.56,rest_of_nsw
+SAL13058,Nymagee,85,96,4277.16,rest_of_nsw
+SAL13059,Nymboida,239,268,323.36,rest_of_nsw
+SAL13060,Nyngan,1598,1953,2142.35,rest_of_nsw
+SAL13062,Nyrang Creek,12,29,32.37,rest_of_nsw
+SAL13063,O'Connell,502,653,119.42,rest_of_nsw
+SAL13064,Oak Flats,5664,6840,3.77,rest_of_nsw
+SAL13065,Oakdale,1589,2028,94.01,greater_sydney
+SAL13066,Oakey Park,254,305,2.18,rest_of_nsw
+SAL13067,Oakhampton,154,165,5.19,rest_of_nsw
+SAL13068,Oakhampton Heights,122,139,1.96,rest_of_nsw
+SAL13069,Oakhurst,5456,6947,2.03,greater_sydney
+SAL13070,Oaklands,249,304,596.43,rest_of_nsw
+SAL13071,Oakville,1674,2027,15.15,greater_sydney
+SAL13072,Oakwood,115,178,152.22,rest_of_nsw
+SAL13073,Oallen,134,145,268.42,rest_of_nsw
+SAL13074,Oatlands,4758,5833,2.46,greater_sydney
+SAL13075,Oatley,8684,10664,4.37,greater_sydney
+SAL13077,Obanvale,15,27,3.15,rest_of_nsw
+SAL13078,Oberne Creek,33,49,191.18,rest_of_nsw
+SAL13079,Oberon,2763,3319,187.41,rest_of_nsw
+SAL13080,Obley,53,94,326.37,rest_of_nsw
+SAL13081,Ocean Shores,4811,5777,12.85,rest_of_nsw
+SAL13082,Ogunbil,137,152,180.31,rest_of_nsw
+SAL13083,Old Adaminaby,18,42,24.72,rest_of_nsw
+SAL13084,Old Bar,4233,5126,24.27,rest_of_nsw
+SAL13085,Old Bonalbo,58,73,5.23,rest_of_nsw
+SAL13086,Old Erowal Bay,845,1080,0.79,rest_of_nsw
+SAL13087,Old Grevillia,18,53,9.75,rest_of_nsw
+SAL13088,Old Guildford,2114,2857,0.96,greater_sydney
+SAL13089,Old Junee,208,254,185.74,rest_of_nsw
+SAL13091,Old Station,3,32,15.88,rest_of_nsw
+SAL13092,Old Toongabbie,2584,3276,1.27,greater_sydney
+SAL13093,Olinda,10,32,92.21,rest_of_nsw
+SAL13096,One Mile,441,501,5.08,rest_of_nsw
+SAL13097,One Tree,13,22,1629.08,rest_of_nsw
+SAL13098,Oolong,38,54,59.5,rest_of_nsw
+SAL13099,Ooma,32,41,131.06,rest_of_nsw
+SAL13100,Ootha,32,44,252.49,rest_of_nsw
+SAL13101,Ophir,101,128,146.91,rest_of_nsw
+SAL13102,Oran Park,12326,17624,13.25,greater_sydney
+SAL13103,Orange,32335,41232,150.93,rest_of_nsw
+SAL13104,Orange Grove,39,60,103.85,rest_of_nsw
+SAL13105,Orangeville,1096,1354,42.86,greater_sydney
+SAL13106,Orchard Hills,1536,1798,43.07,greater_sydney
+SAL13107,Orient Point,544,629,2.05,rest_of_nsw
+SAL13108,Orton Park,16,38,5.46,rest_of_nsw
+SAL13109,Osborne,14,32,177.04,rest_of_nsw
+SAL13110,Osterley,112,132,3.68,rest_of_nsw
+SAL13111,Oswald,57,88,2.76,rest_of_nsw
+SAL13112,Otford,304,396,6.84,rest_of_nsw
+SAL13113,Oura,217,246,141.62,rest_of_nsw
+SAL13114,Ourimbah,3294,4019,87.15,greater_sydney
+SAL13115,Ournie,11,34,109.89,rest_of_nsw
+SAL13116,Owens Gap,64,80,149.68,rest_of_nsw
+SAL13117,Oxford Falls,254,265,6.47,greater_sydney
+SAL13118,Oxley (Balranald - NSW),24,31,2872.4,rest_of_nsw
+SAL13120,Oxley Island,241,321,32.4,rest_of_nsw
+SAL13121,Oxley Park,3055,4197,1.27,greater_sydney
+SAL13122,Oxley Vale,2968,3935,8.5,rest_of_nsw
+SAL13123,Oyster Bay,4435,5689,2.1,greater_sydney
+SAL13124,Oyster Cove,89,91,6.08,rest_of_nsw
+SAL13125,Packsaddle,34,73,9661.01,rest_of_nsw
+SAL13126,Paddington,11040,12701,1.63,greater_sydney
+SAL13127,Paddys Flat (Kyogle - NSW),3,8,52.07,rest_of_nsw
+SAL13128,Paddys Flat (Snowy Monaro Regional - NSW),3,23,168.29,rest_of_nsw
+SAL13129,Paddys River (Snowy Valleys - NSW),8,15,115.73,rest_of_nsw
+SAL13130,Paddys River (Wingecarribee - NSW),36,64,25.31,rest_of_nsw
+SAL13131,Padstow,11653,14017,5.4,greater_sydney
+SAL13132,Padstow Heights,2975,3594,1.93,greater_sydney
+SAL13134,Pages Creek,8,13,134.42,rest_of_nsw
+SAL13135,Pages River,11,5,37.1,rest_of_nsw
+SAL13136,Pagewood,3181,3885,2.2,greater_sydney
+SAL13137,Palarang,15,26,92.54,rest_of_nsw
+SAL13139,Paling Yards (Bathurst Regional - NSW),3,15,25.74,rest_of_nsw
+SAL13141,Pallal,53,66,246.44,rest_of_nsw
+SAL13142,Pallamallawa,384,472,497.58,rest_of_nsw
+SAL13143,Palm Beach,1493,1652,2.72,greater_sydney
+SAL13144,Palm Grove,66,87,16.11,greater_sydney
+SAL13145,Palmdale,82,95,3.08,greater_sydney
+SAL13146,Palmers Channel,99,115,19.44,rest_of_nsw
+SAL13147,Palmers Island,380,482,34.82,rest_of_nsw
+SAL13148,Palmers Oaky,27,38,182.11,rest_of_nsw
+SAL13149,Palmvale,67,95,6.35,rest_of_nsw
+SAL13150,Palmwoods,66,78,3.87,rest_of_nsw
+SAL13151,Pambula,850,1002,8.54,rest_of_nsw
+SAL13152,Pambula Beach,579,667,6.32,rest_of_nsw
+SAL13153,Pampoolah,374,423,17.06,rest_of_nsw
+SAL13154,Pan Ban,26,38,3253.55,rest_of_nsw
+SAL13155,Panania,10805,13507,4.75,greater_sydney
+SAL13156,Pangee,18,21,739.1,rest_of_nsw
+SAL13157,Panuara,56,86,155.88,rest_of_nsw
+SAL13158,Pappinbarra,69,86,67.32,rest_of_nsw
+SAL13161,Paringi,6,29,109.55,rest_of_nsw
+SAL13162,Parkes,8995,11324,983.11,rest_of_nsw
+SAL13163,Parkesbourne,137,152,67.95,rest_of_nsw
+SAL13164,Parklea,3164,3684,1.06,greater_sydney
+SAL13165,Parkville,232,275,62.94,rest_of_nsw
+SAL13166,Parma,144,167,19.43,rest_of_nsw
+SAL13167,Parramatta,25287,30211,5.23,greater_sydney
+SAL13168,Parraweena,35,61,254.95,rest_of_nsw
+SAL13169,Patchs Beach,39,45,2.56,rest_of_nsw
+SAL13170,Paterson,751,960,41.39,rest_of_nsw
+SAL13171,Patonga,236,235,18.1,greater_sydney
+SAL13173,Paxton,912,1215,4.32,rest_of_nsw
+SAL13174,Paynes Crossing,51,50,209.12,rest_of_nsw
+SAL13175,Paytens Bridge,85,109,246.96,rest_of_nsw
+SAL13176,Peacock Creek,13,23,66.99,rest_of_nsw
+SAL13177,Peak Hill,946,1162,1263.25,rest_of_nsw
+SAL13178,Peak View,59,43,260.76,rest_of_nsw
+SAL13179,Peakhurst,9911,12079,3.63,greater_sydney
+SAL13180,Peakhurst Heights,2072,2524,0.87,greater_sydney
+SAL13181,Pearces Creek,179,210,8.61,rest_of_nsw
+SAL13182,Pearl Beach,483,510,1.26,greater_sydney
+SAL13183,Peats Ridge,251,301,28.24,greater_sydney
+SAL13185,Peel,215,256,91.61,rest_of_nsw
+SAL13186,Peelwood,30,45,218.3,rest_of_nsw
+SAL13187,Pejar,44,67,65.19,rest_of_nsw
+SAL13188,Pelaw Main,874,1080,9.27,rest_of_nsw
+SAL13189,Pelican,740,874,1.0,rest_of_nsw
+SAL13190,Pelton,64,82,12.33,rest_of_nsw
+SAL13191,Pembrooke,101,118,64.28,rest_of_nsw
+SAL13192,Pemulwuy,4208,5532,14.98,greater_sydney
+SAL13193,Pendle Hill,6337,7743,1.96,greater_sydney
+SAL13194,Pennant Hills,6271,7588,6.12,greater_sydney
+SAL13195,Penrith,15288,17966,12.33,greater_sydney
+SAL13196,Penrose,224,263,42.89,rest_of_nsw
+SAL13197,Penshurst,10665,12592,2.53,greater_sydney
+SAL13198,Pericoe,4,22,107.31,rest_of_nsw
+SAL13199,Perisher Valley,87,99,6.09,rest_of_nsw
+SAL13201,Perthville,454,567,38.37,rest_of_nsw
+SAL13202,Petersham,7163,8200,1.29,greater_sydney
+SAL13203,Pheasants Nest,594,716,32.58,greater_sydney
+SAL13204,Phegans Bay,366,406,0.56,greater_sydney
+SAL13205,Phillip Bay,599,721,0.63,greater_sydney
+SAL13206,Phoenix Park,67,77,5.23,rest_of_nsw
+SAL13207,Piallamore,213,276,41.01,rest_of_nsw
+SAL13208,Piallaway,99,128,295.09,rest_of_nsw
+SAL13209,Piambong,120,157,229.81,rest_of_nsw
+SAL13210,Picketts Valley,169,221,1.8,greater_sydney
+SAL13211,Picnic Point,5061,6413,3.86,greater_sydney
+SAL13212,Picton,4190,5282,42.3,greater_sydney
+SAL13213,Pigeonbah,4,12,216.44,rest_of_nsw
+SAL13214,Piggabeen,273,333,9.72,rest_of_nsw
+SAL13215,Pikapene,3,5,35.51,rest_of_nsw
+SAL13216,Pillar Valley,294,352,196.39,rest_of_nsw
+SAL13217,Pilliga,156,175,1269.55,rest_of_nsw
+SAL13219,Pimlico,280,358,26.17,rest_of_nsw
+SAL13222,Pindaroi,32,53,283.61,rest_of_nsw
+SAL13223,Pindimar,308,345,30.9,rest_of_nsw
+SAL13224,Pine Camp,4,10,1855.01,rest_of_nsw
+SAL13225,Pine Clump,3,11,169.36,rest_of_nsw
+SAL13227,Pine Lodge,19,38,65.05,rest_of_nsw
+SAL13228,Pine Ridge,67,96,209.03,rest_of_nsw
+SAL13229,Pine Valley,19,30,2.97,rest_of_nsw
+SAL13230,Piney Range,53,63,242.21,rest_of_nsw
+SAL13231,Pinkett,36,77,125.71,rest_of_nsw
+SAL13232,Pinnacle,27,30,128.6,rest_of_nsw
+SAL13233,Pinnacle Swamp,15,40,49.3,rest_of_nsw
+SAL13235,Piora,48,71,39.92,rest_of_nsw
+SAL13236,Pipeclay,79,102,30.88,rest_of_nsw
+SAL13237,Pitnacree,38,48,2.58,rest_of_nsw
+SAL13238,Pitt Town,2936,3871,12.6,greater_sydney
+SAL13239,Pitt Town Bottoms,64,85,5.73,greater_sydney
+SAL13240,Pleasant Hills,91,127,200.13,rest_of_nsw
+SAL13241,Pleasure Point,441,606,1.55,greater_sydney
+SAL13242,Plumpton,7839,10070,2.96,greater_sydney
+SAL13243,Point Clare,3249,3974,3.34,greater_sydney
+SAL13244,Point Frederick,1799,2043,0.6,greater_sydney
+SAL13245,Point Piper,1214,1334,0.39,greater_sydney
+SAL13247,Pointer Mountain,4,14,43.24,rest_of_nsw
+SAL13248,Pokolbin,926,1049,126.1,rest_of_nsw
+SAL13249,Pola Creek,55,86,7.34,rest_of_nsw
+SAL13250,Polo Flat,11,13,2.83,rest_of_nsw
+SAL13251,Pomeroy,61,94,44.78,rest_of_nsw
+SAL13252,Pomona,145,167,7.92,rest_of_nsw
+SAL13253,Ponto,17,53,67.64,rest_of_nsw
+SAL13254,Pooncarie,197,226,5223.57,rest_of_nsw
+SAL13256,Port Hacking,926,1210,0.41,greater_sydney
+SAL13257,Port Kembla,4218,5088,13.83,rest_of_nsw
+SAL13258,Port Macquarie,40273,47693,53.12,rest_of_nsw
+SAL13261,Porters Retreat,41,64,106.89,rest_of_nsw
+SAL13262,Portland,2018,2447,98.9,rest_of_nsw
+SAL13263,Possum Brush,129,145,67.09,rest_of_nsw
+SAL13264,Possum Creek,235,277,11.24,rest_of_nsw
+SAL13265,Potato Point,130,156,11.8,rest_of_nsw
+SAL13266,Pottery Estate,93,112,0.43,rest_of_nsw
+SAL13267,Potts Hill,1105,1454,1.13,greater_sydney
+SAL13268,Potts Point,6998,7183,0.62,greater_sydney
+SAL13269,Pottsville,5557,7238,12.62,rest_of_nsw
+SAL13270,Prairiewood,2917,3457,2.13,greater_sydney
+SAL13271,Premer,107,126,174.48,rest_of_nsw
+SAL13272,Prestons,12166,15694,9.21,greater_sydney
+SAL13273,Pretty Beach (Central Coast - NSW),287,314,0.53,greater_sydney
+SAL13275,Pretty Pine,26,59,162.53,rest_of_nsw
+SAL13276,Primbee,1348,1623,3.22,rest_of_nsw
+SAL13277,Primrose Valley,141,155,98.53,rest_of_nsw
+SAL13278,Prospect,4252,5187,2.58,greater_sydney
+SAL13279,Providence Portal,3,6,377.47,rest_of_nsw
+SAL13280,Pucawan,21,36,80.08,rest_of_nsw
+SAL13281,Puddledock,34,41,20.99,rest_of_nsw
+SAL13283,Pullabooka,33,52,204.03,rest_of_nsw
+SAL13284,Pulletop,32,64,124.4,rest_of_nsw
+SAL13285,Pumpenbil,207,247,40.77,rest_of_nsw
+SAL13286,Punchbowl (Canterbury-Bankstown - NSW),16848,21384,4.32,greater_sydney
+SAL13288,Purfleet,79,107,0.39,rest_of_nsw
+SAL13289,Purlewaugh,46,81,353.09,rest_of_nsw
+SAL13290,Putney,3406,4097,1.51,greater_sydney
+SAL13291,Putta Bucca,138,190,4.35,rest_of_nsw
+SAL13292,Putty,126,126,502.57,rest_of_nsw
+SAL13293,Pyangle,32,37,78.91,rest_of_nsw
+SAL13294,Pymble,9445,11775,6.57,greater_sydney
+SAL13295,Pyramul,32,60,164.79,rest_of_nsw
+SAL13296,Pyree,109,110,21.93,rest_of_nsw
+SAL13297,Pyrmont,11398,12658,0.93,greater_sydney
+SAL13298,Quaama,237,291,36.93,rest_of_nsw
+SAL13299,Quakers Hill,21519,27893,9.16,greater_sydney
+SAL13300,Quambone,103,128,1197.76,rest_of_nsw
+SAL13301,Quanda,11,19,180.08,rest_of_nsw
+SAL13302,Quandary,31,57,126.75,rest_of_nsw
+SAL13303,Quandialla,149,163,232.73,rest_of_nsw
+SAL13304,Queanbeyan,5479,6409,2.8,rest_of_nsw
+SAL13305,Queanbeyan East,3578,4240,4.21,rest_of_nsw
+SAL13306,Queanbeyan West,2530,3146,2.86,rest_of_nsw
+SAL13307,Queens Park,2463,3143,0.84,greater_sydney
+SAL13308,Queens Pinch,19,44,44.53,rest_of_nsw
+SAL13309,Queenscliff,2987,3407,0.42,greater_sydney
+SAL13310,Quialigo,268,292,131.59,rest_of_nsw
+SAL13313,Quipolly,170,215,156.87,rest_of_nsw
+SAL13314,Quirindi,2732,3355,415.76,rest_of_nsw
+SAL13315,Quorrobolong,471,573,66.07,rest_of_nsw
+SAL13316,Raby,4648,5943,2.66,greater_sydney
+SAL13317,Raglan,977,1272,13.34,rest_of_nsw
+SAL13318,Rainbow Flat,579,693,32.22,rest_of_nsw
+SAL13319,Rainbow Reach,56,84,14.88,rest_of_nsw
+SAL13320,Raleigh,597,681,38.74,rest_of_nsw
+SAL13321,Ramornie,151,186,211.21,rest_of_nsw
+SAL13322,Ramsgate,995,1151,0.43,greater_sydney
+SAL13323,Ramsgate Beach,1444,1734,0.4,greater_sydney
+SAL13324,Rand,155,192,418.76,rest_of_nsw
+SAL13325,Randwick,24685,28943,5.31,greater_sydney
+SAL13326,Rangari,28,42,180.5,rest_of_nsw
+SAL13327,Rangers Valley,20,27,125.24,rest_of_nsw
+SAL13328,Rankin Park,2032,2547,1.44,rest_of_nsw
+SAL13329,Rankins Springs,152,208,942.56,rest_of_nsw
+SAL13330,Rannock,39,78,175.96,rest_of_nsw
+SAL13331,Rappville,96,142,46.8,rest_of_nsw
+SAL13332,Rathmines,1727,2076,4.06,rest_of_nsw
+SAL13333,Ravensdale,51,70,117.22,greater_sydney
+SAL13334,Ravenswood,382,444,0.65,rest_of_nsw
+SAL13336,Rawdon Island,104,142,10.63,rest_of_nsw
+SAL13338,Raworth,1578,2094,4.54,rest_of_nsw
+SAL13339,Rawsonville,32,66,55.24,rest_of_nsw
+SAL13340,Raymond Terrace,10679,13453,40.5,rest_of_nsw
+SAL13341,Razorback,927,1174,45.98,greater_sydney
+SAL13342,Red Head,673,798,2.55,rest_of_nsw
+SAL13343,Red Hill (Snowy Valleys - NSW),3,4,24.71,rest_of_nsw
+SAL13344,Red Hill (Tamworth Regional - NSW),16,30,146.81,rest_of_nsw
+SAL13346,Red Range,185,247,239.94,rest_of_nsw
+SAL13347,Red Rock,349,412,8.99,rest_of_nsw
+SAL13349,Redbank,323,404,28.85,rest_of_nsw
+SAL13350,Redbournberry,203,247,4.43,rest_of_nsw
+SAL13351,Reddestone,45,59,144.5,rest_of_nsw
+SAL13352,Redfern,12009,13072,1.17,greater_sydney
+SAL13353,Redhead,3118,3785,3.68,rest_of_nsw
+SAL13354,Redlands,13,36,61.98,rest_of_nsw
+SAL13355,Reedy Creek,122,159,62.14,rest_of_nsw
+SAL13356,Reedy Swamp,42,97,9.41,rest_of_nsw
+SAL13357,Reefton,26,34,144.92,rest_of_nsw
+SAL13358,Regents Park,4106,4990,1.99,greater_sydney
+SAL13359,Regentville,664,829,1.19,greater_sydney
+SAL13360,Reids Flat,55,85,177.07,rest_of_nsw
+SAL13361,Reidsdale,87,121,67.97,rest_of_nsw
+SAL13362,Rennie,17,31,114.48,rest_of_nsw
+SAL13363,Reno,83,131,89.09,rest_of_nsw
+SAL13364,Renwick,1104,1453,1.4,rest_of_nsw
+SAL13365,Repentance Creek,96,118,7.1,rest_of_nsw
+SAL13366,Repton,540,667,8.86,rest_of_nsw
+SAL13367,Reserve Creek,143,201,16.44,rest_of_nsw
+SAL13368,Retreat,30,45,135.53,rest_of_nsw
+SAL13369,Revesby,12426,15268,5.61,greater_sydney
+SAL13370,Revesby Heights,1527,1916,0.8,greater_sydney
+SAL13371,Rhine Falls,29,39,43.7,rest_of_nsw
+SAL13372,Rhodes,10056,11453,1.01,greater_sydney
+SAL13373,Richards,38,37,7.54,greater_sydney
+SAL13374,Richlands,24,48,31.26,rest_of_nsw
+SAL13375,Richmond,4747,5418,26.81,greater_sydney
+SAL13376,Richmond Hill,733,850,6.63,rest_of_nsw
+SAL13377,Richmond Lowlands,45,55,7.67,greater_sydney
+SAL13378,Richmond Vale,68,95,27.49,rest_of_nsw
+SAL13379,Rileys Hill,125,181,10.7,rest_of_nsw
+SAL13380,Ringwood,24,37,92.19,rest_of_nsw
+SAL13381,Riverlea,33,32,10.45,rest_of_nsw
+SAL13382,Riverside,237,298,14.88,rest_of_nsw
+SAL13383,Riverstone,6567,8627,6.36,greater_sydney
+SAL13384,Rivertree,3,10,175.73,rest_of_nsw
+SAL13385,Riverview,2451,3148,1.37,greater_sydney
+SAL13386,Riverwood,10819,12793,3.86,greater_sydney
+SAL13387,Rixs Creek,7,18,11.87,rest_of_nsw
+SAL13388,Rob Roy,49,69,39.53,rest_of_nsw
+SAL13389,Robertson,1661,2017,89.54,rest_of_nsw
+SAL13390,Robin Hill,742,925,7.71,rest_of_nsw
+SAL13391,Rock Flat,65,73,213.06,rest_of_nsw
+SAL13392,Rock Forest,120,149,92.4,rest_of_nsw
+SAL13393,Rock Valley,216,266,37.61,rest_of_nsw
+SAL13394,Rockdale,13357,15475,2.44,greater_sydney
+SAL13395,Rockley,157,180,99.68,rest_of_nsw
+SAL13396,Rockley Mount,65,78,14.84,rest_of_nsw
+SAL13397,Rockton,15,22,82.73,rest_of_nsw
+SAL13398,Rocky Creek (Gwydir - NSW),21,25,404.5,rest_of_nsw
+SAL13399,Rocky Creek (Inverell - NSW),7,25,167.05,rest_of_nsw
+SAL13400,Rocky Glen,36,65,390.58,rest_of_nsw
+SAL13401,Rocky Hall,38,53,60.89,rest_of_nsw
+SAL13402,Rocky Plain,60,69,133.84,rest_of_nsw
+SAL13403,Rocky Point,213,275,0.13,greater_sydney
+SAL13404,Rocky River (Tenterfield - NSW),20,35,654.14,rest_of_nsw
+SAL13405,Rocky River (Uralla - NSW),265,297,51.41,rest_of_nsw
+SAL13406,Rodd Point,1108,1380,0.37,greater_sydney
+SAL13407,Rollands Plains,132,151,38.22,rest_of_nsw
+SAL13408,Rookhurst,49,60,53.92,rest_of_nsw
+SAL13410,Rooty Hill,12906,16176,6.81,greater_sydney
+SAL13411,Ropes Crossing,5044,7280,5.5,greater_sydney
+SAL13412,Rose Bay,8293,9911,2.53,greater_sydney
+SAL13413,Rose Valley (Kiama - NSW),59,87,11.54,rest_of_nsw
+SAL13414,Rose Valley (Snowy Monaro Regional - NSW),16,32,70.44,rest_of_nsw
+SAL13415,Rosebank,358,423,29.76,rest_of_nsw
+SAL13416,Roseberg,36,39,164.8,rest_of_nsw
+SAL13417,Roseberry,19,25,8.76,rest_of_nsw
+SAL13418,Roseberry Creek,47,57,40.45,rest_of_nsw
+SAL13419,Rosebery,11877,13533,1.93,greater_sydney
+SAL13420,Rosebrook,56,73,20.4,rest_of_nsw
+SAL13421,Rosedale,183,225,4.79,rest_of_nsw
+SAL13422,Rosehill,3280,4047,3.67,greater_sydney
+SAL13423,Roselands,9864,12356,2.74,greater_sydney
+SAL13424,Rosemeadow,6183,8007,3.01,greater_sydney
+SAL13425,Rosemeath,16,26,41.17,rest_of_nsw
+SAL13426,Roseville,8238,10340,3.92,greater_sydney
+SAL13427,Roseville Chase,1287,1618,1.26,greater_sydney
+SAL13428,Rosewood (Port Macquarie-Hastings - NSW),174,221,12.79,rest_of_nsw
+SAL13429,Rosewood (Snowy Valleys - NSW),160,218,149.86,rest_of_nsw
+SAL13430,Roslyn,78,95,147.29,rest_of_nsw
+SAL13431,Rossglen,38,50,4.45,rest_of_nsw
+SAL13433,Rossi,65,117,70.83,rest_of_nsw
+SAL13434,Rossmore,1829,2241,16.35,greater_sydney
+SAL13435,Rothbury,55,55,13.87,rest_of_nsw
+SAL13436,Roto,16,33,2887.78,rest_of_nsw
+SAL13437,Rouchel,131,137,72.94,rest_of_nsw
+SAL13438,Rouchel Brook,8,22,71.82,rest_of_nsw
+SAL13439,Roughit,93,111,11.03,rest_of_nsw
+SAL13440,Round Mountain,110,148,10.64,rest_of_nsw
+SAL13441,Round Swamp,3,11,19.34,rest_of_nsw
+SAL13442,Rous,198,230,12.69,rest_of_nsw
+SAL13443,Rous Mill,147,204,9.95,rest_of_nsw
+SAL13444,Rouse Hill,8987,11349,12.82,greater_sydney
+SAL13445,Rowan,59,105,30.59,rest_of_nsw
+SAL13446,Rowena,130,172,1231.5,rest_of_nsw
+SAL13447,Rowlands Creek,61,84,27.59,rest_of_nsw
+SAL13448,Royal National Park,25,42,139.16,greater_sydney
+SAL13449,Royalla,843,1063,42.9,rest_of_nsw
+SAL13450,Rozelle,7076,8553,1.83,greater_sydney
+SAL13451,Ruby Creek,55,65,29.06,rest_of_nsw
+SAL13452,Rufus,31,41,1550.78,rest_of_nsw
+SAL13453,Rugby,55,83,206.78,rest_of_nsw
+SAL13454,Rukenvale,7,15,9.53,rest_of_nsw
+SAL13455,Run-o-Waters,495,605,9.21,rest_of_nsw
+SAL13456,Running Stream,117,120,269.64,rest_of_nsw
+SAL13457,Runnyford,15,28,46.99,rest_of_nsw
+SAL13458,Ruse,4466,5632,2.6,greater_sydney
+SAL13459,Rushcutters Bay,2214,2335,0.16,greater_sydney
+SAL13460,Rushes Creek,75,98,175.51,rest_of_nsw
+SAL13461,Rushforth,249,285,35.11,rest_of_nsw
+SAL13462,Russell Lea,4012,4920,1.0,greater_sydney
+SAL13463,Russell Vale,1215,1593,2.21,rest_of_nsw
+SAL13464,Rutherford,10242,13091,13.47,rest_of_nsw
+SAL13465,Ruthven,82,114,17.71,rest_of_nsw
+SAL13466,Ryan,49,62,63.53,rest_of_nsw
+SAL13467,Rydal,134,163,61.08,rest_of_nsw
+SAL13468,Rydalmere,5880,7274,3.83,greater_sydney
+SAL13469,Ryde,26453,31907,7.1,greater_sydney
+SAL13470,Rye Park,190,230,326.38,rest_of_nsw
+SAL13471,Ryhope,13,35,1.69,rest_of_nsw
+SAL13472,Rylstone,776,904,124.13,rest_of_nsw
+SAL13473,Sackville,188,230,5.09,greater_sydney
+SAL13474,Sackville North,293,388,13.09,greater_sydney
+SAL13475,Saddleback Mountain,43,67,6.47,rest_of_nsw
+SAL13476,Sadleir,2471,3243,0.9,greater_sydney
+SAL13477,Safety Beach,869,1103,1.36,rest_of_nsw
+SAL13478,Salamander Bay,4358,4991,8.56,rest_of_nsw
+SAL13479,Salisbury,32,50,103.77,rest_of_nsw
+SAL13480,Salisbury Plains,31,61,235.65,rest_of_nsw
+SAL13481,Sallys Flat,5,13,54.18,rest_of_nsw
+SAL13482,Salt Ash,897,1103,51.3,rest_of_nsw
+SAL13484,San Isidore,283,349,4.93,rest_of_nsw
+SAL13485,San Remo,3475,4434,2.28,greater_sydney
+SAL13486,Sancrox,475,602,25.59,rest_of_nsw
+SAL13487,Sanctuary Point,6577,7874,5.99,rest_of_nsw
+SAL13489,Sandgate,250,276,2.31,rest_of_nsw
+SAL13490,Sandigo,57,87,339.61,rest_of_nsw
+SAL13491,Sandilands,12,20,18.3,rest_of_nsw
+SAL13492,Sandon,3,9,5.65,rest_of_nsw
+SAL13493,Sandringham,1045,1275,0.5,greater_sydney
+SAL13494,Sandy Beach,2250,2913,13.47,rest_of_nsw
+SAL13495,Sandy Creek (Cobar - NSW),6,25,4813.84,rest_of_nsw
+SAL13496,Sandy Creek (Upper Hunter Shire - NSW),29,42,68.79,rest_of_nsw
+SAL13497,Sandy Crossing,3,26,2.12,rest_of_nsw
+SAL13498,Sandy Flat,60,97,172.24,rest_of_nsw
+SAL13499,Sandy Gully,13,15,10.07,rest_of_nsw
+SAL13500,Sandy Hill,28,44,175.33,rest_of_nsw
+SAL13501,Sandy Hollow,151,188,46.38,rest_of_nsw
+SAL13502,Sandy Point,490,597,0.4,greater_sydney
+SAL13504,Sans Souci,9046,10864,3.07,greater_sydney
+SAL13505,Sapphire,14,32,103.73,rest_of_nsw
+SAL13506,Sapphire Beach,2144,2660,7.83,rest_of_nsw
+SAL13507,Saratoga,3267,3982,2.37,greater_sydney
+SAL13508,Sassafras,5,18,116.45,rest_of_nsw
+SAL13509,Saumarez,68,76,26.92,rest_of_nsw
+SAL13510,Saumarez Ponds,349,416,28.42,rest_of_nsw
+SAL13511,Savernake,59,67,389.02,rest_of_nsw
+SAL13513,Sawtell,3169,3788,3.71,rest_of_nsw
+SAL13514,Sawyers Gully,446,542,33.01,rest_of_nsw
+SAL13515,Scarborough,249,325,2.08,rest_of_nsw
+SAL13517,Schofields,10924,15213,8.88,greater_sydney
+SAL13518,Scone,4688,5824,108.71,rest_of_nsw
+SAL13520,Scotland Island,566,711,0.55,greater_sydney
+SAL13521,Scotts Creek,7,25,109.06,rest_of_nsw
+SAL13522,Scotts Flat,35,43,7.35,rest_of_nsw
+SAL13523,Scotts Head,817,986,6.45,rest_of_nsw
+SAL13524,Seaforth,5703,7384,3.11,greater_sydney
+SAL13525,Seaham,812,1011,38.64,rest_of_nsw
+SAL13526,Seahampton,248,292,6.05,rest_of_nsw
+SAL13527,Seal Rocks,33,56,19.33,rest_of_nsw
+SAL13528,Sebastopol,37,56,127.48,rest_of_nsw
+SAL13529,Sedgefield,205,254,14.75,rest_of_nsw
+SAL13530,Seelands,334,376,28.42,rest_of_nsw
+SAL13531,Sefton,4953,6300,1.81,greater_sydney
+SAL13532,Segenhoe,157,219,72.32,rest_of_nsw
+SAL13533,Seven Hills,16353,20095,9.63,greater_sydney
+SAL13534,Seven Oaks,36,56,5.14,rest_of_nsw
+SAL13535,Sextonville,19,30,54.23,rest_of_nsw
+SAL13536,Shadforth,83,104,18.12,rest_of_nsw
+SAL13537,Shallow Bay,55,68,23.04,rest_of_nsw
+SAL13538,Shalvey,2569,3455,1.58,greater_sydney
+SAL13539,Shanes Park,304,384,8.75,greater_sydney
+SAL13540,Shannon Brook,152,182,64.02,rest_of_nsw
+SAL13541,Shannon Vale,104,143,156.68,rest_of_nsw
+SAL13542,Shannondale,25,76,57.68,rest_of_nsw
+SAL13543,Shannons Flat,67,87,209.27,rest_of_nsw
+SAL13544,Shark Creek,17,30,51.77,rest_of_nsw
+SAL13545,Sharps Creek,9,13,41.25,rest_of_nsw
+SAL13546,Sheedys Gully,103,136,1.62,rest_of_nsw
+SAL13547,Shell Cove,6029,7591,10.11,rest_of_nsw
+SAL13548,Shellharbour,3000,3520,2.44,rest_of_nsw
+SAL13549,Shellharbour City Centre,423,457,0.73,rest_of_nsw
+SAL13550,Shelly Beach,1109,1313,1.16,greater_sydney
+SAL13551,Sherwood (Clarence Valley - NSW),49,68,102.33,rest_of_nsw
+SAL13552,Sherwood (Kempsey - NSW),107,145,14.74,rest_of_nsw
+SAL13553,Sherwood (Kyogle - NSW),21,36,24.4,rest_of_nsw
+SAL13554,Shoal Bay,1592,1815,4.02,rest_of_nsw
+SAL13555,Shoalhaven Heads,2761,3248,3.93,rest_of_nsw
+SAL13556,Shooters Hill,14,29,108.53,rest_of_nsw
+SAL13557,Shortland,3853,4537,6.56,rest_of_nsw
+SAL13558,Silent Grove,7,11,231.67,rest_of_nsw
+SAL13559,Silverdale,3529,4543,48.42,greater_sydney
+SAL13560,Silverton,28,48,1159.79,rest_of_nsw
+SAL13561,Silverwater (Lake Macquarie - NSW),240,274,0.9,rest_of_nsw
+SAL13562,Silverwater (Parramatta - NSW),3132,3600,2.7,greater_sydney
+SAL13563,Simpkins Creek,14,28,15.43,rest_of_nsw
+SAL13564,Singleton,4256,5185,4.36,rest_of_nsw
+SAL13565,Singleton Heights,3699,4896,3.79,rest_of_nsw
+SAL13566,Singleton Military Area,564,581,137.3,rest_of_nsw
+SAL13569,Skennars Head,1057,1303,7.46,rest_of_nsw
+SAL13570,Skillion Flat,59,93,16.58,rest_of_nsw
+SAL13571,Skinners Shoot,131,130,4.9,rest_of_nsw
+SAL13572,Sleepy Hollow,87,123,11.6,rest_of_nsw
+SAL13573,Smeaton Grange,11,16,2.77,greater_sydney
+SAL13574,Smiggin Holes,15,19,0.35,rest_of_nsw
+SAL13575,Smithfield,10581,13160,8.91,greater_sydney
+SAL13576,Smiths Creek (Clarence Valley - NSW),6,20,33.67,rest_of_nsw
+SAL13577,Smiths Creek (Kyogle - NSW),47,55,29.82,rest_of_nsw
+SAL13578,Smiths Creek (Tweed - NSW),294,345,18.28,rest_of_nsw
+SAL13579,Smiths Lake,1088,1332,15.46,rest_of_nsw
+SAL13580,Smithtown,498,625,1.65,rest_of_nsw
+SAL13581,Snakes Plain,3,14,87.5,rest_of_nsw
+SAL13584,Sodwalls,86,94,92.03,rest_of_nsw
+SAL13585,Sofala,95,111,85.41,rest_of_nsw
+SAL13586,Soldiers Point,1363,1564,1.09,rest_of_nsw
+SAL13587,Somersby,953,1087,79.9,greater_sydney
+SAL13588,Somerton,222,272,216.23,rest_of_nsw
+SAL13589,South Albury,1208,1372,4.22,rest_of_nsw
+SAL13590,South Arm (Clarence Valley - NSW),160,196,17.72,rest_of_nsw
+SAL13591,South Arm (Nambucca Valley - NSW),271,311,97.37,rest_of_nsw
+SAL13592,South Ballina,9,27,3.02,rest_of_nsw
+SAL13593,South Bathurst,1283,1583,4.65,rest_of_nsw
+SAL13594,South Bowenfels,1085,1326,30.71,rest_of_nsw
+SAL13595,South Coogee,4502,5611,1.13,greater_sydney
+SAL13596,South Durras,275,319,12.19,rest_of_nsw
+SAL13597,South Golden Beach,695,887,0.93,rest_of_nsw
+SAL13598,South Grafton,4944,6288,24.93,rest_of_nsw
+SAL13599,South Granville,4386,5829,2.19,greater_sydney
+SAL13600,South Gundagai,621,781,217.81,rest_of_nsw
+SAL13601,South Gundurimba,278,355,56.31,rest_of_nsw
+SAL13602,South Guyra,325,385,1.8,rest_of_nsw
+SAL13603,South Hurstville,4319,5221,1.04,greater_sydney
+SAL13604,South Kempsey,2065,2604,66.27,rest_of_nsw
+SAL13605,South Lismore,1450,1775,7.33,rest_of_nsw
+SAL13606,South Littleton,255,317,0.45,rest_of_nsw
+SAL13607,South Maitland,370,432,1.72,rest_of_nsw
+SAL13608,South Maroota,494,613,34.86,greater_sydney
+SAL13609,South Murwillumbah,887,1064,11.32,rest_of_nsw
+SAL13610,South Nowra,2367,3165,8.62,rest_of_nsw
+SAL13611,South Pambula,384,493,8.12,rest_of_nsw
+SAL13612,South Penrith,9530,12005,5.06,greater_sydney
+SAL13613,South Tamworth,5327,6621,3.79,rest_of_nsw
+SAL13614,South Turramurra,2479,3208,3.06,greater_sydney
+SAL13615,South Wentworthville,5482,6913,1.81,greater_sydney
+SAL13616,South West Rocks,4403,5058,13.68,rest_of_nsw
+SAL13617,South Windsor,4708,5948,8.91,greater_sydney
+SAL13618,South Wolumla,152,180,92.56,rest_of_nsw
+SAL13619,Southampton,6,33,9.68,rest_of_nsw
+SAL13620,Southgate,173,198,35.14,rest_of_nsw
+SAL13621,Speers Point,2832,3400,3.06,rest_of_nsw
+SAL13622,Speewa,83,115,126.32,rest_of_nsw
+SAL13623,Spencer,252,288,32.03,greater_sydney
+SAL13624,Spicers Creek,33,55,214.34,rest_of_nsw
+SAL13625,Spicketts Creek,19,32,28.45,rest_of_nsw
+SAL13626,Splitters Creek,238,312,32.83,rest_of_nsw
+SAL13627,Spring Creek,110,131,15.52,rest_of_nsw
+SAL13628,Spring Farm,7019,9868,6.36,greater_sydney
+SAL13629,Spring Flat,247,345,61.11,rest_of_nsw
+SAL13630,Spring Grove,419,532,36.6,rest_of_nsw
+SAL13631,Spring Hill (Orange - NSW),403,526,27.99,rest_of_nsw
+SAL13632,Spring Hill (Wollongong - NSW),66,92,3.52,rest_of_nsw
+SAL13633,Spring Mountain,12,20,63.71,rest_of_nsw
+SAL13634,Spring Plains,44,73,536.63,rest_of_nsw
+SAL13635,Spring Ridge,205,266,515.18,rest_of_nsw
+SAL13636,Spring Terrace,105,123,24.06,rest_of_nsw
+SAL13637,Springdale,98,126,133.63,rest_of_nsw
+SAL13638,Springdale Heights,2090,2644,6.88,rest_of_nsw
+SAL13639,Springfield (Central Coast - NSW),3457,4310,4.59,greater_sydney
+SAL13640,Springfield (Snowy Monaro Regional - NSW),13,34,199.22,rest_of_nsw
+SAL13641,Springrange,392,498,105.94,rest_of_nsw
+SAL13642,Springside,248,303,60.27,rest_of_nsw
+SAL13643,Springvale,1407,1851,16.36,rest_of_nsw
+SAL13644,Springwood,7046,8423,19.4,greater_sydney
+SAL13645,St Albans,136,161,107.43,greater_sydney
+SAL13646,St Andrews,4553,5785,2.08,greater_sydney
+SAL13647,St Clair (Penrith - NSW),15781,19942,7.2,greater_sydney
+SAL13649,St Fillans,207,259,20.66,rest_of_nsw
+SAL13651,St Georges Basin,2754,3215,45.03,rest_of_nsw
+SAL13652,St Helens Park,5087,6647,5.16,greater_sydney
+SAL13653,St Huberts Island,960,1080,0.54,greater_sydney
+SAL13654,St Ives,14585,18384,14.26,greater_sydney
+SAL13655,St Ives Chase,2514,3283,3.48,greater_sydney
+SAL13656,St Johns Park,5293,6302,1.98,greater_sydney
+SAL13657,St Leonards,6420,7212,0.8,greater_sydney
+SAL13658,St Marys,10440,13256,9.7,greater_sydney
+SAL13659,St Peters,3135,3629,1.73,greater_sydney
+SAL13660,Stanborough,63,85,96.64,rest_of_nsw
+SAL13661,Stanbridge,153,204,73.03,rest_of_nsw
+SAL13662,Stanford Merthyr,477,575,0.74,rest_of_nsw
+SAL13663,Stanhope,130,162,38.58,rest_of_nsw
+SAL13664,Stanhope Gardens,7211,9349,2.84,greater_sydney
+SAL13665,Stanmore,6637,7619,1.22,greater_sydney
+SAL13666,Stannifer,56,75,73.61,rest_of_nsw
+SAL13667,Stannum,41,56,74.49,rest_of_nsw
+SAL13668,Stanwell Park,1272,1532,3.04,rest_of_nsw
+SAL13669,Stanwell Tops,403,517,4.69,rest_of_nsw
+SAL13670,State Mine Gully,4,10,18.49,rest_of_nsw
+SAL13672,Steeple Flat,14,25,113.94,rest_of_nsw
+SAL13673,Stewarts Brook,16,24,122.6,rest_of_nsw
+SAL13674,Stewarts River,101,126,13.85,rest_of_nsw
+SAL13675,Stockinbingal,292,347,262.37,rest_of_nsw
+SAL13676,Stockrington,47,92,18.28,rest_of_nsw
+SAL13677,Stockton,3430,4046,3.68,rest_of_nsw
+SAL13678,Stockyard Creek,42,55,47.36,rest_of_nsw
+SAL13679,Stokers Siding,548,692,31.28,rest_of_nsw
+SAL13680,Stonehenge,119,136,74.01,rest_of_nsw
+SAL13681,Stonequarry,13,34,30.96,rest_of_nsw
+SAL13682,Stony Chute,128,156,21.02,rest_of_nsw
+SAL13683,Stony Creek (Bega Valley - NSW),128,151,27.9,rest_of_nsw
+SAL13684,Stony Creek (Mid-Western Regional - NSW),34,65,22.0,rest_of_nsw
+SAL13685,Stony Crossing,6,27,119.43,rest_of_nsw
+SAL13687,Stratford,123,161,36.69,rest_of_nsw
+SAL13688,Strathcedar,53,88,17.89,rest_of_nsw
+SAL13689,Stratheden,183,220,47.19,rest_of_nsw
+SAL13690,Strathfield,23005,25915,6.55,greater_sydney
+SAL13691,Strathfield South,3008,3636,2.51,greater_sydney
+SAL13692,Stroud,812,988,176.94,rest_of_nsw
+SAL13693,Stroud Hill,20,31,15.51,rest_of_nsw
+SAL13694,Stroud Road,198,242,57.24,rest_of_nsw
+SAL13695,Stuart Town,219,241,142.81,rest_of_nsw
+SAL13696,Stuarts Point,643,766,16.8,rest_of_nsw
+SAL13697,Stubbo,200,270,124.21,rest_of_nsw
+SAL13698,Stud Park,31,54,118.1,rest_of_nsw
+SAL13699,Suffolk Park,3529,4222,4.16,rest_of_nsw
+SAL13700,Sugarloaf,33,65,34.81,rest_of_nsw
+SAL13701,Summer Hill (Dungog - NSW),93,128,44.99,rest_of_nsw
+SAL13702,Summer Hill (Inner West - NSW),6287,7288,1.2,greater_sydney
+SAL13703,Summer Hill Creek,176,234,18.11,rest_of_nsw
+SAL13704,Summer Island,83,93,13.31,rest_of_nsw
+SAL13705,Summerland Point,2274,2708,3.06,greater_sydney
+SAL13706,Sun Valley,204,234,2.29,greater_sydney
+SAL13707,Sunny Corner,84,94,43.65,rest_of_nsw
+SAL13708,Sunset Strip,33,42,3.68,rest_of_nsw
+SAL13709,Sunshine,390,475,0.76,rest_of_nsw
+SAL13710,Sunshine Bay,1249,1439,1.33,rest_of_nsw
+SAL13711,Suntop,22,61,115.83,rest_of_nsw
+SAL13712,Surf Beach,1645,1934,4.36,rest_of_nsw
+SAL13713,Surfside,1184,1456,2.77,rest_of_nsw
+SAL13714,Surry Hills,14927,15828,1.32,greater_sydney
+SAL13715,Sussex Inlet,3490,3888,36.96,rest_of_nsw
+SAL13716,Sutherland,9788,11570,3.57,greater_sydney
+SAL13717,Sutton,1339,1556,144.81,rest_of_nsw
+SAL13718,Sutton Forest,417,504,106.41,rest_of_nsw
+SAL13719,Swan Bay (Port Stephens - NSW),271,310,31.64,rest_of_nsw
+SAL13720,Swan Bay (Richmond Valley - NSW),271,357,38.51,rest_of_nsw
+SAL13721,Swan Creek,92,106,9.15,rest_of_nsw
+SAL13722,Swan Vale,19,35,94.59,rest_of_nsw
+SAL13723,Swanbrook,4,9,33.96,rest_of_nsw
+SAL13724,Swanhaven,180,196,2.13,rest_of_nsw
+SAL13726,Swansea,4345,5044,4.37,rest_of_nsw
+SAL13727,Swansea Heads,505,609,0.78,rest_of_nsw
+SAL13728,Sweetmans Creek,36,44,10.59,rest_of_nsw
+SAL13729,Sydenham,986,1100,0.27,greater_sydney
+SAL13730,Sydney,15813,16667,2.94,greater_sydney
+SAL13731,Sydney Olympic Park,4244,4848,6.64,greater_sydney
+SAL13732,Sylvania,8898,10749,3.36,greater_sydney
+SAL13733,Sylvania Waters,2647,3200,1.06,greater_sydney
+SAL13734,Tabbil Creek,4,53,17.33,rest_of_nsw
+SAL13735,Tabbimoble,11,33,153.77,rest_of_nsw
+SAL13736,Tabbita,50,76,453.77,rest_of_nsw
+SAL13737,Table Top,1162,1516,175.33,rest_of_nsw
+SAL13738,Tabulam,457,508,356.35,rest_of_nsw
+SAL13739,Tacoma,472,615,2.18,greater_sydney
+SAL13740,Tacoma South,232,257,1.48,greater_sydney
+SAL13741,Tahlee,25,28,3.0,rest_of_nsw
+SAL13742,Tahmoor,4442,5777,16.98,greater_sydney
+SAL13743,Talarm,226,242,29.25,rest_of_nsw
+SAL13744,Talawanta,4,19,1234.24,rest_of_nsw
+SAL13745,Talbingo,191,224,88.31,rest_of_nsw
+SAL13746,Tallawang,125,165,194.52,rest_of_nsw
+SAL13747,Tallawong,4817,6570,3.64,greater_sydney
+SAL13748,Tallimba,134,185,610.94,rest_of_nsw
+SAL13749,Tallong,752,914,198.31,rest_of_nsw
+SAL13751,Tallowwood Ridge,9,25,47.59,rest_of_nsw
+SAL13752,Tallwood,43,67,34.73,rest_of_nsw
+SAL13753,Tallwoods Village,902,993,2.44,rest_of_nsw
+SAL13754,Talmalmo,37,44,263.11,rest_of_nsw
+SAL13755,Talofa,80,103,5.42,rest_of_nsw
+SAL13756,Taloumbi,74,96,54.11,rest_of_nsw
+SAL13757,Tamarama,1240,1478,0.3,greater_sydney
+SAL13758,Tamban,71,94,68.11,rest_of_nsw
+SAL13759,Tambar Springs,218,273,993.46,rest_of_nsw
+SAL13760,Tambaroora,26,30,59.94,rest_of_nsw
+SAL13761,Taminda,33,57,7.67,rest_of_nsw
+SAL13762,Tamworth,159,189,1.24,rest_of_nsw
+SAL13763,Tanglewood,80,104,5.45,rest_of_nsw
+SAL13764,Tanilba Bay,2687,3237,13.03,rest_of_nsw
+SAL13765,Tanja,159,174,48.34,rest_of_nsw
+SAL13766,Tannas Mount,38,47,59.55,rest_of_nsw
+SAL13768,Tantawangalo,124,162,198.8,rest_of_nsw
+SAL13769,Tantonan,13,15,173.98,rest_of_nsw
+SAL13770,Tapitallee,536,625,18.78,rest_of_nsw
+SAL13771,Tara,24,47,89.34,rest_of_nsw
+SAL13772,Taradale,18,33,66.26,rest_of_nsw
+SAL13773,Tarago,424,510,310.34,rest_of_nsw
+SAL13774,Taralga,347,403,119.38,rest_of_nsw
+SAL13775,Tarana,133,187,139.57,rest_of_nsw
+SAL13776,Tarban,4,13,104.15,rest_of_nsw
+SAL13777,Tarbuck Bay,176,194,5.29,rest_of_nsw
+SAL13778,Tarcutta,360,425,413.11,rest_of_nsw
+SAL13779,Taree,13768,16715,47.85,rest_of_nsw
+SAL13780,Taree South,293,326,7.13,rest_of_nsw
+SAL13781,Taren Point,1665,1879,1.36,greater_sydney
+SAL13782,Tarlo,148,171,94.86,rest_of_nsw
+SAL13783,Tarraganda,298,346,12.54,rest_of_nsw
+SAL13784,Tarrawanna,1851,2184,2.51,rest_of_nsw
+SAL13785,Tarriaro,66,102,240.12,rest_of_nsw
+SAL13786,Tarro,1434,1703,5.79,rest_of_nsw
+SAL13787,Tascott,1398,1675,2.13,greater_sydney
+SAL13788,Tatham,182,225,67.87,rest_of_nsw
+SAL13789,Tathra,1364,1527,20.76,rest_of_nsw
+SAL13790,Tatton,1993,2560,1.77,rest_of_nsw
+SAL13791,Taylors Arm,89,133,18.41,rest_of_nsw
+SAL13792,Taylors Beach,113,130,5.34,rest_of_nsw
+SAL13793,Taylors Flat,38,58,186.32,rest_of_nsw
+SAL13794,Tea Gardens,3086,3288,81.55,rest_of_nsw
+SAL13795,Telarah,1902,2318,1.43,rest_of_nsw
+SAL13796,Telegraph Point,501,604,26.25,rest_of_nsw
+SAL13797,Telopea,4396,5356,1.46,greater_sydney
+SAL13798,Temagog,209,268,84.9,rest_of_nsw
+SAL13799,Temora,3875,4706,298.16,rest_of_nsw
+SAL13800,Tempe,2913,3550,1.85,greater_sydney
+SAL13802,Tenambit,2518,3088,2.21,rest_of_nsw
+SAL13803,Tenandra,51,78,566.88,rest_of_nsw
+SAL13804,Tennyson,295,379,8.7,greater_sydney
+SAL13805,Tennyson Point,1006,1247,0.45,greater_sydney
+SAL13806,Tenterden,18,41,77.44,rest_of_nsw
+SAL13807,Tenterfield,3468,4067,669.79,rest_of_nsw
+SAL13808,Teralba,2132,2654,14.25,rest_of_nsw
+SAL13809,Terania Creek,182,207,20.04,rest_of_nsw
+SAL13810,Terara,271,305,8.83,rest_of_nsw
+SAL13811,Teridgerie,9,27,243.85,rest_of_nsw
+SAL13812,Termeil,234,273,63.64,rest_of_nsw
+SAL13813,Terrabella,8,14,24.54,rest_of_nsw
+SAL13814,Terrace Creek,22,40,44.21,rest_of_nsw
+SAL13815,Terragon,55,98,14.35,rest_of_nsw
+SAL13816,Terramungamine,252,315,202.98,rest_of_nsw
+SAL13817,Terranora,2650,3365,12.13,rest_of_nsw
+SAL13819,Terrey Hills,2578,3142,8.45,greater_sydney
+SAL13820,Terrigal,10472,12730,9.06,greater_sydney
+SAL13821,Terry Hie Hie,56,76,426.45,rest_of_nsw
+SAL13822,Teven,248,306,21.82,rest_of_nsw
+SAL13823,Tewinga,61,74,7.26,rest_of_nsw
+SAL13824,Texas,13,23,183.82,rest_of_nsw
+SAL13825,Thalgarrah,137,166,354.74,rest_of_nsw
+SAL13826,Tharbogang,377,452,110.54,rest_of_nsw
+SAL13827,The Angle,65,86,22.63,rest_of_nsw
+SAL13829,The Bight,42,60,7.56,rest_of_nsw
+SAL13830,The Branch,96,130,107.15,rest_of_nsw
+SAL13831,The Brothers,22,30,119.52,rest_of_nsw
+SAL13832,The Channon,282,325,18.44,rest_of_nsw
+SAL13834,The Entrance,3740,4244,1.65,greater_sydney
+SAL13835,The Entrance North,1384,1619,1.02,greater_sydney
+SAL13838,The Gap (Wagga Wagga - NSW),55,76,145.97,rest_of_nsw
+SAL13841,The Hatch,34,44,12.78,rest_of_nsw
+SAL13842,The Hill,1866,2076,0.55,rest_of_nsw
+SAL13843,The Junction,861,994,0.37,rest_of_nsw
+SAL13844,The Lagoon,198,268,88.54,rest_of_nsw
+SAL13845,The Marra,45,76,3001.04,rest_of_nsw
+SAL13846,The Meadows,15,22,16.44,rest_of_nsw
+SAL13847,The Oaks,2345,2982,38.92,greater_sydney
+SAL13849,The Pinnacles,59,87,16.75,rest_of_nsw
+SAL13850,The Pocket,192,231,15.87,rest_of_nsw
+SAL13851,The Ponds,11518,16315,4.65,greater_sydney
+SAL13852,The Ridgeway,155,162,2.27,rest_of_nsw
+SAL13853,The Risk,12,31,20.89,rest_of_nsw
+SAL13854,The Rock,1051,1347,286.54,rest_of_nsw
+SAL13855,The Rocks (Bathurst Regional - NSW),50,70,40.43,rest_of_nsw
+SAL13856,The Rocks (Sydney - NSW),609,629,0.2,greater_sydney
+SAL13858,The Slopes,262,327,3.5,greater_sydney
+SAL13859,The Whiteman,140,158,20.53,rest_of_nsw
+SAL13860,Theresa Creek,41,72,34.89,rest_of_nsw
+SAL13861,Theresa Park,482,600,16.85,greater_sydney
+SAL13862,Thirldene,21,34,158.89,rest_of_nsw
+SAL13863,Thirlmere,4015,4986,32.83,greater_sydney
+SAL13864,Thirroul,5090,6348,4.85,rest_of_nsw
+SAL13865,Thora,239,311,73.74,rest_of_nsw
+SAL13866,Thornleigh,7032,8898,3.87,greater_sydney
+SAL13867,Thornton,8381,10690,16.61,rest_of_nsw
+SAL13868,Thredbo,376,405,348.4,rest_of_nsw
+SAL13869,Thrumster,1756,2382,13.06,rest_of_nsw
+SAL13870,Thuddungra,98,137,161.93,rest_of_nsw
+SAL13871,Thule,18,25,253.83,rest_of_nsw
+SAL13872,Thumb Creek,14,36,85.09,rest_of_nsw
+SAL13873,Thurgoona,8382,11028,35.6,rest_of_nsw
+SAL13876,Tibbuc,22,41,38.53,rest_of_nsw
+SAL13877,Tibooburra,87,95,12199.34,rest_of_nsw
+SAL13878,Tichborne,59,92,104.21,rest_of_nsw
+SAL13880,Tighes Hill,1510,1801,0.8,rest_of_nsw
+SAL13881,Tilba Tilba,83,102,22.37,rest_of_nsw
+SAL13882,Tilbuster,35,49,39.55,rest_of_nsw
+SAL13884,Tilpa,21,46,6905.88,rest_of_nsw
+SAL13885,Timbarra,25,36,144.78,rest_of_nsw
+SAL13887,Timbumburi,88,122,42.72,rest_of_nsw
+SAL13888,Timor,27,55,202.31,rest_of_nsw
+SAL13889,Tindarey,20,35,3360.5,rest_of_nsw
+SAL13890,Tinderry,54,59,272.87,rest_of_nsw
+SAL13891,Tingha,636,774,270.65,rest_of_nsw
+SAL13892,Tingira Heights,1644,2043,1.82,rest_of_nsw
+SAL13893,Tinonee,972,1202,16.48,rest_of_nsw
+SAL13895,Tintenbar,496,618,9.87,rest_of_nsw
+SAL13896,Tintinhull,338,433,18.83,rest_of_nsw
+SAL13898,Tipperary,16,34,31.93,rest_of_nsw
+SAL13899,Tiri,5,3,11.25,rest_of_nsw
+SAL13900,Tirrannaville,197,235,145.73,rest_of_nsw
+SAL13901,Titaatee Creek,20,23,12.12,rest_of_nsw
+SAL13902,Tocal,38,47,21.09,rest_of_nsw
+SAL13903,Tocumwal,2447,2862,388.52,rest_of_nsw
+SAL13905,Tolland,2660,3459,2.09,rest_of_nsw
+SAL13907,Tomago,248,269,34.93,rest_of_nsw
+SAL13908,Tomakin,1041,1233,3.88,rest_of_nsw
+SAL13911,Tomboye,43,36,83.88,rest_of_nsw
+SAL13912,Tomerong,965,1194,55.95,rest_of_nsw
+SAL13913,Tomewin,73,98,5.65,rest_of_nsw
+SAL13914,Tomingley,293,342,834.04,rest_of_nsw
+SAL13915,Tomki,62,69,10.16,rest_of_nsw
+SAL13916,Toms Creek,23,33,59.77,rest_of_nsw
+SAL13917,Tonderburine,82,112,451.63,rest_of_nsw
+SAL13918,Tongarra,124,141,22.02,rest_of_nsw
+SAL13919,Toogong,44,71,93.68,rest_of_nsw
+SAL13920,Tooleybuc,281,336,120.02,rest_of_nsw
+SAL13921,Toolijooa,83,103,8.16,rest_of_nsw
+SAL13922,Tooloom,9,14,60.34,rest_of_nsw
+SAL13923,Tooloon,29,34,498.19,rest_of_nsw
+SAL13924,Tooma,45,66,230.65,rest_of_nsw
+SAL13925,Toongabbie,12920,16177,4.73,greater_sydney
+SAL13926,Toongi,45,62,190.34,rest_of_nsw
+SAL13927,Toonumbar,20,30,101.62,rest_of_nsw
+SAL13929,Tooraweenah,220,253,509.85,rest_of_nsw
+SAL13930,Toormina,5088,6171,5.4,rest_of_nsw
+SAL13931,Toorooka,35,47,97.24,rest_of_nsw
+SAL13932,Toothdale,178,210,24.96,rest_of_nsw
+SAL13933,Tootool,42,51,119.46,rest_of_nsw
+SAL13934,Toowoon Bay,478,543,0.55,greater_sydney
+SAL13935,Topi Topi,38,53,23.94,rest_of_nsw
+SAL13936,Toronto,5092,5973,9.33,rest_of_nsw
+SAL13937,Torrington,41,77,262.67,rest_of_nsw
+SAL13938,Torryburn (Dungog - NSW),132,131,22.21,rest_of_nsw
+SAL13939,Torryburn (Uralla - NSW),20,41,150.09,rest_of_nsw
+SAL13940,Totnes Valley,20,29,46.77,rest_of_nsw
+SAL13941,Tottenham,390,451,1621.62,rest_of_nsw
+SAL13943,Toukley,3835,4557,3.68,greater_sydney
+SAL13945,Towamba,204,249,132.27,rest_of_nsw
+SAL13946,Townsend,774,991,3.22,rest_of_nsw
+SAL13947,Towradgi,2741,3241,1.43,rest_of_nsw
+SAL13948,Towrang,128,161,55.05,rest_of_nsw
+SAL13950,Trangie,886,1073,1027.97,rest_of_nsw
+SAL13951,Tregeagle,360,428,20.63,rest_of_nsw
+SAL13952,Tregear,2747,3700,1.64,greater_sydney
+SAL13953,Trenayr,70,71,10.88,rest_of_nsw
+SAL13954,Trentham Cliffs,55,85,13.79,rest_of_nsw
+SAL13955,Trewilga,15,24,6.51,rest_of_nsw
+SAL13956,Triamble,4,12,254.37,rest_of_nsw
+SAL13957,Triangle Flat,42,62,145.83,rest_of_nsw
+SAL13958,Trundle,471,568,879.05,rest_of_nsw
+SAL13959,Trungley Hall,54,80,152.3,rest_of_nsw
+SAL13960,Trunkey Creek,87,118,67.93,rest_of_nsw
+SAL13961,Tubbamurra,4,19,52.98,rest_of_nsw
+SAL13962,Tubbul,59,63,134.37,rest_of_nsw
+SAL13963,Tucabia,312,354,35.06,rest_of_nsw
+SAL13964,Tucki Tucki,91,128,17.43,rest_of_nsw
+SAL13965,Tuckombil,249,285,8.82,rest_of_nsw
+SAL13966,Tuckurimba,80,112,15.69,rest_of_nsw
+SAL13967,Tuena,89,81,231.79,rest_of_nsw
+SAL13968,Tuggerah,749,925,9.33,greater_sydney
+SAL13969,Tuggerawong,1023,1285,1.49,greater_sydney
+SAL13970,Tugrabakh,50,81,33.17,rest_of_nsw
+SAL13971,Tullakool,42,68,297.78,rest_of_nsw
+SAL13972,Tullamore,298,369,1358.13,rest_of_nsw
+SAL13974,Tullera,223,271,15.55,rest_of_nsw
+SAL13975,Tullibigeal,201,263,1095.6,rest_of_nsw
+SAL13976,Tullimbar,1370,1840,4.63,rest_of_nsw
+SAL13977,Tulloona,45,59,363.16,rest_of_nsw
+SAL13978,Tullymorgan,89,106,58.51,rest_of_nsw
+SAL13979,Tumbarumba,1583,1915,231.7,rest_of_nsw
+SAL13980,Tumbi Umbi,4405,5369,13.11,greater_sydney
+SAL13981,Tumblong,171,225,129.04,rest_of_nsw
+SAL13982,Tumbulgum,343,454,8.55,rest_of_nsw
+SAL13983,Tumorrama,5,20,195.2,rest_of_nsw
+SAL13984,Tumut,5333,6613,29.51,rest_of_nsw
+SAL13985,Tumut Plains,35,70,9.19,rest_of_nsw
+SAL13986,Tuncester,35,51,10.95,rest_of_nsw
+SAL13987,Tuncurry,5776,6376,15.67,rest_of_nsw
+SAL13988,Tunglebung,14,42,48.49,rest_of_nsw
+SAL13989,Tuntable Creek,161,215,19.19,rest_of_nsw
+SAL13990,Tuppal,14,19,92.02,rest_of_nsw
+SAL13991,Tura Beach,2992,3405,7.01,rest_of_nsw
+SAL13992,Turill,75,100,407.7,rest_of_nsw
+SAL13993,Turlinjah,141,144,13.31,rest_of_nsw
+SAL13994,Turners Flat,147,169,25.11,rest_of_nsw
+SAL13995,Turondale,91,103,84.04,rest_of_nsw
+SAL13996,Tuross,8,23,106.76,rest_of_nsw
+SAL13997,Tuross Head,2146,2353,15.85,rest_of_nsw
+SAL13998,Turramurra,10406,12850,6.0,greater_sydney
+SAL13999,Turrawan,64,83,84.29,rest_of_nsw
+SAL14000,Turrella,2238,2673,0.64,greater_sydney
+SAL14001,Turvey Park,2874,3572,3.75,rest_of_nsw
+SAL14002,Tweed Heads,8184,9176,3.76,rest_of_nsw
+SAL14003,Tweed Heads South,6857,7941,8.3,rest_of_nsw
+SAL14004,Tweed Heads West,5298,6176,9.97,rest_of_nsw
+SAL14005,Twelve Mile,11,25,175.36,rest_of_nsw
+SAL14006,Twelve Mile Creek,139,159,22.67,rest_of_nsw
+SAL14009,Twin Rivers,38,38,288.82,rest_of_nsw
+SAL14010,Two Mile Flat,46,59,18.62,rest_of_nsw
+SAL14011,Tyagarah,163,194,17.74,rest_of_nsw
+SAL14012,Tyalgum,416,521,30.83,rest_of_nsw
+SAL14013,Tyalgum Creek,119,129,31.58,rest_of_nsw
+SAL14014,Tygalgah,85,116,18.45,rest_of_nsw
+SAL14015,Tyndale,150,190,42.02,rest_of_nsw
+SAL14016,Tyringham,91,109,84.02,rest_of_nsw
+SAL14017,Uarbry,20,38,172.55,rest_of_nsw
+SAL14018,Uki,571,685,16.34,rest_of_nsw
+SAL14019,Ulamambri,138,189,328.21,rest_of_nsw
+SAL14020,Ulan,66,81,295.1,rest_of_nsw
+SAL14021,Ulladulla,6162,7262,13.55,rest_of_nsw
+SAL14022,Ulmarra,612,749,60.33,rest_of_nsw
+SAL14023,Ulong,176,215,34.66,rest_of_nsw
+SAL14024,Ultimo,6927,7410,0.56,greater_sydney
+SAL14025,Umina Beach,14228,17372,6.99,greater_sydney
+SAL14026,Unanderra,4544,5476,6.5,rest_of_nsw
+SAL14027,Underbank,8,16,50.69,rest_of_nsw
+SAL14028,Undercliffe,12,27,39.83,rest_of_nsw
+SAL14029,Ungarie,344,396,858.11,rest_of_nsw
+SAL14030,Unumgar,6,20,42.34,rest_of_nsw
+SAL14032,Upper Bingara,9,21,85.32,rest_of_nsw
+SAL14033,Upper Burringbar,246,289,18.08,rest_of_nsw
+SAL14035,Upper Colo,43,48,55.72,greater_sydney
+SAL14036,Upper Coopers Creek,39,78,7.5,rest_of_nsw
+SAL14037,Upper Copmanhurst,84,99,23.25,rest_of_nsw
+SAL14038,Upper Corindi,135,158,64.42,rest_of_nsw
+SAL14039,Upper Crystal Creek,188,212,23.74,rest_of_nsw
+SAL14040,Upper Dartbrook,107,152,224.39,rest_of_nsw
+SAL14042,Upper Duroby,107,118,5.56,rest_of_nsw
+SAL14043,Upper Eden Creek,42,45,52.37,rest_of_nsw
+SAL14044,Upper Fine Flower,37,46,197.55,rest_of_nsw
+SAL14046,Upper Horseshoe Creek,86,118,42.7,rest_of_nsw
+SAL14047,Upper Horton,126,138,595.36,rest_of_nsw
+SAL14048,Upper Kangaroo River,147,151,35.18,rest_of_nsw
+SAL14050,Upper Karuah River,5,3,180.89,rest_of_nsw
+SAL14051,Upper Lansdowne,446,533,84.44,rest_of_nsw
+SAL14052,Upper Macdonald,36,42,55.61,greater_sydney
+SAL14053,Upper Main Arm,237,283,16.8,rest_of_nsw
+SAL14055,Upper Manilla,84,105,187.49,rest_of_nsw
+SAL14056,Upper Mongogarie,22,24,97.7,rest_of_nsw
+SAL14057,Upper Myall,22,38,53.26,rest_of_nsw
+SAL14058,Upper Nile,4,12,221.44,rest_of_nsw
+SAL14059,Upper Orara,701,863,110.03,rest_of_nsw
+SAL14060,Upper Pappinbarra,36,48,99.03,rest_of_nsw
+SAL14061,Upper Rollands Plains,115,150,71.76,rest_of_nsw
+SAL14062,Upper Rouchel,59,73,247.98,rest_of_nsw
+SAL14063,Upper Taylors Arm,102,126,40.38,rest_of_nsw
+SAL14064,Upper Tooloom,42,57,251.68,rest_of_nsw
+SAL14065,Upper Turon,6,13,44.47,rest_of_nsw
+SAL14066,Upper Wilsons Creek,76,79,9.33,rest_of_nsw
+SAL14067,Upsalls Creek,99,116,13.62,rest_of_nsw
+SAL14068,Uralba,221,266,11.63,rest_of_nsw
+SAL14069,Uralla,2231,2728,193.52,rest_of_nsw
+SAL14070,Urana,293,329,1073.4,rest_of_nsw
+SAL14071,Urangeline,8,31,152.01,rest_of_nsw
+SAL14072,Urangeline East,33,37,97.5,rest_of_nsw
+SAL14073,Uranquinty,704,910,132.4,rest_of_nsw
+SAL14075,Urbenville,277,331,182.71,rest_of_nsw
+SAL14076,Uriarra,15,31,205.46,rest_of_nsw
+SAL14077,Urila,85,110,40.74,rest_of_nsw
+SAL14078,Urliup,174,193,15.43,rest_of_nsw
+SAL14079,Urunga,2755,3185,48.51,rest_of_nsw
+SAL14080,Utungun,148,194,27.75,rest_of_nsw
+SAL14081,Vacy,564,719,65.45,rest_of_nsw
+SAL14082,Vale Of Clwydd,366,465,2.16,rest_of_nsw
+SAL14083,Valentine,4657,5773,4.91,rest_of_nsw
+SAL14084,Valery,34,53,33.91,rest_of_nsw
+SAL14085,Valla,874,1052,80.68,rest_of_nsw
+SAL14086,Valla Beach,1236,1455,3.33,rest_of_nsw
+SAL14087,Valley Heights,981,1188,2.18,greater_sydney
+SAL14088,Varroville,99,134,7.27,greater_sydney
+SAL14089,Vaucluse,7702,9510,3.11,greater_sydney
+SAL14090,Verges Creek,262,298,23.0,rest_of_nsw
+SAL14091,Verona,244,286,65.69,rest_of_nsw
+SAL14092,Villawood,5616,7051,3.93,greater_sydney
+SAL14093,Vincentia,3256,3870,13.28,rest_of_nsw
+SAL14094,Vineyard,976,1143,10.62,greater_sydney
+SAL14096,Vittoria,38,59,77.03,rest_of_nsw
+SAL14097,Voyager Point,1339,1678,1.73,greater_sydney
+SAL14098,Wadalba,3086,4204,3.82,greater_sydney
+SAL14100,Wadeville,141,177,12.97,rest_of_nsw
+SAL14101,Wagga Wagga,6291,7198,8.85,rest_of_nsw
+SAL14102,Wagstaffe,193,240,0.4,greater_sydney
+SAL14103,Wahroonga,14519,17853,9.75,greater_sydney
+SAL14104,Waitara,6182,7837,0.76,greater_sydney
+SAL14105,Waitui,76,89,15.62,rest_of_nsw
+SAL14106,Wakefield,106,144,18.12,rest_of_nsw
+SAL14107,Wakeley,4036,4893,1.63,greater_sydney
+SAL14108,Wakool,207,262,301.11,rest_of_nsw
+SAL14109,Walang,78,109,26.2,rest_of_nsw
+SAL14110,Walbundrie,122,156,231.09,rest_of_nsw
+SAL14111,Walcha,2054,2475,3239.09,rest_of_nsw
+SAL14112,Walcha Road,56,72,116.67,rest_of_nsw
+SAL14113,Waldegrave,14,33,10.15,rest_of_nsw
+SAL14114,Walgett,1384,1824,6565.98,rest_of_nsw
+SAL14115,Walla Walla,659,811,279.86,rest_of_nsw
+SAL14116,Wallabadah,321,382,378.24,rest_of_nsw
+SAL14117,Wallabi Point,731,938,4.22,rest_of_nsw
+SAL14119,Wallacia,1367,1711,25.53,greater_sydney
+SAL14120,Wallaga Lake,543,587,12.27,rest_of_nsw
+SAL14121,Wallagoot,469,597,37.44,rest_of_nsw
+SAL14122,Wallalong,808,1049,14.41,rest_of_nsw
+SAL14123,Wallamore,59,84,22.42,rest_of_nsw
+SAL14124,Wallanbah,52,70,38.72,rest_of_nsw
+SAL14125,Wallangra,55,93,396.6,rest_of_nsw
+SAL14126,Wallanthery,34,50,1179.03,rest_of_nsw
+SAL14127,Wallarah,280,344,6.59,greater_sydney
+SAL14129,Wallarobba,136,174,49.55,rest_of_nsw
+SAL14130,Wallaroo,466,576,91.06,rest_of_nsw
+SAL14131,Wallendbeen,252,299,218.05,rest_of_nsw
+SAL14132,Wallerawang,1575,2019,67.07,rest_of_nsw
+SAL14133,Walleroobie,27,53,230.82,rest_of_nsw
+SAL14136,Wallsend,11162,13244,11.21,rest_of_nsw
+SAL14137,Walmer,33,52,119.91,rest_of_nsw
+SAL14138,Wamban,97,120,190.74,rest_of_nsw
+SAL14139,Wambangalang,39,68,273.85,rest_of_nsw
+SAL14140,Wamberal,5555,6991,8.77,greater_sydney
+SAL14141,Wamboin,1470,1805,86.53,rest_of_nsw
+SAL14142,Wambool,27,38,21.99,rest_of_nsw
+SAL14143,Wambrook,25,48,82.05,rest_of_nsw
+SAL14144,Wanaaring,49,81,19852.41,rest_of_nsw
+SAL14145,Wandandian,278,359,17.07,rest_of_nsw
+SAL14146,Wandella,113,141,61.75,rest_of_nsw
+SAL14147,Wandera,14,15,4.7,rest_of_nsw
+SAL14148,Wandook,21,36,74.25,rest_of_nsw
+SAL14149,Wandsworth,106,107,341.75,rest_of_nsw
+SAL14150,Wang Wauk,84,98,31.97,rest_of_nsw
+SAL14151,Wanganella,52,61,1504.27,rest_of_nsw
+SAL14152,Wanganui,33,51,2.5,rest_of_nsw
+SAL14153,Wangi Wangi,2508,2920,3.66,rest_of_nsw
+SAL14154,Wantabadgery,149,183,244.17,rest_of_nsw
+SAL14155,Wantagong,55,76,335.2,rest_of_nsw
+SAL14156,Wantiool,22,49,76.17,rest_of_nsw
+SAL14157,Wapengo,57,93,74.57,rest_of_nsw
+SAL14158,Warabrook,1691,1982,1.5,rest_of_nsw
+SAL14159,Waratah,4319,4927,1.91,rest_of_nsw
+SAL14160,Waratah West,2704,3142,1.57,rest_of_nsw
+SAL14161,Warburn,40,62,146.49,rest_of_nsw
+SAL14162,Wardell,703,830,32.35,rest_of_nsw
+SAL14163,Wardrop Valley,67,80,8.85,rest_of_nsw
+SAL14164,Wards Mistake,14,27,179.8,rest_of_nsw
+SAL14165,Wards River,165,178,90.82,rest_of_nsw
+SAL14166,Wareemba,1248,1519,0.32,greater_sydney
+SAL14167,Warialda,1241,1480,1196.86,rest_of_nsw
+SAL14168,Warialda Rail,130,182,164.0,rest_of_nsw
+SAL14169,Warilla,5191,6226,2.48,rest_of_nsw
+SAL14170,Warkworth,24,42,137.35,rest_of_nsw
+SAL14171,Warners Bay,6914,8237,5.49,rest_of_nsw
+SAL14172,Warnervale,553,701,12.73,greater_sydney
+SAL14173,Warrabah,6,5,203.39,rest_of_nsw
+SAL14174,Warraderry,65,89,323.58,rest_of_nsw
+SAL14175,Warragai Creek,58,84,18.47,rest_of_nsw
+SAL14176,Warragamba,961,1202,5.15,greater_sydney
+SAL14177,Warragoon,64,98,170.66,rest_of_nsw
+SAL14178,Warrah,28,46,55.33,rest_of_nsw
+SAL14179,Warrah Creek,48,78,130.9,rest_of_nsw
+SAL14180,Warrah Ridge,59,84,217.5,rest_of_nsw
+SAL14181,Warral,355,445,51.86,rest_of_nsw
+SAL14182,Warranulla,13,46,41.15,rest_of_nsw
+SAL14183,Warrawee,2602,3170,1.34,greater_sydney
+SAL14184,Warrawidgee,63,110,440.99,rest_of_nsw
+SAL14185,Warrawong,3787,4659,2.63,rest_of_nsw
+SAL14186,Warrazambil Creek,17,19,14.26,rest_of_nsw
+SAL14187,Warregah Island,18,30,4.63,rest_of_nsw
+SAL14188,Warrell Creek,222,265,14.45,rest_of_nsw
+SAL14189,Warren,1026,1272,239.2,rest_of_nsw
+SAL14190,Warri,94,144,58.03,rest_of_nsw
+SAL14191,Warriewood,6562,8379,4.14,greater_sydney
+SAL14192,Warrimoo,1942,2452,8.58,greater_sydney
+SAL14193,Warroo,83,123,301.06,rest_of_nsw
+SAL14195,Warwick Farm,5000,6135,4.61,greater_sydney
+SAL14197,Washpool (Mid-Coast - NSW),20,38,8.77,rest_of_nsw
+SAL14198,Watagan,13,37,23.23,rest_of_nsw
+SAL14199,Watanobbi,3142,3980,1.74,greater_sydney
+SAL14200,Waterfall,420,522,17.58,greater_sydney
+SAL14201,Waterloo,15113,16379,1.13,greater_sydney
+SAL14202,Watersleigh,21,40,2.72,rest_of_nsw
+SAL14203,Waterview,75,90,6.65,rest_of_nsw
+SAL14204,Waterview Heights,1146,1364,58.33,rest_of_nsw
+SAL14205,Watsons Bay,740,883,0.61,greater_sydney
+SAL14206,Watsons Creek,67,94,241.58,rest_of_nsw
+SAL14207,Wattamolla,49,71,16.24,rest_of_nsw
+SAL14208,Wattamondara,177,214,68.79,rest_of_nsw
+SAL14209,Wattle Flat,221,270,58.42,rest_of_nsw
+SAL14210,Wattle Grove,6850,8886,2.59,greater_sydney
+SAL14211,Wattle Ponds,927,1193,14.92,rest_of_nsw
+SAL14213,Watton,42,63,12.47,rest_of_nsw
+SAL14214,Wauchope,5304,6589,17.8,rest_of_nsw
+SAL14216,Waukivory,94,108,82.72,rest_of_nsw
+SAL14217,Waverley,3480,4216,0.6,greater_sydney
+SAL14218,Waverly,54,77,212.79,rest_of_nsw
+SAL14219,Waverton,2612,2981,0.7,greater_sydney
+SAL14220,Way Way,212,265,46.37,rest_of_nsw
+SAL14221,Wayo,109,125,73.79,rest_of_nsw
+SAL14222,Weabonga,44,43,176.04,rest_of_nsw
+SAL14223,Wean,15,34,220.72,rest_of_nsw
+SAL14224,Webbers Creek,6,28,35.08,rest_of_nsw
+SAL14225,Webbs Creek,44,55,112.58,greater_sydney
+SAL14226,Wedderburn,534,665,25.38,greater_sydney
+SAL14227,Wee Jasper,96,127,422.5,rest_of_nsw
+SAL14228,Wee Waa,1576,2034,934.82,rest_of_nsw
+SAL14229,Weedallion,3,29,62.3,rest_of_nsw
+SAL14230,Weemelah,65,86,579.29,rest_of_nsw
+SAL14231,Weetaliba,37,67,222.84,rest_of_nsw
+SAL14232,Weethalle,232,268,873.24,rest_of_nsw
+SAL14233,Weilmoringle,56,72,2373.23,rest_of_nsw
+SAL14234,Weismantels,22,26,16.9,rest_of_nsw
+SAL14235,Welaregang,20,32,76.87,rest_of_nsw
+SAL14236,Welby,626,764,1.9,rest_of_nsw
+SAL14237,Wellingrove,78,95,366.36,rest_of_nsw
+SAL14238,Wellington,3262,4096,15.92,rest_of_nsw
+SAL14239,Wellington Vale,15,27,91.2,rest_of_nsw
+SAL14240,Wells Crossing,165,212,27.72,rest_of_nsw
+SAL14241,Wendoree Park,75,131,2.09,greater_sydney
+SAL14242,Wentworth,1374,1577,1636.71,rest_of_nsw
+SAL14243,Wentworth Falls,5354,6428,21.04,greater_sydney
+SAL14244,Wentworth Point,10906,12703,0.57,greater_sydney
+SAL14245,Wentworthville,12141,15098,3.12,greater_sydney
+SAL14246,Werai,83,98,24.31,rest_of_nsw
+SAL14247,Wereboldera,6,9,56.75,rest_of_nsw
+SAL14248,Wermatong,36,51,34.56,rest_of_nsw
+SAL14249,Werombi,758,941,32.05,greater_sydney
+SAL14250,Werri Beach,432,510,0.5,rest_of_nsw
+SAL14252,Werrington,4104,5328,4.51,greater_sydney
+SAL14253,Werrington County,2965,3698,2.09,greater_sydney
+SAL14254,Werrington Downs,2514,3221,1.11,greater_sydney
+SAL14255,Werris Creek,1234,1478,227.91,rest_of_nsw
+SAL14256,West Albury,3224,3872,5.41,rest_of_nsw
+SAL14257,West Ballina,2770,3230,9.28,rest_of_nsw
+SAL14258,West Bathurst,2926,3634,2.89,rest_of_nsw
+SAL14259,West Bungawalbin,35,54,66.74,rest_of_nsw
+SAL14260,West Coraki,69,98,49.37,rest_of_nsw
+SAL14261,West Gosford,1407,1602,4.78,greater_sydney
+SAL14262,West Haven,1027,1139,1.63,rest_of_nsw
+SAL14263,West Hoxton,7931,10152,6.71,greater_sydney
+SAL14264,West Kempsey,4022,5073,9.42,rest_of_nsw
+SAL14265,West Nowra,1179,1504,3.57,rest_of_nsw
+SAL14266,West Pennant Hills,13592,16620,9.29,greater_sydney
+SAL14267,West Pymble,4245,5441,3.68,greater_sydney
+SAL14268,West Ryde,10965,13171,3.57,greater_sydney
+SAL14269,West Tamworth,4349,5471,6.25,rest_of_nsw
+SAL14270,West Wallsend,2387,2981,17.49,rest_of_nsw
+SAL14271,West Wiangaree,119,131,24.03,rest_of_nsw
+SAL14272,West Wollongong,4262,5223,2.07,rest_of_nsw
+SAL14273,West Wyalong,2437,3037,801.36,rest_of_nsw
+SAL14274,Westbrook,139,151,93.73,rest_of_nsw
+SAL14276,Westdale (Tamworth Regional - NSW),2147,2963,51.96,rest_of_nsw
+SAL14277,Westleigh,3621,4501,3.82,greater_sydney
+SAL14278,Westmead,13097,16555,2.93,greater_sydney
+SAL14279,Weston,3214,4088,5.45,rest_of_nsw
+SAL14281,Wetherill Park,5235,6412,11.21,greater_sydney
+SAL14283,Whalan,4461,5929,2.43,greater_sydney
+SAL14284,Whale Beach,281,315,0.5,greater_sydney
+SAL14285,Wheeler Heights,2508,3232,0.85,greater_sydney
+SAL14286,Wheeny Creek,49,74,55.43,greater_sydney
+SAL14287,Wheeo,58,68,83.64,rest_of_nsw
+SAL14288,Wherrol Flat,287,329,142.1,rest_of_nsw
+SAL14289,Whian Whian,137,179,62.55,rest_of_nsw
+SAL14290,Whiporie,101,114,111.8,rest_of_nsw
+SAL14291,White Cliffs,136,156,11676.98,rest_of_nsw
+SAL14292,White Rock,644,807,19.07,rest_of_nsw
+SAL14293,Whitebridge,2340,2900,5.28,rest_of_nsw
+SAL14294,Whiteman Creek,161,158,30.61,rest_of_nsw
+SAL14295,Whitlow,25,51,258.46,rest_of_nsw
+SAL14296,Whittingham,312,421,40.21,rest_of_nsw
+SAL14297,Whitton,384,523,228.07,rest_of_nsw
+SAL14298,Whoota,51,73,6.77,rest_of_nsw
+SAL14299,Wiagdon,24,35,64.32,rest_of_nsw
+SAL14300,Wiangaree,137,161,13.21,rest_of_nsw
+SAL14301,Wiarborough,13,18,212.66,rest_of_nsw
+SAL14302,Wickham,1487,1637,0.73,rest_of_nsw
+SAL14303,Widden,81,87,590.72,rest_of_nsw
+SAL14304,Widgelli,61,91,84.17,rest_of_nsw
+SAL14305,Wilberforce,2360,2957,32.1,greater_sydney
+SAL14306,Wilbetree,19,35,42.37,rest_of_nsw
+SAL14307,Wilcannia,563,735,19840.82,rest_of_nsw
+SAL14309,Wildes Meadow,215,249,35.88,rest_of_nsw
+SAL14310,Wiley Park,7663,10016,1.36,greater_sydney
+SAL14311,Willala,23,55,255.14,rest_of_nsw
+SAL14312,Willawarrin,140,183,25.37,rest_of_nsw
+SAL14313,Willbriggie,80,127,300.57,rest_of_nsw
+SAL14314,Willi Willi,24,28,151.19,rest_of_nsw
+SAL14315,Williamsdale,43,65,52.39,rest_of_nsw
+SAL14316,Williamtown,710,762,43.95,rest_of_nsw
+SAL14317,Willigobung,56,63,31.37,rest_of_nsw
+SAL14318,Willina,56,73,14.53,rest_of_nsw
+SAL14319,Willmot,1858,2382,0.91,greater_sydney
+SAL14320,Willoughby,5611,7124,1.63,greater_sydney
+SAL14321,Willoughby East,1402,1864,0.56,greater_sydney
+SAL14322,Willow Tree,306,327,133.15,rest_of_nsw
+SAL14323,Willow Vale (Kiama - NSW),62,73,6.75,rest_of_nsw
+SAL14324,Willow Vale (Wingecarribee - NSW),674,826,1.29,rest_of_nsw
+SAL14325,Willsons Downfall,19,31,159.29,rest_of_nsw
+SAL14328,Wilsons Creek,373,466,18.24,rest_of_nsw
+SAL14329,Wilton,2658,3767,109.14,greater_sydney
+SAL14330,Wimbledon,72,88,23.81,rest_of_nsw
+SAL14333,Windale,2657,3421,2.06,rest_of_nsw
+SAL14334,Windang,2273,2610,2.37,rest_of_nsw
+SAL14335,Windella,657,845,3.92,rest_of_nsw
+SAL14336,Windellama,367,417,313.69,rest_of_nsw
+SAL14337,Windera,218,292,3.14,rest_of_nsw
+SAL14338,Windermere,29,64,9.1,rest_of_nsw
+SAL14339,Windermere Park,591,722,0.44,rest_of_nsw
+SAL14340,Windeyer,174,187,168.67,rest_of_nsw
+SAL14341,Windowie,4,28,20.37,rest_of_nsw
+SAL14342,Windradyne,2622,3309,2.53,rest_of_nsw
+SAL14343,Windsor,1609,1915,4.13,greater_sydney
+SAL14344,Windsor Downs,1045,1183,7.58,greater_sydney
+SAL14346,Winegrove,17,28,10.95,rest_of_nsw
+SAL14347,Wingadee,17,28,837.57,rest_of_nsw
+SAL14348,Wingello,537,647,88.7,rest_of_nsw
+SAL14349,Wingen,213,277,149.42,rest_of_nsw
+SAL14350,Wingham,4417,5395,61.53,rest_of_nsw
+SAL14351,Winifred,9,44,44.96,rest_of_nsw
+SAL14352,Winmalee,5047,6388,9.06,greater_sydney
+SAL14353,Winston Hills,9564,12123,4.74,greater_sydney
+SAL14354,Winton,184,209,200.33,rest_of_nsw
+SAL14355,Wirlinga,303,395,41.0,rest_of_nsw
+SAL14357,Wirragulla,15,25,20.23,rest_of_nsw
+SAL14358,Wirrimah,24,62,33.99,rest_of_nsw
+SAL14359,Wirrimbi,112,160,6.97,rest_of_nsw
+SAL14360,Wirrinya,57,92,516.23,rest_of_nsw
+SAL14361,Wisemans Creek,82,109,62.65,rest_of_nsw
+SAL14362,Wisemans Ferry,194,233,13.47,greater_sydney
+SAL14363,Wittitrin,33,56,186.15,rest_of_nsw
+SAL14365,Wog Wog (Queanbeyan-Palerang Regional - NSW),11,15,72.26,rest_of_nsw
+SAL14367,Wolgan Valley,71,71,93.32,rest_of_nsw
+SAL14369,Wollar,33,52,177.36,rest_of_nsw
+SAL14371,Wolli Creek,9817,10654,0.66,greater_sydney
+SAL14372,Wollogorang,15,49,86.69,rest_of_nsw
+SAL14373,Wollombi,272,301,63.64,rest_of_nsw
+SAL14374,Wollomombi,86,119,382.27,rest_of_nsw
+SAL14375,Wollongbar,2608,3261,17.63,rest_of_nsw
+SAL14376,Wollongong,18672,20446,5.76,rest_of_nsw
+SAL14377,Wollstonecraft,7050,8115,1.2,greater_sydney
+SAL14378,Wollumboola,19,28,34.93,rest_of_nsw
+SAL14379,Wollun,31,44,63.98,rest_of_nsw
+SAL14380,Wolumla,630,767,30.66,rest_of_nsw
+SAL14381,Wombarra,796,944,1.63,rest_of_nsw
+SAL14382,Wombat,215,280,77.51,rest_of_nsw
+SAL14384,Wombeyan Caves,35,53,224.2,rest_of_nsw
+SAL14385,Womboota,71,90,261.87,rest_of_nsw
+SAL14387,Wonboyn,111,130,22.17,rest_of_nsw
+SAL14390,Wondalga,63,85,69.01,rest_of_nsw
+SAL14391,Wongarbon,615,814,171.32,rest_of_nsw
+SAL14392,Wongawilli,877,1213,4.4,rest_of_nsw
+SAL14393,Wongo Creek,33,47,150.98,rest_of_nsw
+SAL14394,Wongwibinda,42,62,395.59,rest_of_nsw
+SAL14395,Woodberry,2361,3024,8.39,rest_of_nsw
+SAL14396,Woodbine,2148,2780,1.61,greater_sydney
+SAL14397,Woodburn (Richmond Valley - NSW),618,743,44.8,rest_of_nsw
+SAL14398,Woodburn (Shoalhaven - NSW),49,74,34.95,rest_of_nsw
+SAL14399,Woodcroft,5461,6597,1.69,greater_sydney
+SAL14400,Woodenbong,332,390,86.3,rest_of_nsw
+SAL14401,Woodford,1624,1953,7.23,greater_sydney
+SAL14402,Woodford Island,265,306,45.93,rest_of_nsw
+SAL14403,Woodhill,72,94,9.93,rest_of_nsw
+SAL14404,Woodhouselee,4,23,36.82,rest_of_nsw
+SAL14405,Woodlands (Eurobodalla - NSW),56,59,7.33,rest_of_nsw
+SAL14406,Woodlands (Wingecarribee - NSW),260,294,60.13,rest_of_nsw
+SAL14407,Woodlawn,31,45,5.0,rest_of_nsw
+SAL14408,Woodpark,1253,1706,0.39,greater_sydney
+SAL14409,Woodrising,933,1176,0.6,rest_of_nsw
+SAL14410,Woodside,43,59,126.33,rest_of_nsw
+SAL14411,Woodsreef,37,59,368.34,rest_of_nsw
+SAL14412,Woodstock (Cowra - NSW),684,792,419.35,rest_of_nsw
+SAL14413,Woodstock (Inverell - NSW),3,16,83.04,rest_of_nsw
+SAL14414,Woodstock (Shoalhaven - NSW),199,248,19.59,rest_of_nsw
+SAL14415,Woodview,117,142,41.27,rest_of_nsw
+SAL14416,Woodville,383,440,21.44,rest_of_nsw
+SAL14418,Woolbrook,158,183,373.06,rest_of_nsw
+SAL14419,Woolgarlo,29,42,89.52,rest_of_nsw
+SAL14420,Woolgoolga,5200,6151,54.77,rest_of_nsw
+SAL14421,Wooli,459,503,31.43,rest_of_nsw
+SAL14422,Woollahra,6068,7189,1.23,greater_sydney
+SAL14423,Woollamia,572,653,12.79,rest_of_nsw
+SAL14424,Woolloomooloo,3502,3792,0.37,greater_sydney
+SAL14425,Woolners Arm,6,23,17.26,rest_of_nsw
+SAL14426,Woolomin,211,260,71.96,rest_of_nsw
+SAL14427,Woolooma,18,35,65.35,rest_of_nsw
+SAL14428,Woolooware,4235,5060,1.86,greater_sydney
+SAL14429,Wooloweyah,347,419,28.4,rest_of_nsw
+SAL14430,Woolwich,750,833,0.7,greater_sydney
+SAL14431,Woomargama,125,173,140.68,rest_of_nsw
+SAL14432,Woombah,823,965,70.55,rest_of_nsw
+SAL14433,Woongarrah,4491,5962,5.32,greater_sydney
+SAL14434,Woonona,10064,12374,6.8,rest_of_nsw
+SAL14435,Wootton,189,228,107.81,rest_of_nsw
+SAL14436,Wooyung,132,139,26.37,rest_of_nsw
+SAL14438,Woronora,1677,2043,1.88,greater_sydney
+SAL14440,Woronora Heights,2279,2781,2.6,greater_sydney
+SAL14441,Worrigee,4076,5384,16.93,rest_of_nsw
+SAL14442,Worrowing Heights,670,713,13.49,rest_of_nsw
+SAL14443,Woy Woy,9387,11072,15.98,greater_sydney
+SAL14444,Woy Woy Bay,357,423,7.71,greater_sydney
+SAL14445,Wrathall,11,17,96.55,rest_of_nsw
+SAL14446,Wrights Beach,110,137,0.59,rest_of_nsw
+SAL14447,Wrights Creek,4,15,80.36,greater_sydney
+SAL14448,Wuuluman,846,859,196.51,rest_of_nsw
+SAL14449,Wyalong,514,620,354.65,rest_of_nsw
+SAL14450,Wyan,17,34,80.18,rest_of_nsw
+SAL14451,Wyanbene,33,41,60.67,rest_of_nsw
+SAL14452,Wyangala,177,216,242.54,rest_of_nsw
+SAL14453,Wyangle,34,54,84.91,rest_of_nsw
+SAL14454,Wybong,69,100,107.82,rest_of_nsw
+SAL14456,Wyee,2496,2909,50.06,rest_of_nsw
+SAL14457,Wyee Point,963,1171,3.67,rest_of_nsw
+SAL14458,Wylie Creek,3,13,75.33,rest_of_nsw
+SAL14459,Wylies Flat,39,50,8.95,rest_of_nsw
+SAL14460,Wymah,7,30,103.5,rest_of_nsw
+SAL14461,Wyndham,359,418,129.35,rest_of_nsw
+SAL14462,Wyneden,24,42,24.44,rest_of_nsw
+SAL14463,Wyoming,8212,10111,7.14,greater_sydney
+SAL14464,Wyong,3855,4530,11.43,greater_sydney
+SAL14465,Wyong Creek,408,476,27.08,greater_sydney
+SAL14466,Wyongah,1650,2020,1.07,greater_sydney
+SAL14467,Wyrallah,381,493,20.48,rest_of_nsw
+SAL14468,Yabbra,4,8,145.2,rest_of_nsw
+SAL14469,Yadboro,5,8,316.56,rest_of_nsw
+SAL14471,Yagoona,15333,19651,4.62,greater_sydney
+SAL14472,Yalbraith,19,18,29.24,rest_of_nsw
+SAL14473,Yallah,111,122,8.51,rest_of_nsw
+SAL14474,Yallaroi,52,66,456.55,rest_of_nsw
+SAL14476,Yamba,5586,6405,16.89,rest_of_nsw
+SAL14478,Yanco,550,744,56.89,rest_of_nsw
+SAL14479,Yanderra,571,702,2.74,greater_sydney
+SAL14482,Yannergee,15,29,152.98,rest_of_nsw
+SAL14483,Yantabulla,12,22,3468.62,rest_of_nsw
+SAL14484,Yaouk,13,20,260.04,rest_of_nsw
+SAL14485,Yarara,14,27,80.38,rest_of_nsw
+SAL14486,Yarra,116,138,78.93,rest_of_nsw
+SAL14487,Yarrabandai,20,33,297.81,rest_of_nsw
+SAL14488,Yarrabin,73,96,312.18,rest_of_nsw
+SAL14490,Yarragrin,19,47,199.73,rest_of_nsw
+SAL14491,Yarragundry,52,72,64.59,rest_of_nsw
+SAL14492,Yarrahapinni,169,196,20.6,rest_of_nsw
+SAL14493,Yarramalong,271,329,25.79,greater_sydney
+SAL14495,Yarramundi,689,829,32.31,greater_sydney
+SAL14496,Yarranbella,165,207,45.31,rest_of_nsw
+SAL14498,Yarras (Bathurst Regional - NSW),14,9,13.41,rest_of_nsw
+SAL14499,Yarras (Port Macquarie-Hastings - NSW),35,48,76.63,rest_of_nsw
+SAL14501,Yarravel,963,1182,24.66,rest_of_nsw
+SAL14502,Yarrawa,72,101,148.16,rest_of_nsw
+SAL14503,Yarrawarrah,2209,2775,1.24,greater_sydney
+SAL14504,Yarrawonga,369,445,47.33,rest_of_nsw
+SAL14505,Yarrawonga Park,333,390,0.62,rest_of_nsw
+SAL14506,Yarrie Lake,61,73,172.48,rest_of_nsw
+SAL14508,Yarrowford,90,110,88.63,rest_of_nsw
+SAL14509,Yarrowitch,153,171,1488.15,rest_of_nsw
+SAL14510,Yarrowyck,120,175,372.37,rest_of_nsw
+SAL14511,Yass,5456,6763,99.73,rest_of_nsw
+SAL14512,Yass River,367,459,162.3,rest_of_nsw
+SAL14513,Yathella,126,182,165.23,rest_of_nsw
+SAL14514,Yattalunga,463,580,0.79,greater_sydney
+SAL14515,Yatte Yattah,166,189,24.27,rest_of_nsw
+SAL14516,Yaven Creek,35,67,135.45,rest_of_nsw
+SAL14517,Yelgun,67,88,6.76,rest_of_nsw
+SAL14518,Yellow Dam,3,4,108.24,rest_of_nsw
+SAL14519,Yellow Pinch,36,64,10.19,rest_of_nsw
+SAL14520,Yellow Rock (Blue Mountains - NSW),888,1119,18.81,greater_sydney
+SAL14521,Yellow Rock (Shellharbour - NSW),199,226,17.62,rest_of_nsw
+SAL14522,Yenda,1262,1564,205.34,rest_of_nsw
+SAL14524,Yennora,1406,1675,2.74,greater_sydney
+SAL14525,Yeoval,253,330,312.05,rest_of_nsw
+SAL14526,Yerong Creek,268,355,259.99,rest_of_nsw
+SAL14527,Yerranderie,3,4,162.29,greater_sydney
+SAL14528,Yerrinbool,969,1196,47.91,rest_of_nsw
+SAL14529,Yerriyong,28,46,126.37,rest_of_nsw
+SAL14530,Yessabah,87,111,46.66,rest_of_nsw
+SAL14531,Yetholme,204,241,62.6,rest_of_nsw
+SAL14532,Yetman,154,187,1004.26,rest_of_nsw
+SAL14533,Yippin Creek,567,758,2.67,rest_of_nsw
+SAL14534,Yoogali,1074,1334,24.63,rest_of_nsw
+SAL14535,Yorklea,284,349,76.25,rest_of_nsw
+SAL14536,Young,8476,10610,367.12,rest_of_nsw
+SAL14537,Yowie Bay,2523,3053,1.2,greater_sydney
+SAL14538,Yowrie,102,125,285.73,rest_of_nsw
+SAL14539,Yullundry,9,35,50.39,rest_of_nsw
+SAL14541,Zara,62,87,10.46,rest_of_nsw
+SAL14542,Zetland,11583,12622,0.8,greater_sydney

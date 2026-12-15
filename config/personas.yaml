@@ -1,0 +1,11 @@
+# Phase 2: persona cards.
+# Run:   python -m src.personas.generate --limit 20
+# Check: python -m src.personas.evaluate
+
+provider: ollama               # ollama (free, local) or anthropic (paid, needs ANTHROPIC_API_KEY)
+model: llama3.2:3b             # small and quick. With 16 GB+ RAM, qwen2.5:7b writes better.
+host: http://localhost:11434   # Ollama only
+temperature: 0.9               # higher = more varied personas
+timeout_seconds: 300
+max_retries: 6                 # attempts per agent when the reply is not valid or breaks a fact
+eval_model: null               # model for the consistency check; null = same as above

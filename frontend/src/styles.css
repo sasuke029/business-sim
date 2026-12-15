@@ -1,0 +1,569 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource-variable/source-serif-4/opsz.css";
+
+/*
+  Design tokens. Two families:
+  - Archivo (with its width axis) for headings, interface text and figures: wide and heavy for
+    shop signs, normal width for everything else.
+  - Source Serif 4 for long reading text (the welcome page's paragraphs).
+  Chart colours are the validated categorical slots 1-3 (see README, front end).
+  Dark mode overrides the same tokens below, so components only ever use the names.
+*/
+@theme {
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", ui-serif, Georgia, serif;
+
+  --color-canvas: #f5f7f6;
+  --color-surface: #ffffff;
+  --color-ink: #1c2b2a;
+  --color-muted: #5a6b68;
+  --color-rule: #d9e1de;
+  --color-eucalypt: #24564c;
+  --color-eucalypt-dark: #193f37;
+  --color-eucalypt-tint: #e3eeea;
+  --color-on-eucalypt: #ffffff;
+  --color-lip: #0f2621;
+  --color-alert: #b3261e;
+  --color-alert-dark: #8f1e18;
+  --color-alert-tint: #fbeceb;
+  --color-on-alert: #ffffff;
+  --color-warn: #c98a00;
+  --color-warn-ink: #7a5a00;
+  --color-warn-rule: #e8d9a8;
+  --color-warn-tint: #fbf5e2;
+
+  /* The shop sign and the closing band: a deep eucalyptus fascia with light lettering. */
+  --color-sign: #193f37;
+  --color-on-sign: #f5f7f6;
+  --color-on-sign-muted: #b9d2ca;
+
+  --color-bought: #257de0;
+  --color-elsewhere: #f47230;
+  --color-unheard: #9fadaa;
+  --color-noneed: #dbe3e0;
+  --color-dot-edge: #b9c4c1;
+  --color-rest-of-nsw: #9fc2b8;
+  --color-series: #257de0;
+  --color-series-tint: #8fbcef;
+  --color-on-series: #ffffff;
+  --color-band: #cfe2f8;
+
+  --text-sign: 3.25rem;
+  --text-sign--line-height: 1.02;
+
+  /* Motion. Product UI uses fast and base; slow is only for entrances on the welcome page. */
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 500ms;
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-move: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/*
+  Dark mode: follows the system unless the visitor picks one with the switch in the header
+  (stored as data-theme on <html>; see index.html and components/ThemeToggle.tsx).
+*/
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-canvas: #0e1513;
+    --color-surface: #151f1d;
+    --color-ink: #e4ebe8;
+    --color-muted: #9db0ab;
+    --color-rule: #2b3a37;
+    --color-eucalypt: #6fbfa6;
+    --color-eucalypt-dark: #93d3bf;
+    --color-eucalypt-tint: #1b2f2a;
+    --color-on-eucalypt: #0b1210;
+    --color-lip: #2f6f5d;
+    --color-alert: #f2867d;
+    --color-alert-dark: #f7aaa3;
+    --color-alert-tint: #2e1816;
+    --color-on-alert: #0b1210;
+    --color-warn: #e0b04a;
+    --color-warn-ink: #f0cf86;
+    --color-warn-rule: #4d4022;
+    --color-warn-tint: #241f12;
+    --color-sign: #1d4a40;
+    --color-on-sign: #f1f6f4;
+    --color-on-sign-muted: #b9d2ca;
+    --color-bought: #5aa2f0;
+    --color-elsewhere: #f4864f;
+    --color-unheard: #6f807c;
+    --color-noneed: #2a3734;
+    --color-dot-edge: #4a5a57;
+    --color-rest-of-nsw: #3f6f62;
+    --color-series: #5aa2f0;
+    --color-series-tint: #2f5d8f;
+    --color-on-series: #0b1210;
+    --color-band: #1c3550;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --color-canvas: #0e1513;
+      --color-surface: #151f1d;
+      --color-ink: #e4ebe8;
+      --color-muted: #9db0ab;
+      --color-rule: #2b3a37;
+      --color-eucalypt: #6fbfa6;
+      --color-eucalypt-dark: #93d3bf;
+      --color-eucalypt-tint: #1b2f2a;
+      --color-on-eucalypt: #0b1210;
+    --color-lip: #2f6f5d;
+      --color-alert: #f2867d;
+      --color-alert-dark: #f7aaa3;
+      --color-alert-tint: #2e1816;
+      --color-on-alert: #0b1210;
+      --color-warn: #e0b04a;
+      --color-warn-ink: #f0cf86;
+      --color-warn-rule: #4d4022;
+      --color-warn-tint: #241f12;
+      --color-sign: #1d4a40;
+      --color-on-sign: #f1f6f4;
+      --color-on-sign-muted: #b9d2ca;
+      --color-bought: #5aa2f0;
+      --color-elsewhere: #f4864f;
+      --color-unheard: #6f807c;
+      --color-noneed: #2a3734;
+      --color-dot-edge: #4a5a57;
+      --color-rest-of-nsw: #3f6f62;
+      --color-series: #5aa2f0;
+      --color-series-tint: #2f5d8f;
+    --color-on-series: #0b1210;
+      --color-band: #1c3550;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+  h1,
+  h2,
+  h3 {
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-eucalypt);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0ms !important;
+      transition-duration: 0.01ms !important;
+      transition-delay: 0ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* The shop sign: wide, heavy, set on a fascia. 800 is the one weight above 600 (brand exception). */
+  .sign {
+    font-stretch: 125%;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  .wide {
+    font-stretch: 112%;
+  }
+  /*
+    Buttons are painted like shop signs: a flat panel, a thin pinstripe inside the edge and a
+    darker lip underneath, so pressing one pushes it down onto the lip.
+  */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0 1.1rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-stretch: 106%;
+    letter-spacing: 0.005em;
+    transition:
+      background-color var(--dur-fast) var(--ease-enter),
+      color var(--dur-fast) var(--ease-enter),
+      transform var(--dur-fast) var(--ease-enter);
+    cursor: pointer;
+  }
+  @media (hover: hover) {
+    .btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+    }
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(2px);
+    transition-duration: 0ms;
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+  .btn-primary {
+    background: var(--color-eucalypt);
+    color: var(--color-on-eucalypt);
+    box-shadow:
+      inset 0 0 0 3px var(--color-eucalypt),
+      inset 0 0 0 4px color-mix(in oklab, var(--color-on-eucalypt) 38%, transparent),
+      0 3px 0 var(--color-lip);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-eucalypt-dark);
+    box-shadow:
+      inset 0 0 0 3px var(--color-eucalypt-dark),
+      inset 0 0 0 4px color-mix(in oklab, var(--color-on-eucalypt) 38%, transparent),
+      0 3px 0 var(--color-lip);
+  }
+  .btn-primary:active:not(:disabled),
+  .btn-danger:active:not(:disabled),
+  .btn-quiet:active:not(:disabled) {
+    box-shadow: inset 0 0 0 4px transparent, 0 1px 0 var(--color-lip);
+  }
+  .btn-quiet {
+    background: var(--color-surface);
+    color: var(--color-ink);
+    box-shadow:
+      inset 0 0 0 1.5px var(--color-ink),
+      0 3px 0 color-mix(in oklab, var(--color-ink) 22%, transparent);
+  }
+  .btn-quiet:hover:not(:disabled) {
+    background: var(--color-eucalypt-tint);
+  }
+  .btn-quiet:active:not(:disabled) {
+    box-shadow:
+      inset 0 0 0 1.5px var(--color-ink),
+      0 1px 0 color-mix(in oklab, var(--color-ink) 22%, transparent);
+  }
+  .btn-danger {
+    background: var(--color-alert);
+    color: var(--color-on-alert);
+    box-shadow:
+      inset 0 0 0 3px var(--color-alert),
+      inset 0 0 0 4px color-mix(in oklab, var(--color-on-alert) 38%, transparent),
+      0 3px 0 var(--color-alert-dark);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: var(--color-alert-dark);
+  }
+  /* Links: the underline thickens on hover rather than appearing from nowhere. */
+  .link {
+    color: var(--color-eucalypt);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    transition: text-decoration-thickness var(--dur-fast) var(--ease-enter);
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+  .field {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid var(--color-rule);
+    border-radius: 4px;
+    background: var(--color-surface);
+  }
+  .field:focus {
+    border-color: var(--color-eucalypt);
+    outline: none;
+    box-shadow: 0 0 0 3px var(--color-eucalypt-tint);
+  }
+  .field[aria-invalid="true"] {
+    border-color: var(--color-alert);
+  }
+  .label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+  }
+  .hint {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+  }
+  /* A warning box: amber edge on a pale tint. */
+  .note-warn {
+    border-radius: 6px;
+    border-left: 4px solid var(--color-warn);
+    background: var(--color-warn-tint);
+    padding: 0.75rem 1rem;
+  }
+}
+
+/* The one orchestrated moment in the app: residents appear group by group. */
+@keyframes dot-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.dot-group {
+  animation: dot-in 420ms ease-out both;
+}
+
+/* ---- Welcome page motion (see src/landing/motion.ts) ---- */
+
+/* Hero headline: word by word, then the supporting content in sequence. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.45em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.word {
+  display: inline-block;
+  animation: rise-in var(--dur-slow) var(--ease-enter) both;
+  animation-delay: calc(var(--i, 0) * 45ms);
+}
+.rise {
+  animation: rise-in var(--dur-slow) var(--ease-enter) both;
+  animation-delay: var(--d, 0ms);
+}
+
+/*
+  Sections reveal as they enter the viewport: fade and rise 20px, children staggered.
+  Content is only hidden once the script has marked the page as able to reveal it
+  (html.can-reveal), so it never stays invisible if the script does not run.
+*/
+.can-reveal .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity var(--dur-slow) var(--ease-enter),
+    transform var(--dur-slow) var(--ease-enter);
+  transition-delay: calc(var(--i, 0) * 30ms);
+}
+.can-reveal .reveal[data-shown] {
+  opacity: 1;
+  transform: none;
+}
+
+/* The week-by-week table under the demo fades and rises in when opened (only opacity and transform animate). */
+.faq[open] .faq-answer {
+  animation: rise-in var(--dur-base) var(--ease-enter) both;
+}
+.faq summary {
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq .faq-icon {
+  transition: transform var(--dur-base) var(--ease-enter);
+}
+.faq[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* The 12-week demo: each layer of residents fades in when its week arrives. */
+.week-layer {
+  transition: opacity var(--dur-base) var(--ease-enter);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word,
+  .rise {
+    animation-name: fade-only;
+  }
+  .can-reveal .reveal {
+    transform: none;
+  }
+}
+@keyframes fade-only {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---- The street (src/landing/Street.tsx) ---- */
+
+/* Residents swing their legs and bob a little while they walk. */
+.figure-walk .leg {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: leg-swing 0.62s ease-in-out infinite alternate;
+}
+.figure-walk .leg-b {
+  animation-direction: alternate-reverse;
+}
+.figure-walk .figure-body {
+  animation: walk-bob 0.31s ease-in-out infinite alternate;
+}
+@keyframes leg-swing {
+  from {
+    transform: rotate(14deg);
+  }
+  to {
+    transform: rotate(-14deg);
+  }
+}
+@keyframes walk-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1.5px);
+  }
+}
+.street-paused *,
+.street-paused {
+  animation-play-state: paused !important;
+}
+.street-still {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .street-moving {
+    display: none;
+  }
+  .street-still {
+    display: block;
+  }
+  .street-control {
+    display: none;
+  }
+}
+
+/* ---- Pen marks: drawn when their section is revealed (stroke-dashoffset on small SVG paths) ---- */
+.pen {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 700ms var(--ease-enter) 250ms;
+}
+.can-reveal .reveal:not([data-shown]) .pen {
+  stroke-dashoffset: 1;
+}
+.pen-now .pen {
+  animation: pen-draw 700ms var(--ease-enter) both;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes pen-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ---- Paper things ---- */
+
+/* A till docket: fed out of a slot as it scrolls into view. */
+.docket {
+  background: #fffdf7;
+  color: #1f2a28;
+  font-stretch: 87%;
+  -webkit-mask:
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%;
+  mask:
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 16px 100%;
+  padding-bottom: 2rem;
+}
+.can-reveal .reveal:not([data-shown]) .docket-feed {
+  transform: translateY(-62%);
+  opacity: 1;
+}
+.docket-feed {
+  transition: transform 900ms var(--ease-enter) 150ms;
+}
+
+/* An index card taped to the page. */
+.index-card {
+  background-color: #fffdf7;
+  color: #1f2a28;
+  background-image: repeating-linear-gradient(transparent 0 27px, #cfe0ea 27px 28px);
+  background-position: 0 52px;
+  border: 1px solid #e3dccd;
+  box-shadow: 0 2px 0 rgb(31 42 40 / 0.06);
+}
+.tape {
+  position: absolute;
+  height: 1.5rem;
+  width: 5.5rem;
+  background: rgb(232 220 180 / 0.72);
+  border-left: 1px dashed rgb(31 42 40 / 0.12);
+  border-right: 1px dashed rgb(31 42 40 / 0.12);
+}
+
+/* A price tag on a string. */
+.tag {
+  background: #fffdf7;
+  color: #1f2a28;
+  border: 2px solid #1f2a28;
+  border-radius: 6px 18px 18px 6px;
+}
+
+/* The chalkboard A-frame for pricing. */
+.chalkboard {
+  background: #24302c;
+  color: #ecebe2;
+  border: 12px solid #8a6a48;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 2px #6e5238;
+}
+.chalk {
+  color: #ecebe2;
+  text-shadow: 0 0 1px rgb(236 235 226 / 0.6);
+}
+
+/* A drawn panel in the how-it-works strip. */
+.panel {
+  border: 2px solid var(--color-ink);
+  border-radius: 4px;
+  background: #fffdf7;
+}
+
+/* A speech bubble with a tail pointing down at the person saying it. */
+.speech {
+  position: relative;
+  background: #fffdf7;
+  color: #1f2a28;
+  border: 2px solid #1f2a28;
+  border-radius: 18px;
+}
+.speech::after {
+  content: "";
+  position: absolute;
+  left: 2.25rem;
+  bottom: -0.8rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  background: #fffdf7;
+  border-right: 2px solid #1f2a28;
+  border-bottom: 2px solid #1f2a28;
+  transform: skewX(28deg) rotate(45deg);
+}

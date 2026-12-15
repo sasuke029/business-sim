@@ -1,0 +1,28 @@
+assumption,basis,low_pct,high_pct,swing_pct,above_noise
+Business: stated quality (basic / excellent),user input,-62.6,0.0,62.6,True
+Agents: eating-out spending,survey data + CPI,-37.91,31.04,37.91,True
+Market: adults per outlet (catchment),data + assumption,-26.18,9.12,26.18,True
+Choice: weight on quality,assumption,-23.16,10.94,23.16,True
+Business: price (average spend),user input,3.63,-22.07,22.07,True
+Market: reference spend per visit,data anchor,-18.32,-8.65,18.32,True
+Market: number of nearby competitors,assumption,-12.47,-16.34,16.34,True
+Choice: weight on price,assumption,5.85,-12.98,12.98,True
+Agents: price sensitivity,Layer C assumption,5.85,-12.72,12.72,True
+Agents: novelty seeking,Layer C assumption,-10.94,0.25,10.94,True
+Awareness: flyer recall,assumption,-10.43,-2.8,10.43,True
+Awareness: notices shopfront,assumption,-8.65,4.58,8.65,True
+Choice: novelty,assumption,-6.36,-7.38,7.38,True
+Awareness: social media recall,assumption,-6.36,-6.62,6.62,True
+Word of mouth: talk share,assumption,-6.36,1.02,6.36,True
+Agents: word-of-mouth reach,Layer C assumption,-6.36,1.02,6.36,True
+Choice: habit (regular place),assumption,-2.04,-5.6,5.6,True
+Agents: habit loyalty,Layer C assumption,-2.04,-5.6,5.6,True
+Delivery share of app users' orders,assumption,2.29,-3.56,3.56,False
+Experience: price raises expectations,assumption,0.0,2.04,2.04,False
+Experience: quality noise,assumption,-0.25,-1.27,1.27,False
+Choice: cuisine matches background,assumption,0.0,0.0,0.0,False
+Choice: family deals,assumption,0.0,0.0,0.0,False
+Choice: halal missing penalty,assumption,0.0,0.0,0.0,False
+Choice: dislikes the cuisine,assumption,0.0,0.0,0.0,False
+Choice: vegetarian missing penalty,assumption,0.0,0.0,0.0,False
+Awareness: noticed on delivery apps,assumption,0.0,0.0,0.0,False

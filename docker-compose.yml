@@ -1,0 +1,108 @@
+# Start everything:   docker compose up --build
+# The app:            http://localhost:8080
+# Emails it sends:    http://localhost:8025 (Mailpit catches them while you test)
+# API docs:           http://localhost:8000/docs
+# Settings:           copy .env.example to .env and edit (at least POSTGRES_PASSWORD and BIZSIM_SECRET_KEY)
+# First admin:        docker compose exec api python -m src.api.manage create-admin --email you@example.com --name "Your Name"
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: bizsim
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bizsim}
+      POSTGRES_DB: bizsim
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bizsim -d bizsim"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    build: .
+    image: business-sim:latest
+    environment: &app-env
+      BIZSIM_DATABASE_URL: postgresql+psycopg://bizsim:${POSTGRES_PASSWORD:-bizsim}@db:5432/bizsim
+      BIZSIM_REDIS_URL: redis://redis:6379/0
+      BIZSIM_SECRET_KEY: ${BIZSIM_SECRET_KEY:?Set BIZSIM_SECRET_KEY in .env (see .env.example)}
+      BIZSIM_APP_URL: ${BIZSIM_APP_URL:-http://localhost:8080}
+      BIZSIM_COOKIE_SECURE: ${BIZSIM_COOKIE_SECURE:-true}
+      BIZSIM_DAILY_SIMULATIONS: ${BIZSIM_DAILY_SIMULATIONS:-20}
+      BIZSIM_DAILY_IMPRESSIONS: ${BIZSIM_DAILY_IMPRESSIONS:-2}
+      BIZSIM_MAIL_BACKEND: ${BIZSIM_MAIL_BACKEND:-smtp}
+      BIZSIM_SMTP_HOST: ${BIZSIM_SMTP_HOST:-mailpit}
+      BIZSIM_SMTP_PORT: ${BIZSIM_SMTP_PORT:-1025}
+      BIZSIM_SMTP_USER: ${BIZSIM_SMTP_USER:-}
+      BIZSIM_SMTP_PASSWORD: ${BIZSIM_SMTP_PASSWORD:-}
+      BIZSIM_SMTP_STARTTLS: ${BIZSIM_SMTP_STARTTLS:-false}
+      BIZSIM_MAIL_FROM: ${BIZSIM_MAIL_FROM:-business-sim <no-reply@business-sim.local>}
+      # nginx (the web service) passes on each visitor's address; trust it only from inside Docker
+      FORWARDED_ALLOW_IPS: "*"
+      BIZSIM_CORS_ORIGINS: ${BIZSIM_CORS_ORIGINS:-["http://localhost:5173"]}
+      BIZSIM_LLM_PROVIDER: ${BIZSIM_LLM_PROVIDER:-ollama}
+      BIZSIM_LLM_MODEL: ${BIZSIM_LLM_MODEL:-llama3.2:3b}
+      BIZSIM_OLLAMA_HOST: ${BIZSIM_OLLAMA_HOST:-http://host.docker.internal:11434}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      BIZSIM_MIGRATE: "1"
+    ports:
+      # only this computer can reach the API directly; everyone else goes through the web service
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+  worker:
+    image: business-sim:latest
+    command: ["python", "-m", "src.api.worker"]
+    environment:
+      <<: *app-env
+      BIZSIM_MIGRATE: "0"
+    depends_on:
+      api: {condition: service_healthy}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+  # Catches every email the app sends while you test (nothing reaches real inboxes).
+  # For real email set BIZSIM_SMTP_* in .env to your provider and remove this service.
+  mailpit:
+    image: axllent/mailpit:v1.34.1
+    ports:
+      - "127.0.0.1:${MAILPIT_PORT:-8025}:8025"
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    image: business-sim-web:latest
+    ports:
+      - "${WEB_PORT:-8080}:8080"
+    depends_on:
+      api: {condition: service_healthy}
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:

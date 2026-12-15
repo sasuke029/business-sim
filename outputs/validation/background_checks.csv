@@ -1,0 +1,29 @@
+location,attribute,category,census_share,agent_share,difference_pts
+greater_sydney,country_of_birth,australia,0.5259,0.538,1.2
+greater_sydney,country_of_birth,china,0.0568,0.0543,-0.2
+greater_sydney,country_of_birth,other_overseas,0.0508,0.0474,-0.3
+greater_sydney,country_of_birth,india,0.0421,0.0388,-0.3
+greater_sydney,country_of_birth,england,0.0358,0.0311,-0.5
+greater_sydney,country_of_birth,vietnam,0.0225,0.0272,0.5
+greater_sydney,country_of_birth,philippines,0.0216,0.0194,-0.2
+greater_sydney,country_of_birth,new_zealand,0.0198,0.0225,0.3
+greater_sydney,country_of_birth,lebanon,0.0148,0.0124,-0.2
+greater_sydney,country_of_birth,nepal,0.0143,0.0171,0.3
+greater_sydney,country_of_birth,south_korea,0.012,0.0101,-0.2
+greater_sydney,country_of_birth,iraq,0.012,0.007,-0.5
+greater_sydney,country_of_birth,all other countries,0.1716,0.1747,0.3
+greater_sydney,generation,second (of Australian-born),0.447,0.4315,-1.6
+rest_of_nsw,country_of_birth,australia,0.8487,0.8469,-0.2
+rest_of_nsw,country_of_birth,england,0.0351,0.0337,-0.1
+rest_of_nsw,country_of_birth,other_overseas,0.0169,0.0211,0.4
+rest_of_nsw,country_of_birth,new_zealand,0.0146,0.014,-0.1
+rest_of_nsw,country_of_birth,india,0.009,0.014,0.5
+rest_of_nsw,country_of_birth,philippines,0.0065,0.007,0.0
+rest_of_nsw,country_of_birth,germany,0.005,0.0014,-0.4
+rest_of_nsw,country_of_birth,scotland,0.0046,0.0084,0.4
+rest_of_nsw,country_of_birth,south_africa,0.0044,0.0056,0.1
+rest_of_nsw,country_of_birth,china,0.0041,0.0028,-0.1
+rest_of_nsw,country_of_birth,italy,0.0038,0.0028,-0.1
+rest_of_nsw,country_of_birth,usa,0.0037,0.0014,-0.2
+rest_of_nsw,country_of_birth,all other countries,0.0435,0.0407,-0.3
+rest_of_nsw,generation,second (of Australian-born),0.1673,0.1493,-1.8

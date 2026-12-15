@@ -1,0 +1,79 @@
+{
+  "model": "ollama:llama3.2:3b",
+  "cards_file": "data/processed/personas.jsonl",
+  "consistency": {
+    "background": {
+      "checked": 20,
+      "unreadable_guesses": 0,
+      "exact_pct": 80.0,
+      "non_anglo_read_as_non_anglo_pct": 87.5,
+      "anglo_read_as_anglo_pct": 91.7,
+      "note": "Broad groups from src/population/background.py. A card can fairly read as Anglo-Celtic for a third-generation European-Australian, so 100% is not the goal; a low non_anglo_read_as_non_anglo_pct means names and details ignore the background."
+    },
+    "checked": 20,
+    "unreadable_guesses": 0,
+    "age_exact_pct": 45.0,
+    "age_within_one_band_pct": 95.0,
+    "income_exact_pct": 20.0,
+    "income_within_one_band_pct": 75.0,
+    "chance_level_note": "Random guessing gives about 11% exact on age (9 bands) and 17% on income (6 bands)."
+  },
+  "contradictions": {
+    "cards": 20,
+    "with_problems_pct": 0.0,
+    "problems": {},
+    "note": "Rule checks catch common contradictions only; read a sample of cards too."
+  },
+  "diversity": {
+    "cards": 20,
+    "unique_first_names_pct": 100.0,
+    "most_common_names": [
+      [
+        "luke",
+        1
+      ],
+      [
+        "troy",
+        1
+      ],
+      [
+        "kylie",
+        1
+      ],
+      [
+        "sienna",
+        1
+      ],
+      [
+        "pieter",
+        1
+      ]
+    ],
+    "most_common_name_share_pct": 5.0,
+    "most_common_occupations": [
+      [
+        "mechanic",
+        1
+      ],
+      [
+        "retiree (used to be a mechanic)",
+        1
+      ],
+      [
+        "nurse",
+        1
+      ],
+      [
+        "works part-time in a retail sales role",
+        1
+      ],
+      [
+        "cafe assistant",
+        1
+      ]
+    ],
+    "most_common_opening_pct": 5.0,
+    "most_common_opening": "at 35, luke",
+    "mean_backstory_word_overlap": 0.143
+  }
+}

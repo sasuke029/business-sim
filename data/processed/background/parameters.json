@@ -1,0 +1,9 @@
+{
+  "second_generation_share_of_australian_born": {
+    "greater_sydney": 0.447,
+    "rest_of_nsw": 0.1673
+  },
+  "seed": 2021,
+  "sources": "2021 Census GCP: G09 country of birth by age by sex; G08 ancestry by parents' birthplace",
+  "notes": "See the top of src/population/background.py for the method and its approximations."
+}

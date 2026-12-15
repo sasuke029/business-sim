@@ -1,0 +1,102 @@
+# Phase 4: how agents behave in the simulation (rules engine).
+#
+# Every number here is an ASSUMPTION unless it says DATA. The Phase 6
+# sensitivity analysis changes them one at a time to show which ones drive
+# the result. Run a simulation:
+#   python -m src.engine.run --business config/businesses/takeaway_pizza.yaml
+
+runs: 10                      # repeated runs with different seeds; results are a median and range
+
+# ---------------------------------------------------------------------------
+# 1. Need: how often each agent buys from the category
+# An agent's visits per week = their weekly spend on the category (Layer B/C)
+# divided by the category's reference spend per visit (config/world.yaml).
+# Each day the number of occasions is a Poisson draw around that rate, scaled
+# by the day's demand factor, at an hour drawn from the category's demand curve.
+delivery_share_for_app_users: 0.4   # share of an app user's occasions that are delivery orders
+
+# ---------------------------------------------------------------------------
+# 2. Choice between the options open at that hour (multinomial logit)
+# Utility of an option for one agent; the agent picks with probability
+# proportional to exp(utility). With every weight at 0 each open option is
+# equally likely, which reproduces the fair-share baseline.
+choice:
+  quality: 4.0            # per unit of quality (0-1 scale) above the market average
+  price: 3.0              # x the agent's price_sensitivity (0-1), per unit of price index above 1
+  halal_missing: -3.0     # for an agent who looks for halal food, an option without it
+  vegetarian_missing: -2.0  # for a vegetarian, an option without vegetarian options
+  family_deals: 0.4       # for a parent with children at home
+  cuisine_match: 0.4      # the cuisine matches the agent's cultural background (table below)
+  habit: 1.5              # x habit_loyalty (0-1), for the agent's regular place
+  novelty: 1.0            # x (novelty_seeking - 0.5), for a place the agent has not tried
+  cuisine_dislike: -1.5   # the agent does not like this cuisine (section 6)
+
+# Backgrounds that get the cuisine_match bonus for a cuisine          ASSUMPTION
+cuisine_affinity:
+  chinese: [chinese, taiwanese, malaysian, singaporean]
+  indian: [indian, nepalese, sri_lankan, bangladeshi, pakistani, fijian, mauritian]
+  nepalese: [nepalese, indian]
+  middle_eastern: [lebanese, iraqi, iranian, egyptian, turkish, afghan]
+  vietnamese: [vietnamese]
+  thai: [thai]
+  japanese: [japanese]
+  korean: [korean]
+  pizza: [italian]
+  italian: [italian]
+  greek: [greek]
+
+# ---------------------------------------------------------------------------
+# 3. Awareness: how agents learn the business exists
+awareness:
+  signage_daily: 0.010          # chance per day an unaware agent notices the shopfront (if signage)
+  adults_per_household: 2.0     # DATA approx: 2021 Census, NSW average 2.6 people per household,
+                                # about 2.0 aged 15+. Used to turn flyers into households reached.
+  flyer_recall: 0.25            # share of households reached by a flyer who remember the business
+  social_cost_per_1000: 12.0    # $ per 1,000 local impressions
+  social_frequency: 3.0         # impressions per person reached
+  social_recall: 0.15           # share of people reached who become aware
+  social_age_weight: {"15-19": 1.6, "20-24": 1.6, "25-34": 1.4, "35-44": 1.1, "45-54": 0.9,
+                      "55-64": 0.6, "65-74": 0.4, "75-84": 0.2, "85+": 0.1}
+  delivery_app_daily: 0.010     # chance per day an app user notices the business on the apps
+
+# ---------------------------------------------------------------------------
+# 4. Experience
+# Before a first visit, the agent expects market-average quality (adjusted by
+# word of mouth). A visit reveals quality = the business's quality + noise.
+# Satisfaction = experienced quality - the quality the price led them to expect
+# (market average + price_expectation x (price index paid - 1)).
+experience:
+  quality_noise: 0.10
+  price_expectation: 0.20
+  satisfied_above: 0.0          # satisfaction above this counts as satisfied
+  regular_after_visits: 2       # satisfied after this many visits: the business becomes their regular place
+
+# ---------------------------------------------------------------------------
+# 5. Word of mouth
+# After a first visit, an agent tells people: a Poisson number with mean
+# word_of_mouth_reach (people told per month, Layer C) x talk_share; fewer if
+# unhappy. An agent stands for several real people who each tell others, so
+# the number of agents told is that same number. Listeners become aware,
+# expecting quality partway towards what the teller experienced.
+word_of_mouth:
+  talk_share: 0.3
+  unhappy_factor: 0.5
+  prior_weight: 0.5             # how far a listener's expectation moves towards the teller's experience
+
+# ---------------------------------------------------------------------------
+# 6. Cuisine liking
+# Each agent likes or does not like each cuisine, drawn once per run with the
+# probabilities below. An option whose cuisine they do not like gets
+# choice.cuisine_dislike. People always like the cuisines of their own
+# background (cuisine_affinity above).
+# DATA: Roy Morgan Single Source, Oct 2017-Sep 2018 (n=15,009), share of
+# Australians 14+ who like to eat each cuisine: Chinese 70%, Italian 62%,
+# Thai 58%, Indian 51%, Mexican 44%, Greek 36%, Lebanese 28%. Japanese 38%
+# is the 2015 figure. ASSUMPTION for the rest: mainstream Australian takeaway
+# (burgers, chicken, fish and chips, bakery, cafe, pub, modern Australian)
+# 80%; Middle Eastern as Lebanese; Vietnamese, Korean and Nepalese 30%;
+# pizza as Italian.
+cuisine_liking: {chinese: 0.70, italian: 0.62, pizza: 0.62, thai: 0.58, indian: 0.51, mexican: 0.44,
+                 japanese: 0.38, greek: 0.36, middle_eastern: 0.28, vietnamese: 0.30, korean: 0.30,
+                 nepalese: 0.30, burgers: 0.80, chicken: 0.80, fish_and_chips: 0.80, bakery: 0.80,
+                 cafe: 0.80, pub: 0.80, modern_australian: 0.80, other: 0.50}

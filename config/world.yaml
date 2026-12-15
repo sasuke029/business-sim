@@ -1,0 +1,131 @@
+# Phase 3: the world a new business opens into.
+#
+# Like config/layer_c.yaml, every number is marked DATA (with a source) or
+# ASSUMPTION. Assumptions are tested in the Phase 6 sensitivity analysis.
+# Check a business against this world:
+#   python -m src.world.describe --business config/businesses/takeaway_pizza.yaml
+
+seed: 7
+
+# ---------------------------------------------------------------------------
+# 1. Categories
+# spend_sources: which Layer B weekly spending columns make up demand for the
+#   category, and what share of each.                                  ASSUMPTION
+#   The 2015-16 Household Expenditure Survey puts cafe meals inside "meals out"
+#   (restaurants), so a quarter of restaurant spending is counted as cafe spending.
+# reference_spend_per_person: what a typical customer spends per visit. A
+#   business's price level is its own average spend divided by this.
+#   cafe       $9.50: coffee plus sometimes food. DATA anchor: small flat white
+#              averages $5.06 in NSW (Small Flat White price index, Nov 2026).
+#   takeaway   $17: DATA anchor: combo meal $13.85-$17.55 (Cities Insider, Apr 2026).
+#   restaurant $45: DATA anchors: average Sydney pub meal $22.48 (Time Out);
+#              mid-range three courses about $60 a person before drinks
+#              (Entertainment, 2026). $45 sits between them.          ASSUMPTION
+# adults_per_outlet: NSW adults (15+, about 6.7 million, 2021 Census) per
+#   business. DATA: ABS counts via Statista, FY2024: 19,225 cafes and
+#   restaurants and 8,120 takeaway services in NSW. ASSUMPTION: 45% of cafes
+#   and restaurants are cafes. Used to size a business's catchment.
+categories:
+  cafe:
+    spend_sources: {spend_takeaway_coffee_weekly: 1.0, spend_restaurants_weekly: 0.25}
+    reference_spend_per_person: 9.50
+    adults_per_outlet: 775
+  takeaway:
+    spend_sources: {spend_takeaway_weekly: 1.0}
+    reference_spend_per_person: 17.00
+    adults_per_outlet: 825
+  restaurant:
+    spend_sources: {spend_restaurants_weekly: 0.75}
+    reference_spend_per_person: 45.00
+    adults_per_outlet: 635
+
+# price index = business average spend / reference spend
+price_levels:                                                          # ASSUMPTION
+  budget: [0.0, 0.85]
+  mid: [0.85, 1.20]
+  premium: [1.20, 99]
+
+# ---------------------------------------------------------------------------
+# 2. When people buy                                                ASSUMPTION
+# Share of a category's daily demand in each part of the day (hours are
+# [start, end), 24-hour clock). Spread evenly across the hours inside each part.
+dayparts:
+  night:     [0, 6]
+  early:     [6, 9]
+  morning:   [9, 11]
+  lunch:     [11, 14]
+  afternoon: [14, 17]
+  dinner:    [17, 21]
+  late:      [21, 24]
+daypart_share:
+  cafe:       {night: 0.0,  early: 0.30, morning: 0.25, lunch: 0.25, afternoon: 0.17, dinner: 0.03, late: 0.0}
+  takeaway:   {night: 0.01, early: 0.03, morning: 0.04, lunch: 0.30, afternoon: 0.10, dinner: 0.45, late: 0.07}
+  restaurant: {night: 0.0,  early: 0.02, morning: 0.05, lunch: 0.30, afternoon: 0.05, dinner: 0.55, late: 0.03}
+
+# Demand on each day relative to the weekly average (rescaled so Mon-Sun
+# averages 1). Public holidays use their own value.
+day_factor:
+  cafe:       {mon: 1.0, tue: 1.0, wed: 1.0, thu: 1.0,  fri: 1.0, sat: 1.05, sun: 0.95, public_holiday: 0.9}
+  takeaway:   {mon: 0.8, tue: 0.8, wed: 0.85, thu: 0.95, fri: 1.3, sat: 1.25, sun: 1.05, public_holiday: 1.1}
+  restaurant: {mon: 0.6, tue: 0.65, wed: 0.8, thu: 1.0, fri: 1.45, sat: 1.6, sun: 0.9, public_holiday: 1.2}
+
+# ---------------------------------------------------------------------------
+# 3. Competitors near the new business                             ASSUMPTION
+# Agents have no street address, so each business competes with a set of
+# typical nearby competitors. How many depends on location and category.
+competitors:
+  nearby:
+    greater_sydney: {cafe: 8, takeaway: 10, restaurant: 8}
+    rest_of_nsw:    {cafe: 4, takeaway: 5,  restaurant: 4}
+
+  # Kinds of competitor. price_index and quality are [mean, spread] of a normal
+  # draw; quality is 0-1. features are probabilities.
+  archetypes:
+    cafe:
+      chain:       {share: 0.25, price_index: [0.85, 0.06], quality: [0.50, 0.08], hours: "06:30-17:00",
+                    features: {vegetarian_options: 0.9, vegan_options: 0.6, loyalty_program: 0.9, dine_in_seating: 0.8}}
+      independent: {share: 0.60, price_index: [1.00, 0.08], quality: [0.65, 0.12], hours: "06:00-15:00",
+                    features: {vegetarian_options: 0.9, vegan_options: 0.5, dine_in_seating: 0.9, outdoor_seating: 0.4}}
+      specialty:   {share: 0.15, price_index: [1.25, 0.08], quality: [0.82, 0.07], hours: "06:30-14:30",
+                    features: {vegetarian_options: 0.95, vegan_options: 0.8, dine_in_seating: 0.7}}
+    takeaway:
+      chain:       {share: 0.35, price_index: [0.85, 0.07], quality: [0.52, 0.08], hours: "10:00-23:00",
+                    features: {family_deals: 0.85, vegetarian_options: 0.7, loyalty_program: 0.8}, delivery: 0.95}
+      independent: {share: 0.50, price_index: [1.00, 0.10], quality: [0.62, 0.12], hours: "11:00-21:30",
+                    features: {family_deals: 0.4, vegetarian_options: 0.5}, delivery: 0.7}
+      premium:     {share: 0.15, price_index: [1.30, 0.10], quality: [0.78, 0.08], hours: "12:00-22:00",
+                    features: {vegetarian_options: 0.8, vegan_options: 0.5}, delivery: 0.6}
+    restaurant:
+      casual:      {share: 0.45, price_index: [0.80, 0.08], quality: [0.58, 0.10], hours: "11:30-21:30",
+                    features: {family_deals: 0.4, vegetarian_options: 0.8, kids_menu: 0.6}, delivery: 0.6}
+      mid:         {share: 0.40, price_index: [1.05, 0.08], quality: [0.68, 0.10], hours: "17:00-22:00",
+                    features: {vegetarian_options: 0.85, vegan_options: 0.4}, delivery: 0.4}
+      upmarket:    {share: 0.15, price_index: [1.60, 0.15], quality: [0.85, 0.06], hours: "18:00-22:30",
+                    features: {vegetarian_options: 0.9, vegan_options: 0.5}, delivery: 0.05}
+
+  # Mix of cuisines among nearby competitors                      ASSUMPTION
+  cuisine_mix:
+    cafe:
+      greater_sydney: {cafe: 1.0}
+      rest_of_nsw:    {cafe: 1.0}
+    takeaway:
+      greater_sydney: {pizza: 0.13, burgers: 0.14, chicken: 0.08, chinese: 0.11, thai: 0.07, indian: 0.07,
+                       vietnamese: 0.06, middle_eastern: 0.10, japanese: 0.08, fish_and_chips: 0.05,
+                       mexican: 0.05, korean: 0.03, bakery: 0.03}
+      rest_of_nsw:    {pizza: 0.18, burgers: 0.18, chicken: 0.10, fish_and_chips: 0.14, chinese: 0.14,
+                       thai: 0.08, indian: 0.06, middle_eastern: 0.05, bakery: 0.07}
+    restaurant:
+      greater_sydney: {modern_australian: 0.16, italian: 0.14, chinese: 0.13, thai: 0.09, indian: 0.08,
+                       japanese: 0.10, middle_eastern: 0.07, vietnamese: 0.06, korean: 0.06, greek: 0.04,
+                       pub: 0.07}
+      rest_of_nsw:    {pub: 0.30, modern_australian: 0.18, italian: 0.14, chinese: 0.14, thai: 0.10,
+                       indian: 0.08, japanese: 0.06}
+
+  # Chance that a competitor of this cuisine offers halal food    ASSUMPTION
+  halal_by_cuisine: {middle_eastern: 0.9, indian: 0.45, chicken: 0.25, burgers: 0.08, pizza: 0.08,
+                     chinese: 0.05, thai: 0.05, japanese: 0.05, korean: 0.05, vietnamese: 0.05}
+
+# ---------------------------------------------------------------------------
+# 4. Other defaults
+default_cost_of_goods_pct: 0.30    # ASSUMPTION: food and packaging cost, share of sales
+simulation_weeks: 12               # from the project plan

@@ -1,0 +1,74 @@
+{
+  "it was closed at the time they wanted to eat": [
+    {
+      "agent_id": 763,
+      "name": "Holly",
+      "quote": "We actually wanted to get takeaway food on Wednesday but Slice of Heaven was closed because its hours only go from 4pm to 10pm, so it wasn't open when we needed it."
+    },
+    {
+      "agent_id": 1550,
+      "name": "Fiona",
+      "quote": "I actually wanted to grab takeaway from Slice of Heaven, but they were closed by the time we wanted to order at 17:00 on a Thursday."
+    }
+  ],
+  "does not like that cuisine": [
+    {
+      "agent_id": 1779,
+      "name": "Sharon",
+      "quote": "We've just never been fussy eaters, but the kids don't really like pizza either, so we stick to what we know and love, cheap Thai food that's easy on the budget."
+    },
+    {
+      "agent_id": 1003,
+      "name": "Maddison",
+      "quote": "I'm just not a fan of pizza, to be honest, even though Slice of Heaven has really great reviews and options for vegos."
+    }
+  ],
+  "expected better food elsewhere": [
+    {
+      "agent_id": 552,
+      "name": "Marites",
+      "quote": "I was expecting their pizzas to be better than what we had at the premium Japanese takeaway, no worries?"
+    },
+    {
+      "agent_id": 349,
+      "name": "David",
+      "quote": "I've always found that a good takeaway experience is hard to beat, so I was rather surprised when we ended up choosing the Mexican place over Slice of Heaven despite expecting their food to be better."
+    }
+  ],
+  "another place was better value for them": [
+    {
+      "agent_id": 855,
+      "name": "Rafiq",
+      "quote": "I opted for Slice of Heaven because it offered better value for our budget, allowing us to enjoy a decent meal within our means."
+    },
+    {
+      "agent_id": 376,
+      "name": "Zainab",
+      "quote": "I chose the cheaper option because it was the best value for us on a budget, I didn't want to break the bank."
+    }
+  ],
+  "stuck with their regular place": [
+    {
+      "agent_id": 477,
+      "name": "Thinh",
+      "quote": "I stick with what I know and trust, it's just easier for Linh to know where we can get good food without fussing about new places."
+    },
+    {
+      "agent_id": 864,
+      "name": "Haider",
+      "quote": "We sticked with our usual place 'cause we know dey will give us good service and decent food at a reasonable price, no need to try somethin' new on a Monday."
+    }
+  ],
+  "prefers places they already know": [
+    {
+      "agent_id": 1906,
+      "name": "Renee",
+      "quote": "I stick with places I know 'cause it's just easier, fair dinkum."
+    },
+    {
+      "agent_id": 108,
+      "name": "Divya",
+      "quote": "I've found some of my favourite food spots over the years and it's just easier to stick with what I know rather than trying something new."
+    }
+  ]
+}

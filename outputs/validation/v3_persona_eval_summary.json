@@ -1,0 +1,84 @@
+{
+  "model": "ollama:llama3.2:3b",
+  "cards_file": "data/processed/personas.jsonl",
+  "consistency": {
+    "background": {
+      "checked": 20,
+      "unreadable_guesses": 0,
+      "exact_pct": 85.0,
+      "non_anglo_read_as_non_anglo_pct": 100.0,
+      "anglo_read_as_anglo_pct": 100.0,
+      "note": "Broad groups from src/population/background.py. A card can fairly read as Anglo-Celtic for a third-generation European-Australian, so 100% is not the goal; a low non_anglo_read_as_non_anglo_pct means names and details ignore the background."
+    },
+    "checked": 20,
+    "unreadable_guesses": 0,
+    "age_exact_pct": 45.0,
+    "age_within_one_band_pct": 75.0,
+    "income_exact_pct": 20.0,
+    "income_within_one_band_pct": 70.0,
+    "chance_level_note": "Random guessing gives about 11% exact on age (9 bands) and 17% on income (6 bands)."
+  },
+  "contradictions": {
+    "cards": 45,
+    "with_problems_pct": 13.3,
+    "problems": {
+      "written as the wrong sex (facts say male)": 2,
+      "part-time but facts say full-time": 1,
+      "first name is a place": 1,
+      "young children but facts say no children at home": 1,
+      "full-time but facts say part-time": 1
+    },
+    "note": "Rule checks catch common contradictions only; read a sample of cards too."
+  },
+  "diversity": {
+    "cards": 45,
+    "unique_first_names_pct": 93.3,
+    "most_common_names": [
+      [
+        "emily",
+        2
+      ],
+      [
+        "meiying",
+        2
+      ],
+      [
+        "jaimie",
+        2
+      ],
+      [
+        "oliver",
+        1
+      ],
+      [
+        "stephen",
+        1
+      ]
+    ],
+    "most_common_occupations": [
+      [
+        "volunteer",
+        7
+      ],
+      [
+        "library assistant",
+        2
+      ],
+      [
+        "administrative assistant",
+        2
+      ],
+      [
+        "student",
+        2
+      ],
+      [
+        "retail manager",
+        1
+      ]
+    ],
+    "most_common_opening_pct": 8.9,
+    "most_common_opening": "after raising her",
+    "mean_backstory_word_overlap": 0.149
+  }
+}

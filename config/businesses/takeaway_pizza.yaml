@@ -1,0 +1,26 @@
+# The example from the project plan (section 6.2).
+# Check it: python -m src.world.describe --business config/businesses/takeaway_pizza.yaml
+name: Slice of Heaven
+category: takeaway            # cafe, takeaway or restaurant
+cuisine: pizza
+location: greater_sydney      # greater_sydney or rest_of_nsw
+average_spend_per_person: 18  # what one customer spends on a typical visit, $
+menu:                         # optional sample prices, shown to agents later
+  large pizza: 22
+  family deal (2 large, garlic bread, drink): 45
+  garlic bread: 7
+opening_hours: "16:00-22:00"  # every day; per-day example: {default: "16:00-22:00", mon: closed}
+features: [halal, family_deals, vegetarian_options]
+channels: [walk_in, phone, delivery_apps]
+quality: good                 # basic, good or excellent - your own expectation
+description: >
+  Wood-fired pizza made to order, halal meats, family deals, open late.
+marketing:
+  launch_weeks: 4
+  flyers: 5000
+  social_media_weekly: 150
+  opening_discount_pct: 15
+fixed_costs_weekly:           # optional, used for break-even
+  rent: 1500
+  wages: 5500
+  other: 700
